@@ -37,7 +37,8 @@ def poll():
         st["offset"] = u["update_id"] + 1
         if "callback_query" in u:
             q = u["callback_query"]; act, vid = q["data"].split(":", 1)
-            call("answerCallbackQuery", callback_query_id=q["id"], text={"ok": "Freigegeben ✅", "no": "Verworfen ❌", "edit": "Schreib mir, was ich ändern soll ✏️"}[act])
+            try: call("answerCallbackQuery", callback_query_id=q["id"], text={"ok": "Freigegeben ✅", "no": "Verworfen ❌", "edit": "Schreib mir, was ich ändern soll ✏️"}[act])
+            except Exception: pass  # alte Klicks (>15 min) lassen sich nicht mehr beantworten
             if vid in a:
                 if act == "ok": a[vid]["status"] = "approved"
                 elif act == "no": a[vid]["status"] = "rejected"

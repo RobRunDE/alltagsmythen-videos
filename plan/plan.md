@@ -5,7 +5,8 @@ Posting: So 19:00 · Mo 19:04 · Di 19:03 · Fr 19:00 · Sa 19:03 (Mi + Do frei)
 ## Diese Woche (Start)
 | Datum | Uhrzeit | Nr. | Thema | Format | Status |
 |---|---|---|---|---|---|
-| Sa 28.11. | 19:03 | 001 | Bleibt Kaugummi 7 Jahre im Magen? | Mythos-Check | fertig → Freigabe Telegram |
+| Fr 27.11. | 21:33 | 001 | Bleibt Kaugummi 7 Jahre im Magen? | Mythos-Check | ✅ veröffentlicht (auf Wunsch vorgezogen) |
+| Sa 28.11. | – | – | frei | – | – |
 
 ## Woche 29.11.–05.12. (erster normaler Plan)
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Idee | Hook-Farbe |

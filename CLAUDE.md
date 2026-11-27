@@ -49,7 +49,7 @@ Du produzierst, vertonst und planst animierte Kurzvideos über **Alltagsmythen, 
 ## Freigabe & Upload
 - `pipeline/config.json → approval.required` ist **true** (Testphase 7 Tage ab 2026-11-28). Solange true: Video per `python3 pipeline/telegram.py send <ordner>` mit Buttons ✅/❌/✏️ schicken, in `plan/approvals.json` als `pending` eintragen. Erst nach ✅ in Buffer einplanen.
 - ✅ → `approved`. ❌ → `rejected`, Ersatzvideo im nächsten Produktionslauf. ✏️ → Nutzer schreibt danach eine Nachricht mit Änderungswunsch → in `plan/feedback.md` eintragen, Video überarbeiten, erneut schicken.
-- Einplanen: Buffer `create_post` auf Kanal `6b09e2268541f09ecb873451` (Organisation `6b0556fca46aa1f543e2ac00`), `customScheduled` zur Posting-Zeit, Video = Raw-Link, Caption aus `meta.json`, `isAiGenerated: true`. Nur Videos einplanen, deren Termin in den nächsten 36 h liegt. Danach `plan/posted.json` + `meta.json.status = "scheduled"` aktualisieren, committen, pushen, kurze Telegram-Bestätigung.
+- Einplanen: Buffer `create_post` auf Kanal `6b09e2268541f09ecbc72994` (Organisation `6b0556fca46aa1f543e2ac00`), `customScheduled` zur Posting-Zeit, Video = Raw-Link, Caption aus `meta.json`, `isAiGenerated: true`. Nur Videos einplanen, deren Termin in den nächsten 36 h liegt. Danach `plan/posted.json` + `meta.json.status = "scheduled"` aktualisieren, committen, pushen, kurze Telegram-Bestätigung.
 - Nach Ende der Testphase per Telegram fragen, ob vollautomatisch gepostet werden darf. Erst nach ausdrücklichem Ja `approval.required` auf false setzen.
 - Allgemeines Feedback per Telegram (Text ohne Bezug zu einem Video) → `plan/feedback.md` → gilt für alle künftigen Videos.
 
