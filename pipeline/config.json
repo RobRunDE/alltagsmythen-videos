@@ -3,8 +3,13 @@
  "elevenlabs": {
   "voice_id": "GpMEuRGYD0oLjmn4ptQZ",
   "voice_name": "Jonas Falk - Natural, charismatic, young",
-  "model_id": "eleven_multilingual_v2",
-  "endpoint": "with-timestamps"
+  "model_id": "eleven_v3",
+  "endpoint": "with-timestamps",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "speed": 1.15
+  }
  },
  "buffer": {
   "organization_id": "6b0556fca46aa1f543e2ac00",
@@ -15,7 +20,8 @@
  "raw_url_base": "https://raw.githubusercontent.com/RobRunDE/alltagsmythen-videos/main/",
  "approval": {
   "required": true,
-  "trial_days": 7
+  "trial_days": 7,
+  "trial_started": "2026-11-28"
  },
  "channel": {
   "name": "Stimmt das?",
@@ -24,5 +30,12 @@
  "telegram": {
   "token_env": "MYTHEN_TELEGRAM_BOT_TOKEN",
   "chat_id": 5858467336
+ },
+ "schedule": {
+  "Sun": "19:00",
+  "Mon": "19:04",
+  "Tue": "19:03",
+  "Fri": "19:00",
+  "Sat": "19:03"
  }
 }

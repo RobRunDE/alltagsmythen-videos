@@ -1,0 +1,13 @@
+{
+ "id": "001-kaugummi",
+ "model": "eleven_v3",
+ "segments": [
+  {"scene": "hook",     "text": "[excited] Stimmt das? Wenn du Kaugummi verschluckst, bleibt er sieben Jahre in deinem Magen!"},
+  {"scene": "kindheit", "text": "Das hat dir als Kind bestimmt auch jemand erzählt. [curious] Aber was passiert wirklich?"},
+  {"scene": "unverdaulich", "text": "Die Kaugummimasse kann dein Körper tatsächlich nicht verdauen."},
+  {"scene": "weg",      "text": "[excited] Aber sie klebt nicht fest! Sie rutscht ganz normal durch Magen und Darm,"},
+  {"scene": "tage",     "text": "und nach ein paar Tagen ist sie wieder draußen."},
+  {"scene": "warnung",  "text": "[serious] Nur wenn Kinder sehr viele auf einmal schlucken, kann das den Darm verstopfen."},
+  {"scene": "urteil",   "text": "[excited] Also: Mythos! Wer hat dir das früher erzählt? Schreib's in die Kommentare!"}
+ ]
+}
