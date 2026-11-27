@@ -25,7 +25,15 @@ Du produzierst, vertonst und planst animierte Kurzvideos über **Alltagsmythen, 
 ## Skript-Stil
 - Locker, du-Form, kurze Sätze, keine KI-Floskeln („Tauchen wir ein“, „Faszinierend!“ etc. verboten).
 - 450–560 Zeichen pro Video (ElevenLabs-Kontingent wird mit robrun_de geteilt). Zahlen ausschreiben, wenn sie gesprochen werden.
-- ElevenLabs: Stimme **Jonas** (`GpMEuRGYD0oLjmn4ptQZ`), Modell `eleven_v3`, speed 1.15, Endpunkt with-timestamps. Audio-Tags sparsam: `[excited]` am Hook und Urteil, `[curious]` beim Open Loop, `[serious]` bei Warnungen.
+- ElevenLabs: Stimme **Jonas** (`GpMEuRGYD0oLjmn4ptQZ`), Modell `eleven_v3`, Endpunkt with-timestamps.
+- **Stimmlage immer ans Thema anpassen** (Nutzerwunsch, verbindlich). In `script.json` ein `"mood"` setzen (`tts.py` passt Stabilität/Tempo an) und die Audio-Tags pro Segment passend wählen:
+  - `energisch` (Standard, überraschende Mythen, Fun Facts): `[excited]` am Hook/Urteil, `[curious]` beim Open Loop.
+  - `verspielt` (lustige/eklige Alltagsthemen, Toilette, Pupsen, Tiere): `[mischievously]`, `[laughs]` kurz an einer Pointe.
+  - `ernst` (Gesundheit, Sicherheit, Warnungen, Kinder): ruhiger, `[serious]`, keine Lacher; Urteil klar, nicht albern.
+  - `geheimnisvoll` (Rätsel, „warum weiß das keiner?“, Geschichte): `[whispers]` im Hook, `[curious]`, Spannung bis zur Auflösung.
+  - `gemuetlich` (Winter, Essen, Schlaf, Wohlfühlthemen): warm, `[warmly]`, etwas langsamer.
+  - Innerhalb eines Videos darf die Stimmlage wechseln (z. B. Hook energisch, Warnung ernst). Tags sparsam: höchstens ein Tag pro Segment.
+  - Auch Musik-Prompt und Hintergrundfarben passen zur Stimmung (ernst → ruhigere Musik, verspielt → bouncy).
 
 ## Caption & Hashtags
 - Thema/Schlüsselwort in den ersten 50 Zeichen, 1 Kommentar-Frage, 1–2 Emojis.

@@ -9,13 +9,13 @@ Posting: So 19:00 · Mo 19:04 · Di 19:03 · Fr 19:00 · Sa 19:03 (Mi + Do frei)
 | Sa 28.11. | – | – | frei | – | – |
 
 ## Woche 29.11.–05.12. (erster normaler Plan)
-| Datum | Uhrzeit | Nr. | Thema | Format | Hook-Idee | Hook-Farbe |
-|---|---|---|---|---|---|---|
-| So 29.11. | 19:00 | 002 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | „30 MINUTEN WARTEN?“ – Kind am Beckenrand, Mama hält es fest | Türkis/Pool |
-| Mo 30.11. | 19:04 | 003 | Warum haben F und J kleine Striche? | Alltagsfrage | „DIESE 2 STRICHE?“ – Zoom auf Tastatur | Navy |
-| Di 01.12. | 19:03 | 004 | Macht Fingerknacken Arthritis? | Mythos-Check | „KNACK!“ – Röntgen-Hand, Arzt mit 60-Jahre-Experiment | Plum |
-| Fr 04.12. | 19:00 | 005 | Wofür ist die Mini-Tasche in der Jeans? | Alltagsfrage | „WOFÜR IST DIE?“ – Jeans mit Lupe, Taschenuhr-Enthüllung | Denim-Blau |
-| Sa 05.12. | 19:03 | 006 | Verliert man die meiste Wärme über den Kopf? | Mythos-Check (Winter) | „50 % ÜBER DEN KOPF?“ – frierender Mann mit Wärmebild | Eisblau |
+| Datum | Uhrzeit | Nr. | Thema | Format | Hook-Idee | Hook-Farbe | Stimmlage |
+|---|---|---|---|---|---|---|---|
+| So 29.11. | 19:00 | 002 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | „30 MINUTEN WARTEN?“ – Kind am Beckenrand, Mama hält es fest | Türkis/Pool | energisch, Warnung zu Alkohol ernst |
+| Mo 30.11. | 19:04 | 003 | Warum haben F und J kleine Striche? | Alltagsfrage | „DIESE 2 STRICHE?“ – Zoom auf Tastatur | Navy | geheimnisvoll → energisch |
+| Di 01.12. | 19:03 | 004 | Macht Fingerknacken Arthritis? | Mythos-Check | „KNACK!“ – Röntgen-Hand, Arzt mit 60-Jahre-Experiment | Plum | verspielt (Knack-Geräusch-Pointe) |
+| Fr 04.12. | 19:00 | 005 | Wofür ist die Mini-Tasche in der Jeans? | Alltagsfrage | „WOFÜR IST DIE?“ – Jeans mit Lupe, Taschenuhr-Enthüllung | Denim-Blau | geheimnisvoll |
+| Sa 05.12. | 19:03 | 006 | Verliert man die meiste Wärme über den Kopf? | Mythos-Check (Winter) | „50 % ÜBER DEN KOPF?“ – frierender Mann mit Wärmebild | Eisblau | gemuetlich |
 
 Alle Fakten belegt in `knowledge/facts.md` (002–006).
 

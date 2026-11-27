@@ -6,7 +6,16 @@ def main(folder):
     s = json.load(open(os.path.join(folder, "script.json")))
     el = CFG["elevenlabs"]; model = s.get("model", el.get("model_id", "eleven_v3"))
     text = " ".join(x["text"] for x in s["segments"])
-    vs = el.get("voice_settings", {"stability": 0.5, "similarity_boost": 0.8, "speed": 1.15})
+    vs = dict(el.get("voice_settings", {"stability": 0.5, "similarity_boost": 0.8, "speed": 1.15}))
+    MOODS = {  # Stimmlage passend zum Thema (in script.json: "mood")
+        "energisch":     {"stability": 0.45, "speed": 1.15},
+        "verspielt":     {"stability": 0.35, "speed": 1.15},
+        "ernst":         {"stability": 0.65, "speed": 1.05},
+        "geheimnisvoll": {"stability": 0.55, "speed": 1.02},
+        "gemuetlich":    {"stability": 0.6,  "speed": 1.08},
+    }
+    vs.update(MOODS.get(s.get("mood", "energisch"), {}))
+    vs.update(s.get("voice_settings", {}))
     body = json.dumps({"text": text, "model_id": model, "voice_settings": vs}).encode()
     r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{el['voice_id']}/with-timestamps?output_format=mp3_44100_128",
                                data=body, headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
