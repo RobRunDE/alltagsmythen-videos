@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "elevenlabs": {
+  "voice_id": "GpMEuRGYD0oLjmn4ptQZ",
+  "voice_name": "Jonas Falk - Natural, charismatic, young",
+  "model_id": "eleven_multilingual_v2",
+  "endpoint": "with-timestamps"
+ },
+ "buffer": {
+  "organization_id": "6b0556fca46aa1f543e2ac00",
+  "tiktok_channel_id": null,
+  "timezone": "Europe/Berlin",
+  "max_scheduled": 10
+ },
+ "raw_url_base": "https://raw.githubusercontent.com/RobRunDE/alltagsmythen-videos/main/",
+ "approval": { "required": true, "trial_days": 7 }
+}
