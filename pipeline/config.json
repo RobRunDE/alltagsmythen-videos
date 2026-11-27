@@ -8,10 +8,21 @@
  },
  "buffer": {
   "organization_id": "6b0556fca46aa1f543e2ac00",
-  "tiktok_channel_id": null,
+  "tiktok_channel_id": "6b09e2268541f09ecbc72994",
   "timezone": "Europe/Berlin",
   "max_scheduled": 10
  },
  "raw_url_base": "https://raw.githubusercontent.com/RobRunDE/alltagsmythen-videos/main/",
- "approval": { "required": true, "trial_days": 7 }
+ "approval": {
+  "required": true,
+  "trial_days": 7
+ },
+ "channel": {
+  "name": "Stimmt das?",
+  "handle": "@stimmtdas_de"
+ },
+ "telegram": {
+  "token_env": "MYTHEN_TELEGRAM_BOT_TOKEN",
+  "chat_id": 5858467336
+ }
 }
