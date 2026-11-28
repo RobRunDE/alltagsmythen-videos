@@ -60,6 +60,9 @@ Du produzierst, vertonst und planst animierte Kurzvideos über **Alltagsmythen, 
 - Weil niemand mehr gegenprüft, ist die QC Pflicht: Fakten gegen `facts.md`, Kontaktabzug ansehen, Lautheit messen. Ein Video, das die QC nicht besteht oder unbelegte Aussagen enthält, wird **nicht** hochgeladen – dann per Telegram kurz melden, warum.
 - Nach jedem Lauf eine kurze Info per `python3 pipeline/telegram.py msg` (was eingeplant ist, Uhrzeiten). Feedback, das der Betreiber per Telegram schreibt, gilt weiter: `python3 pipeline/telegram.py poll` am Anfang jedes Laufs, Texte in `plan/feedback.md` übernehmen.
 
+## Posting-Meldung
+- Für jedes veröffentlichte Video (beide Kanäle) kommt eine Telegram-Nachricht mit Titel, Dauer und TikTok-Link: geplante Aufgabe „Posting-Meldung“ (täglich 08:14, 13:14, 16:14, 18:14, 19:14, 21:14) → `pipeline/notify_posted.py`, Stand in `plan/notified.json`. stimmtdas-Meldungen über den Mythen-Bot, robrun-Meldungen über den RobRun-Bot (`TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`), sonst ebenfalls über den Mythen-Bot.
+
 ## Wochen-Ablauf (geplante Aufgaben)
 - **Täglich 09:13** Produktionslauf: die 3 Videos für **morgen** (07:34, 12:33, 19:03) planen, recherchieren, produzieren, QC, direkt in Buffer einplanen; plan/plan.md und Backlog pflegen (immer ≥ 30 belegbare Ideen, nichts doppelt). Lieber ein Video weniger als ein unbelegtes – dann per Telegram melden.
 - **Mi + Sa 20:41** Statistik-Bericht per Telegram (Buffer `get_aggregated_post_metrics` + Top/Flop, 2–3 konkrete Learnings → `plan/feedback.md`).
