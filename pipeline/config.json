@@ -15,7 +15,7 @@
   "organization_id": "6b0556fca46aa1f543e2ac00",
   "tiktok_channel_id": "6b09e2268541f09ecbc72994",
   "timezone": "Europe/Berlin",
-  "max_scheduled": 10
+  "max_scheduled": 5000
  },
  "raw_url_base": "https://raw.githubusercontent.com/RobRunDE/alltagsmythen-videos/main/",
  "approval": {
@@ -32,10 +32,15 @@
   "chat_id": 5858467336
  },
  "schedule": {
-  "Sun": "19:00",
-  "Mon": "19:04",
-  "Tue": "19:03",
-  "Fri": "19:00",
-  "Sat": "19:03"
+  "taeglich": [
+   "07:34",
+   "12:33",
+   "19:03"
+  ],
+  "robrun_de": [
+   "15:58",
+   "18:04",
+   "21:07"
+  ]
  }
 }

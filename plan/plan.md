@@ -1,6 +1,6 @@
 # Redaktionsplan @stimmtdas_de
 
-Posting: So 19:00 · Mo 19:04 · Di 19:03 · Fr 19:00 · Sa 19:03 (Mi + Do frei)
+Posting ab 29.11.2026: täglich 07:34 · 12:33 · 19:03 (3 Videos/Tag). Die Themen unten werden ab Sonntag auf die neuen Slots verteilt; der tägliche Produktionslauf ergänzt aus dem Backlog.
 
 ## Diese Woche (Start)
 | Datum | Uhrzeit | Nr. | Thema | Format | Status |
