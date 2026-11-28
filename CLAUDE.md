@@ -11,7 +11,7 @@ Du produzierst, vertonst und planst animierte Kurzvideos über **Alltagsmythen, 
 3. **Keine echten Personen, Marken-Logos oder geschützten Figuren** in den Animationen.
 4. Secrets (`ELEVENLABS_API_KEY`, `MYTHEN_TELEGRAM_BOT_TOKEN`) nur aus Umgebungsvariablen lesen, **nie ausgeben, nie ins Repo schreiben** (Repo ist öffentlich).
 5. Jeder Buffer-Post mit `isAiGenerated: true`.
-6. Buffer-Bezahlplan (seit 28.11.2026): bis 5.000 geplante Posts, 2 Kanäle. Kein Platzlimit mehr – freigegebene Videos sofort zu ihrem Termin einplanen. Vorher in der Queue prüfen, dass der Termin nicht schon belegt ist (kein Doppelpost).
+6. Buffer-Bezahlplan (seit 28.11.2026): bis 5.000 geplante Posts, 2 Kanäle. Kein Platzlimit mehr – fertige Videos sofort zu ihrem Termin einplanen. Vorher in der Queue prüfen, dass der Termin nicht schon belegt ist (kein Doppelpost).
 
 ## Video-Format
 - 1080×1920, 30 fps, 25–35 s, Lautheit ≈ −14 LUFS.
@@ -49,19 +49,17 @@ Du produzierst, vertonst und planst animierte Kurzvideos über **Alltagsmythen, 
 2. `videos/NNN-slug/script.json` schreiben (Segmente mit `scene`-Namen).
 3. `ELEVENLABS_API_KEY=… python3 pipeline/tts.py videos/NNN-slug` → `vo.mp3`, `timing.json`.
 4. `scenes.py` schreiben (Vorlage: `videos/001-kaugummi/scenes.py`), Szenen an Wortzeiten koppeln (`rel("wort", "szene")`).
-5. Musik: ElevenLabs Music (`POST /v1/music`, instrumental, Länge = Video + 3 s, leicht/verspielt, Stil pro Woche variieren) → `music.mp3`.
+5. Musik & Sounds: **keine neue Musik erzeugen** – `pipeline/mix.py` nimmt automatisch einen passenden Track aus `assets/music/` (nach `mood`, abwechselnd) oder den in `script.json` unter `"musik"` genannten (Liste: `assets/music/index.json`). Soundeffekte aus `assets/sfx/` (Liste mit Tags: `assets/sfx/index.json`), in `scenes.py` über `sfx_events()` als `(zeit, "name")` setzen – z. B. `ding_richtig` bei FAKT, `buzzer_falsch` bei MYTHOS, `whoosh_1..3` bei Szenenwechseln, `pop_1` bei Chips, `stempel` beim Urteil, passende Körper-/Alltagsgeräusche. Sparsam: 6–12 Effekte pro Video. Neue Musik/Sounds nur erzeugen, wenn wirklich etwas fehlt, und dann in die Bibliothek + index.json aufnehmen.
 6. `bash pipeline/render.sh videos/NNN-slug` → `video.mp4`.
 7. **QC:** Kontaktabzug (`ffmpeg … fps=1.5,tile`) ansehen: Hook-Text ab Frame 0 sichtbar, nichts abgeschnitten/überlappt, Untertitel lesbar, Fakten stimmen mit `facts.md`. Lautheit prüfen (−14 LUFS ± 1).
 8. `meta.json` anlegen, committen, pushen (`git -c push.negotiate=true push`), Raw-Link `https://raw.githubusercontent.com/RobRunDE/alltagsmythen-videos/main/videos/NNN-slug/video.mp4` prüfen (HTTP 200).
 
-## Freigabe & Upload
-- `pipeline/config.json → approval.required` ist **true** (Testphase 7 Tage ab 2026-11-28). Solange true: Video per `python3 pipeline/telegram.py send <ordner>` mit Buttons ✅/❌/✏️ schicken, in `plan/approvals.json` als `pending` eintragen. Erst nach ✅ in Buffer einplanen.
-- ✅ → `approved`. ❌ → `rejected`, Ersatzvideo im nächsten Produktionslauf. ✏️ → Nutzer schreibt danach eine Nachricht mit Änderungswunsch → in `plan/feedback.md` eintragen, Video überarbeiten, erneut schicken.
-- Einplanen: Buffer `create_post` auf Kanal `6b09e2268541f09ecbc72994` (Organisation `6b0556fca46aa1f543e2ac00`), `customScheduled` zur Posting-Zeit, Video = Raw-Link, Caption aus `meta.json`, `isAiGenerated: true`. Jedes freigegebene Video mit Termin in der Zukunft sofort einplanen. Danach `plan/posted.json` + `meta.json.status = "scheduled"` aktualisieren, committen, pushen, kurze Telegram-Bestätigung.
-- Nach Ende der Testphase per Telegram fragen, ob vollautomatisch gepostet werden darf. Erst nach ausdrücklichem Ja `approval.required` auf false setzen.
-- Allgemeines Feedback per Telegram (Text ohne Bezug zu einem Video) → `plan/feedback.md` → gilt für alle künftigen Videos.
+## Upload (ohne Freigabe)
+- Der Betreiber hat am 28.11.2026 entschieden: **keine Freigabe**. `approval.required` ist false. Jedes Video, das die QC besteht, wird direkt eingeplant.
+- Einplanen: Buffer `create_post` auf Kanal `6b09e2268541f09ecbc72994` (vorher per `list_channels` bestätigen; Organisation `6b0556fca46aa1f543e2ac00`), `mode: customScheduled`, `dueAt` = Termin mit Offset Europe/Berlin, Video = Raw-Link, Caption aus `meta.json`, `metadata.tiktok.isAiGenerated: true`. Vorher Queue prüfen (kein zweiter Post zur selben Zeit). Danach `meta.json.status = "scheduled"` + `buffer_post_id`, `plan/posted.json` ergänzen, committen, pushen.
+- Weil niemand mehr gegenprüft, ist die QC Pflicht: Fakten gegen `facts.md`, Kontaktabzug ansehen, Lautheit messen. Ein Video, das die QC nicht besteht oder unbelegte Aussagen enthält, wird **nicht** hochgeladen – dann per Telegram kurz melden, warum.
+- Nach jedem Lauf eine kurze Info per `python3 pipeline/telegram.py msg` (was eingeplant ist, Uhrzeiten). Feedback, das der Betreiber per Telegram schreibt, gilt weiter: `python3 pipeline/telegram.py poll` am Anfang jedes Laufs, Texte in `plan/feedback.md` übernehmen.
 
 ## Wochen-Ablauf (geplante Aufgaben)
-- **Täglich 09:13** Produktionslauf: die 3 Videos für **morgen** (07:34, 12:33, 19:03) planen, recherchieren, produzieren, zur Freigabe schicken; plan/plan.md und Backlog pflegen (immer ≥ 30 belegbare Ideen, nichts doppelt). Lieber ein Video weniger als ein unbelegtes – dann per Telegram melden.
-- **Alle 2 h 9–21 Uhr** Telegram-Inbox: Buttons/Feedback verarbeiten, freigegebene Videos sofort zu ihrem Termin in Buffer einplanen.
+- **Täglich 09:13** Produktionslauf: die 3 Videos für **morgen** (07:34, 12:33, 19:03) planen, recherchieren, produzieren, QC, direkt in Buffer einplanen; plan/plan.md und Backlog pflegen (immer ≥ 30 belegbare Ideen, nichts doppelt). Lieber ein Video weniger als ein unbelegtes – dann per Telegram melden.
 - **Mi + Sa 20:41** Statistik-Bericht per Telegram (Buffer `get_aggregated_post_metrics` + Top/Flop, 2–3 konkrete Learnings → `plan/feedback.md`).

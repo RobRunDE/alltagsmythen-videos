@@ -19,9 +19,8 @@
  },
  "raw_url_base": "https://raw.githubusercontent.com/RobRunDE/alltagsmythen-videos/main/",
  "approval": {
-  "required": true,
-  "trial_days": 7,
-  "trial_started": "2026-11-28"
+  "required": false,
+  "entschieden": "2026-11-28: Betreiber will keine Freigabe – Videos werden direkt hochgeladen/eingeplant."
  },
  "channel": {
   "name": "Stimmt das?",
