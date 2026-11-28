@@ -1,0 +1,230 @@
+"""Wiederverwendbare Requisiten: Tastatur, Hand (auch Röntgen), Gelenk-Nahaufnahme, Pool, Schwimmer,
+Teller, Papierstapel, Lupe, Flasche, Seitenstechen-Blitz."""
+import math, random, cairo
+from anim import *
+
+TEAL = ("#36d1c4", "#0b5a6b"); OCEAN = ("#3a8dde", "#0d2d63"); ORANGE = ("#ffb347", "#d1531f")
+SKY = ("#7fd3ff", "#2a6fd6"); DENIM = ("#5b7fc9", "#1b2c5c"); MINT = ("#7be3b0", "#167a5a")
+
+
+# ---------- Tastatur ----------
+ROWS = ["QWERTZUIOPÜ", "ASDFGHJKLÖÄ", "YXCVBNM,.-"]
+
+def key_pos(x, y, s, label):
+    """Mittelpunkt einer Taste (für Finger/Highlights)."""
+    for r, row in enumerate(ROWS):
+        if label in row:
+            i = row.index(label); off = (0, 0.35, 0.8)[r]
+            return x + (-5.5 + off + i + 0.5) * 92 * s, y + (r - 1) * 92 * s
+    return x, y
+
+def keyboard(c, x, y, s, t, hi=(), glow=0.0, bars=1.0, press=None):
+    """Tastatur (3 Buchstabenreihen + Leertaste). hi: Tasten mit Leuchten; bars: Sichtbarkeit der Tast-Striche."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rrect(c, -560, -200 + 16, 1120, 420, 46); fill(c, (0, 0, 0, .3))
+    rrect(c, -560, -200, 1120, 420, 46); fill(c, "#2b2f3a")
+    rrect(c, -548, -190, 1096, 400, 40); fill(c, "#353a47")
+    font(c, 34)
+    for r, row in enumerate(ROWS):
+        off = (0, 0.35, 0.8)[r]
+        for i, ch in enumerate(row):
+            kx = (-5.5 + off + i) * 92 + 4; ky = (r - 1) * 92 - 42
+            down = 6 if press == ch else 0
+            rrect(c, kx, ky + 8, 84, 80, 14); fill(c, "#1b1e26")
+            lit = ch in hi
+            rrect(c, kx, ky + down, 84, 76, 14); fill(c, hexc(YEL) if lit and glow > 0 else "#f3f4f8")
+            if lit and glow > 0:
+                c.save(); c.set_operator(cairo.OPERATOR_ADD)
+                rrect(c, kx - 10, ky - 10, 104, 96, 20); stroke(c, (1, .85, .2, .35 * glow), 10); c.restore()
+            text(c, ch, kx + 42, ky + 34 + down, 36, INK)
+            if ch in "FJ" and bars > 0:
+                rrect(c, kx + 26, ky + 60 + down, 32, 7, 3.5); fill(c, (0.1, 0.1, 0.1, bars))
+    rrect(c, -230, 148, 460, 54, 14); fill(c, "#1b1e26"); rrect(c, -230, 142, 460, 54, 14); fill(c, "#f3f4f8")
+    c.restore()
+
+
+# ---------- Hand ----------
+SKIN = ("#f6c7a4", "#d9946a")
+
+def hand(c, x, y, s, t, xray=0.0, mirror=False, pull=0.0, glow=None, point=False, col=SKIN):
+    """Offene Hand von vorne, Finger nach oben (Index 0 = Zeigefinger neben dem Daumen). pull: Mittelfinger wird gezogen (0..1).
+    glow: (farbe, stärke) für die Fingergelenke (z. B. grün = gesund). point: nur Zeigefinger (Index 0) ausgestreckt – nie Index 1 (Mittelfinger)!"""
+    c.save(); c.translate(x, y); c.scale(-s if mirror else s, s)
+    fingers = [(-78, -150, 34, 150, -8), (-28, -175, 36, 175, -2), (24, -168, 35, 168, 3), (72, -140, 32, 140, 9)]
+    # Handfläche
+    def palm():
+        c.move_to(-110, -60); c.curve_to(-115, 40, -90, 140, -40, 175); c.line_to(60, 175)
+        c.curve_to(110, 140, 120, 40, 112, -60); c.close_path()
+    def finger(i, fx, fy, w, L, ang):
+        c.save(); c.translate(fx, -60); c.rotate(math.radians(ang))
+        ln = L * (0.45 if point and i != 0 else 1) + (24 * pull if i == 1 else 0)
+        rrect(c, -w / 2, -ln, w, ln + 20, w / 2); c.restore()
+    def thumb():
+        c.save(); c.translate(-105, 40); c.rotate(math.radians(-40 - (20 if point else 0)))
+        rrect(c, -20, -120, 40, 135, 20); c.restore()
+    for draw in ([lambda: palm()] + [lambda i=i, f=f: finger(i, *f) for i, f in enumerate(fingers)] + [thumb]):
+        draw(); fill(c, col[0])
+    for i, f in enumerate(fingers):
+        finger(i, *f); stroke(c, col[1], 4)
+    palm(); stroke(c, col[1], 4); thumb(); stroke(c, col[1], 4)
+    if xray > 0:  # Röntgen-Fenster: Knochen sichtbar
+        c.push_group()
+        palm(); fill(c, (0.08, 0.15, 0.3, 0.92))
+        for i, f in enumerate(fingers): finger(i, *f); fill(c, (0.08, 0.15, 0.3, 0.92))
+        thumb(); fill(c, (0.08, 0.15, 0.3, 0.92))
+        for i, (fx, fy, w, L, ang) in enumerate(fingers):
+            c.save(); c.translate(fx, -60); c.rotate(math.radians(ang))
+            ln = L * (0.45 if point and i != 0 else 1) + (24 * pull if i == 1 else 0)
+            segs = [0.0, 0.42, 0.72, 0.95]
+            for a, b in zip(segs, segs[1:]):
+                gap = (18 * pull if i == 1 and a == 0.0 else 0)
+                rrect(c, -w * .22, -ln * b + 6, w * .44, ln * (b - a) - 12 - (gap if a > 0 else 0), w * .2)
+                fill(c, (0.92, 0.96, 1, 0.95))
+            for k, b in enumerate(segs[1:3] + [0.02]):  # Gelenke
+                jy = -ln * b
+                c.arc(0, jy, w * .3, 0, 2 * math.pi)
+                if glow: fill(c, hexc(glow[0], 0.35 + 0.65 * glow[1]))
+                else: fill(c, (0.6, 0.85, 1, 0.5))
+            c.restore()
+        for k in range(4):
+            fx = (-78, -28, 24, 72)[k]
+            rrect(c, fx - 8, -50, 16, 150, 8); fill(c, (0.92, 0.96, 1, 0.9))
+        c.pop_group_to_source(); c.paint_with_alpha(xray)
+    c.restore()
+
+
+def joint_closeup(c, x, y, s, t, gap=0.0, bubble=0.0, pop_=0.0):
+    """Fingergelenk im Querschnitt: zwei Knochenenden, Gelenkflüssigkeit, Gasblase."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    # Kapsel
+    c.save(); c.scale(1, 1 + 0.1 * gap)
+    c.arc(0, 0, 230, 0, 2 * math.pi); fill(c, (1, 1, 1, 0.08))
+    c.arc(0, 0, 230, 0, 2 * math.pi); stroke(c, (1, 1, 1, 0.5), 6)
+    c.restore()
+    # Flüssigkeit
+    c.arc(0, 0, 170 + 20 * gap, 0, 2 * math.pi); fill(c, (0.45, 0.8, 1, 0.35))
+    off = 30 + 50 * gap
+    for sgn in (-1, 1):
+        c.save(); c.translate(0, sgn * off)
+        c.move_to(-110, sgn * 400); c.line_to(-110, sgn * 60)
+        c.curve_to(-110, sgn * -10, 110, sgn * -10, 110, sgn * 60); c.line_to(110, sgn * 400); c.close_path()
+        fill(c, "#f4f1e6")
+        c.move_to(-110, sgn * 400); c.line_to(-110, sgn * 60)
+        c.curve_to(-110, sgn * -10, 110, sgn * -10, 110, sgn * 60); c.line_to(110, sgn * 400)
+        stroke(c, "#c9c2a6", 6)
+        c.restore()
+    if bubble > 0:
+        r = 70 * bubble * (1 - 0.6 * pop_)
+        c.arc(0, 0, r, 0, 2 * math.pi); fill(c, (1, 1, 1, 0.75 * (1 - pop_)))
+        c.arc(-r * .35, -r * .35, r * .25, 0, 2 * math.pi); fill(c, (1, 1, 1, 0.9 * (1 - pop_)))
+        c.arc(0, 0, r, 0, 2 * math.pi); stroke(c, (0.2, 0.6, 0.9, 0.9 * (1 - pop_)), 5)
+    if pop_ > 0:
+        for i in range(10):
+            a = i / 10 * 2 * math.pi; r1 = 90 + 160 * pop_; r2 = r1 + 50
+            c.move_to(math.cos(a) * r1, math.sin(a) * r1); c.line_to(math.cos(a) * r2, math.sin(a) * r2)
+            stroke(c, hexc(YEL, 1 - pop_), 12)
+    c.restore()
+
+
+# ---------- Wasser / Pool ----------
+def pool(c, y, t, col=("#4fd6f0", "#1386b5"), tiles=True):
+    """Pool-Wasser ab Höhe y bis unten, mit Wellen und Lichtkringeln."""
+    c.move_to(0, y)
+    for i in range(0, 55):
+        x = i * 20; c.line_to(x, y + 10 * math.sin(x * 0.02 + t * 2.4))
+    c.line_to(W, H); c.line_to(0, H); c.close_path()
+    g = cairo.LinearGradient(0, y, 0, H); g.add_color_stop_rgba(0, *hexc(col[0], .92)); g.add_color_stop_rgba(1, *hexc(col[1], .97))
+    c.set_source(g); c.fill()
+    rnd = random.Random(7)
+    for i in range(14):
+        cx = rnd.random() * W; cy = y + 60 + rnd.random() * (H - y - 60)
+        w = 60 + rnd.random() * 80
+        c.move_to(cx - w / 2, cy); c.curve_to(cx - w / 4, cy - 12 + 8 * math.sin(t * 2 + i), cx + w / 4, cy + 12, cx + w / 2, cy)
+        stroke(c, (1, 1, 1, 0.35), 5)
+    c.move_to(0, y)
+    for i in range(0, 55):
+        x = i * 20; c.line_to(x, y + 10 * math.sin(x * 0.02 + t * 2.4))
+    stroke(c, (1, 1, 1, 0.8), 6)
+
+def pool_edge(c, y, x0=0, x1=W):
+    rrect(c, x0, y - 30, x1 - x0, 60, 10); fill(c, "#e9f1f5")
+    for i in range(int((x1 - x0) / 80) + 1):
+        c.move_to(x0 + i * 80, y - 30); c.line_to(x0 + i * 80, y + 30); stroke(c, (0.6, 0.7, 0.75, 0.6), 3)
+
+def ring(c, x, y, r, t):
+    """Schwimmring rot-weiß."""
+    c.save(); c.translate(x, y); c.rotate(0.1 * math.sin(t * 2))
+    for i in range(8):
+        a0 = i / 8 * 2 * math.pi; a1 = a0 + math.pi / 4
+        c.arc(0, 0, r, a0, a1); c.arc_negative(0, 0, r * .55, a1, a0); c.close_path()
+        fill(c, RED if i % 2 else WHITE)
+    c.restore()
+
+
+# ---------- Essen ----------
+def plate(c, x, y, s, t, full=1.0):
+    """Teller mit Pommes und Burger-artigem Essen (ohne Marke)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.save(); c.scale(1, 0.35); c.arc(0, 30, 230, 0, 2 * math.pi); fill(c, (0, 0, 0, .25)); c.restore()
+    c.save(); c.scale(1, 0.35); c.arc(0, 0, 230, 0, 2 * math.pi); fill(c, WHITE); c.arc(0, 0, 170, 0, 2 * math.pi); fill(c, "#eef2f6"); c.restore()
+    if full > 0:
+        c.save(); c.scale(full, full)
+        # Burger
+        c.save(); c.translate(-40, -70)
+        c.move_to(-95, 0); c.curve_to(-95, -110, 95, -110, 95, 0); c.close_path(); fill(c, "#e9a23b")
+        for k in range(6): c.arc(-50 + k * 20, -55 + (k % 2) * 14, 4, 0, 2 * math.pi); fill(c, "#fff3c4")
+        rrect(c, -100, 0, 200, 18, 9); fill(c, "#5ec45a")
+        rrect(c, -98, 16, 196, 30, 14); fill(c, "#7a3f1f")
+        rrect(c, -100, 44, 200, 14, 7); fill(c, YEL)
+        rrect(c, -95, 56, 190, 36, 16); fill(c, "#e9a23b")
+        c.restore()
+        # Pommes
+        c.save(); c.translate(120, -40)
+        for k in range(7):
+            c.save(); c.rotate(math.radians(-24 + k * 8)); rrect(c, -9, -130, 18, 120, 6); fill(c, "#ffd34d"); c.restore()
+        c.move_to(-60, -40); c.line_to(60, -40); c.line_to(45, 40); c.line_to(-45, 40); c.close_path(); fill(c, RED)
+        c.restore()
+        c.restore()
+    c.restore()
+
+
+# ---------- Recherche ----------
+def papers(c, x, y, s, n=6, t=0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i in range(n):
+        c.save(); c.translate(0, -i * 22); c.rotate(math.radians(((i * 37) % 9) - 4))
+        rrect(c, -150, -100, 300, 200, 10); fill(c, (0, 0, 0, .15) if i == 0 else WHITE)
+        rrect(c, -150, -104, 300, 200, 10); fill(c, WHITE)
+        for k in range(5):
+            rrect(c, -120, -75 + k * 30, 240 - (k % 3) * 40, 10, 5); fill(c, "#c9d3e0")
+        c.restore()
+    c.restore()
+
+def magnifier(c, x, y, r, ang=-40):
+    c.save(); c.translate(x, y)
+    c.save(); c.rotate(math.radians(ang)); rrect(c, -r * .14, r * 0.95, r * .28, r * 1.1, r * .12); fill(c, "#5a3e2b"); c.restore()
+    c.arc(0, 0, r, 0, 2 * math.pi); fill(c, (0.8, 0.95, 1, 0.35))
+    c.arc(0, 0, r, 0, 2 * math.pi); stroke(c, "#2b2f3a", r * .14)
+    c.arc(-r * .35, -r * .35, r * .22, math.pi, 1.5 * math.pi); stroke(c, (1, 1, 1, .8), r * .08)
+    c.restore()
+
+
+# ---------- Getränk ----------
+def bottle(c, x, y, s, ang=0.0, col="#3e8e41"):
+    """Neutrale Glasflasche ohne Marke."""
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s)
+    c.move_to(-50, 150); c.line_to(-50, -30); c.curve_to(-50, -70, -20, -80, -20, -110); c.line_to(-20, -160)
+    c.line_to(20, -160); c.line_to(20, -110); c.curve_to(20, -80, 50, -70, 50, -30); c.line_to(50, 150); c.close_path()
+    fill(c, col)
+    rrect(c, -50, 10, 100, 70, 6); fill(c, "#f3ead2")
+    text(c, "%", 0, 46, 46, INK)
+    rrect(c, -24, -175, 48, 22, 6); fill(c, "#c9a227")
+    rrect(c, -36, -20, 12, 150, 6); fill(c, (1, 1, 1, .25))
+    c.restore()
+
+
+def zigzag(c, x, y, s, a=1.0, col=YEL):
+    """Schmerz-/Stich-Blitz."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.move_to(-20, -60); c.line_to(15, -10); c.line_to(-8, -5); c.line_to(22, 60); c.line_to(-18, 5); c.line_to(5, 0); c.close_path()
+    fill(c, hexc(col, a)); c.restore()

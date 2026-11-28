@@ -1,0 +1,8 @@
+{"id":"002-tastatur-striche","model":"eleven_v3","mood":"geheimnisvoll","musik":"m03_geheimnisvoll",
+"segments":[
+{"scene":"hook","text":"[whispers] Fass mal auf deine Tastatur. Spürst du die zwei kleinen Striche?"},
+{"scene":"frage","text":"[curious] Auf F und J. Und das ist kein Zufall."},
+{"scene":"antwort","text":"[excited] Da gehören deine Zeigefinger hin! So findest du die Grundposition, ohne hinzuschauen,"},
+{"scene":"blind","text":"und kannst blind mit zehn Fingern tippen. Sogar die Fünf auf dem Ziffernblock hat so einen Strich."},
+{"scene":"cta","text":"Wusstest du das? Folg für mehr!"}
+]}

@@ -1,0 +1,10 @@
+{"id":"004-schwimmen-essen","model":"eleven_v3","mood":"energisch",
+"segments":[
+{"scene":"hook","text":"[excited] Stimmt das? Nach dem Essen musst du dreißig Minuten warten, bevor du schwimmen gehst!"},
+{"scene":"angst","text":"Sonst kriegst du einen Krampf und gehst unter. [curious] Aber was ist da dran?"},
+{"scene":"check","text":"Das Amerikanische Rote Kreuz hat fünfzig Jahre Forschung dazu ausgewertet."},
+{"scene":"ergebnis","text":"[excited] Ergebnis: Essen vor dem Schwimmen macht Ertrinken nicht wahrscheinlicher."},
+{"scene":"aber","text":"Nach einer riesigen Portion kann's höchstens drücken oder Seitenstechen geben."},
+{"scene":"warnung","text":"[serious] Wirklich gefährlich ist was anderes: Alkohol vor dem Schwimmen."},
+{"scene":"urteil","text":"[excited] Also: Mythos! Teil das mit jemandem, der immer noch wartet!"}
+]}

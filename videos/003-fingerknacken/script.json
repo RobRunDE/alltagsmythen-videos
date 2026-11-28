@@ -1,0 +1,9 @@
+{"id":"003-fingerknacken","model":"eleven_v3","mood":"verspielt",
+"segments":[
+{"scene":"hook","text":"[mischievously] Stimmt das? Wenn du ständig mit den Fingern knackst, kriegst du Arthrose!"},
+{"scene":"loop","text":"[curious] Aber was knackt da eigentlich?"},
+{"scene":"blase","text":"In deinen Gelenken ist Flüssigkeit. Ziehst du am Finger, entsteht darin eine kleine Gasblase. Knack!"},
+{"scene":"experiment","text":"Ein Arzt hat sechzig Jahre lang nur die Finger seiner linken Hand geknackt. Die rechte nie."},
+{"scene":"ergebnis","text":"[excited] Am Ende? Keine Arthrose, in keiner Hand. Auch eine größere Studie fand keinen Zusammenhang."},
+{"scene":"urteil","text":"Also: Mythos! Knackst du auch? Schreib's in die Kommentare!"}
+]}
