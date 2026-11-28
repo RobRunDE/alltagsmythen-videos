@@ -6,6 +6,10 @@ def main(folder):
     s = json.load(open(os.path.join(folder, "script.json")))
     el = CFG["elevenlabs"]; model = s.get("model", el.get("model_id", "eleven_v3"))
     text = " ".join(x["text"] for x in s["segments"])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import quota
+    if not quota.check(len(text)):
+        raise SystemExit("ElevenLabs-Kontingent reicht nicht – Produktion gestoppt (siehe Telegram).")
     vs = dict(el.get("voice_settings", {"stability": 0.5, "similarity_boost": 0.8, "speed": 1.15}))
     MOODS = {  # Stimmlage passend zum Thema (in script.json: "mood")
         "energisch":     {"stability": 0.45, "speed": 1.15},

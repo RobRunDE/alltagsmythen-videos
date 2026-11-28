@@ -25,7 +25,7 @@ Du produzierst, vertonst und planst animierte Kurzvideos über **Alltagsmythen, 
 ## Skript-Stil
 - Locker, du-Form, kurze Sätze, keine KI-Floskeln („Tauchen wir ein“, „Faszinierend!“ etc. verboten).
 - 380–520 Zeichen pro Video, der 07:34-Clip eher 300–400 (ElevenLabs-Kontingent wird mit robrun_de geteilt; bei 21 Videos/Woche zählt jedes Zeichen). Zahlen ausschreiben, wenn sie gesprochen werden.
-- ElevenLabs: Stimme **Jonas** (`GpMEuRGYD0oLjmn4ptQZ`), Modell `eleven_v3`, Endpunkt with-timestamps.
+- ElevenLabs: Stimme **Jonas** (`GpMEuRGYD0oLjmn4ptQZ`), Modell `eleven_v3`, Endpunkt with-timestamps. Abo: **Creator, ≈138.700 Credits/Monat**, geteilt mit robrun_de. `tts.py` prüft vor jeder Vertonung per `pipeline/quota.py` den Rest, warnt unter 15 % per Telegram und stoppt, wenn es nicht reicht. Stand jederzeit: `python3 pipeline/quota.py`.
 - **Stimmlage immer ans Thema anpassen** (Nutzerwunsch, verbindlich). In `script.json` ein `"mood"` setzen (`tts.py` passt Stabilität/Tempo an) und die Audio-Tags pro Segment passend wählen:
   - `energisch` (Standard, überraschende Mythen, Fun Facts): `[excited]` am Hook/Urteil, `[curious]` beim Open Loop.
   - `verspielt` (lustige/eklige Alltagsthemen, Toilette, Pupsen, Tiere): `[mischievously]`, `[laughs]` kurz an einer Pointe.
