@@ -1,0 +1,8 @@
+{"id":"005-jeans-tasche","model":"eleven_v3","mood":"geheimnisvoll","musik":"m03_geheimnisvoll",
+"segments":[
+{"scene":"hook","text":"[whispers] Diese winzige Tasche in deiner Jeans... wofür ist die eigentlich?"},
+{"scene":"raten","text":"[curious] Für Münzen? Für Kopfhörer? Nope."},
+{"scene":"antwort","text":"Die gab's schon auf den allerersten Jeans, achtzehnhundertdreiundsiebzig."},
+{"scene":"uhr","text":"Und zwar für die Taschenuhr! Deshalb heißt sie auf Englisch bis heute Watch Pocket."},
+{"scene":"cta","text":"[excited] Jetzt weißt du's! Folg für mehr Alltagsrätsel."}
+]}

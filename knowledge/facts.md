@@ -35,3 +35,11 @@ Format: Behauptung → Ergebnis → Kernaussagen → Quellen (abgerufen am).
 - Mythos stammt aus US-Army-Handbuch (1970: „40–45 %“) bzw. Versuchen in Polar-Anzügen, bei denen nur der Kopf frei war.
 - Mütze ist trotzdem sinnvoll – wie jede Kleidung.
 - Quellen (27.11.2026): BMJ 2008 (Vreeman & Carroll); Live Science; Cleveland Clinic; The Guardian.
+
+## 007 Mit Karotten sieht man im Dunkeln besser → JEIN
+- Karotten enthalten Beta-Carotin, das der Körper zu Vitamin A umbaut; Vitamin A ist nötig für den Sehfarbstoff Rhodopsin (Sehen bei wenig Licht). Vitamin-A-Mangel führt zu Nachtblindheit.
+- Wer ausreichend Vitamin A hat, bekommt durch zusätzliche Karotten keine bessere Nachtsicht.
+- Ursprung: Im Zweiten Weltkrieg schossen britische Nachtjäger dank neuem Bord-Radar viele deutsche Bomber ab; das britische Informationsministerium verbreitete stattdessen, die Piloten äßen viele Karotten (ob es die Deutschen täuschen sollte, ist umstritten – Video sagt nur „offiziell hieß es“).
+- Quellen (28.11.2026): Smithsonian Magazine „Carrots Can't Help You See in the Dark…“; Scientific American „Fact or Fiction?: Carrots Improve Your Vision“; Live Science „Can carrots give you night vision?“; Atlas Obscura.
+
+Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of History“ + Britannica „Why do jeans have that tiny pocket?“ bestätigen Taschenuhr/Watch Pocket; Cleveland Clinic „Body heat loss“ + Live Science bestätigen ~10 % Kopf-Anteil.

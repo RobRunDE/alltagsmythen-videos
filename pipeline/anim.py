@@ -238,6 +238,8 @@ def captions(c, words, t, keys, y=330):
     key = s.replace("’", "'") in keys
     c.save(); c.translate(W / 2, y); c.scale(sc, sc)
     size = 84
+    font(c, size); fit = 960 / max(1, text_w(c, s) + 60)  # lange Wörter (z. B. Jahreszahlen) passend verkleinern
+    if fit < 1: size = int(size * fit)
     if key:
         font(c, size); tw = text_w(c, s); w, h = tw + 60, size * 1.45
         rrect(c, -w / 2, -h / 2 + 9, w, h, 22); fill(c, (0, 0, 0, .35))

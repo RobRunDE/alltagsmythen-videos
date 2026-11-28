@@ -1,0 +1,9 @@
+{"id":"006-waerme-kopf","model":"eleven_v3","mood":"gemuetlich","musik":"m05_gemuetlich",
+"segments":[
+{"scene":"hook","text":"[warmly] Stimmt das? Über den Kopf verlierst du fast die Hälfte deiner Körperwärme?"},
+{"scene":"muetze","text":"Deshalb: immer Mütze auf! [curious] Aber was sagt die Forschung?"},
+{"scene":"flaeche","text":"Dein Kopf macht nur etwa zehn Prozent deiner Hautfläche aus."},
+{"scene":"waerme","text":"Und Wärme geht ungefähr da verloren, wo Haut frei liegt. Egal ob Kopf, Arme oder Beine."},
+{"scene":"herkunft","text":"Der Mythos stammt aus alten Militär-Tests: Die Leute steckten in Kälteanzügen, nur der Kopf war frei."},
+{"scene":"urteil","text":"[excited] Also: Mythos! Die Mütze hilft trotzdem, wie jede Kleidung. Speicher dir das für den Winter!"}
+]}

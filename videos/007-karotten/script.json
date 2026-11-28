@@ -1,0 +1,36 @@
+{
+"id": "007-karotten",
+"model": "eleven_v3",
+"mood": "geheimnisvoll",
+"musik": "m06_spannung",
+"segments": [
+{
+"scene": "hook",
+"text": "[whispers] Stimmt das? Wer viele Karotten isst, sieht im Dunkeln besser?"
+},
+{
+"scene": "krieg",
+"text": "[curious] Der Ursprung: ein Geheimnis aus dem Zweiten Weltkrieg."
+},
+{
+"scene": "radar",
+"text": "Britische Nachtjäger schossen plötzlich viele Bomber ab. Der wahre Grund: neues Radar."
+},
+{
+"scene": "tarnung",
+"text": "Offiziell hieß es aber: Die Piloten essen einfach viele Karotten!"
+},
+{
+"scene": "wahr",
+"text": "Was stimmt: Karotten liefern Vitamin A. Und ohne Vitamin A sieht man im Dunkeln schlecht."
+},
+{
+"scene": "aber",
+"text": "Aber wer genug davon hat, kriegt durch extra Karotten keine Nachtsicht."
+},
+{
+"scene": "urteil",
+"text": "[excited] Also: Jein! Gesund ja, Superkraft nein. Hättest du's gewusst? Schreib's unten!"
+}
+]
+}

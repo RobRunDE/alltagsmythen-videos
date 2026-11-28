@@ -10,20 +10,16 @@ Posting ab 28.11.2026 (vorgezogen auf Wunsch): täglich 07:34 · 12:33 · 19:03 
 | Sa 28.11. | 12:33 | 003 | Macht Fingerknacken Arthrose? | Mythos-Check | ✅ eingeplant |
 | Sa 28.11. | 19:03 | 004 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | ✅ eingeplant |
 
-## Woche 29.11.–05.12. (erster normaler Plan)
-**Achtung:** F/J-Striche, Fingerknacken und Schwimmen wurden am 28.11. produziert (Ordner 002–004) – NICHT erneut produzieren. Offen aus dieser Liste: Jeans-Minitasche, Wärme über den Kopf; Rest aus dem Backlog. Nächste freie Ordnernummer: 005.
-| Datum | Uhrzeit | Nr. | Thema | Format | Hook-Idee | Hook-Farbe | Stimmlage |
+## Woche 29.11.–05.12.
+Nächste freie Ordnernummer: 008. Rotation beachten (Hook-Farbe, Hook-Typ, Hauptfigur, Urteil).
+| Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
-| So 29.11. | 19:00 | 002 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | „30 MINUTEN WARTEN?“ – Kind am Beckenrand, Mama hält es fest | Türkis/Pool | energisch, Warnung zu Alkohol ernst |
-| Mo 30.11. | 19:04 | 003 | Warum haben F und J kleine Striche? | Alltagsfrage | „DIESE 2 STRICHE?“ – Zoom auf Tastatur | Navy | geheimnisvoll → energisch |
-| Di 01.12. | 19:03 | 004 | Macht Fingerknacken Arthritis? | Mythos-Check | „KNACK!“ – Röntgen-Hand, Arzt mit 60-Jahre-Experiment | Plum | verspielt (Knack-Geräusch-Pointe) |
-| Fr 04.12. | 19:00 | 005 | Wofür ist die Mini-Tasche in der Jeans? | Alltagsfrage | „WOFÜR IST DIE?“ – Jeans mit Lupe, Taschenuhr-Enthüllung | Denim-Blau | geheimnisvoll |
-| Sa 05.12. | 19:03 | 006 | Verliert man die meiste Wärme über den Kopf? | Mythos-Check (Winter) | „50 % ÜBER DEN KOPF?“ – frierender Mann mit Wärmebild | Eisblau | gemuetlich |
-
-Alle Fakten belegt in `knowledge/facts.md` (002–006).
+| So 29.11. | 07:34 | 005 | Wofür ist die Mini-Tasche in der Jeans? | Alltagsfrage (23 s) | Denim-Blau | geheimnisvoll / m03 | ✅ eingeplant |
+| So 29.11. | 12:33 | 006 | Verliert man die meiste Wärme über den Kopf? | Mythos-Check (Winter) | Eisblau, Schnee | gemuetlich / m05 | ✅ eingeplant |
+| So 29.11. | 19:03 | 007 | Sieht man mit Karotten im Dunkeln besser? | Mythos-Check → JEIN | Nachthimmel | geheimnisvoll / m06 | ✅ eingeplant |
+| Mo 30.11. | 07:34 / 12:33 / 19:03 | 008–010 | aus Backlog (Vorschlag: Himmel blau? · Haare dicker nach Rasur? · 10 % Gehirn?) | | | | offen |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
-- Sieht man mit Karotten besser im Dunkeln? (Mythos, WWII-Propaganda)
 - Warum ist der Himmel blau? (Alltagsfrage)
 - Wofür ist das kleine Loch im Flugzeugfenster? (Alltagsfrage)
 - Werden Haare dicker, wenn man sie rasiert? (Mythos)
@@ -41,3 +37,19 @@ Alle Fakten belegt in `knowledge/facts.md` (002–006).
 - Muss man 8 Gläser Wasser am Tag trinken? (Mythos/Jein)
 - Warum sind Stoppschilder rot / achteckig? (Alltagsfrage)
 - Fällt Toast immer auf die Butterseite? (Jein)
+- Warum beschlagen Brillen, wenn man reinkommt? (Alltagsfrage, Winter – Kondensation)
+- Kann man bei Kälte wirklich eine Erkältung bekommen? (Jein – Viren vs. Kälte)
+- Macht Schokolade Pickel? (Mythos/Jein)
+- Warum ist Schnee weiß, obwohl Eis durchsichtig ist? (Alltagsfrage)
+- Wachsen Haare und Nägel nach dem Tod weiter? (Mythos)
+- Warum hat man nach dem Baden schrumpelige Finger? (Alltagsfrage – Nervensystem/Grip)
+- Zieht ein Magnet Blut an, weil Eisen drin ist? (Mythos)
+- Ist Glas eine Flüssigkeit, die langsam fließt? (Mythos – alte Kirchenfenster)
+- Warum klebt die Zunge an gefrorenem Metall? (Alltagsfrage, Winter)
+- Sind Fledermäuse blind? (Mythos)
+- Warum riecht es nach Regen? (Alltagsfrage – Petrichor/Geosmin)
+- Kann man einen Ohrwurm loswerden, indem man Kaugummi kaut? (Fakt/Jein – Studie Univ. Reading)
+- Fettbrand mit Wasser löschen? (Gefährlich! – Sicherheitsthema, Stimmlage ernst)
+- Warum gähnen Hunde, wenn wir gähnen? (Alltagsfrage, ansteckendes Gähnen bei Hunden)
+- Warum knistert Wolle im Winter? (Alltagsfrage – statische Aufladung)
+
