@@ -33,8 +33,9 @@ def send(token, chat, text):
 
 
 def title_of(text):
-    t = re.sub(r"#\S+", "", (text or "").split("\n")[0]).strip()
-    return re.sub(r"\s+", " ", t)
+    t = re.sub(r"#\S+", "", (text or "").split("\n")[0])
+    t = re.split(r"[\U0001F000-\U0001FFFF\u2600-\u27BF\u2B00-\u2BFF\u2300-\u23FF]", t)[0]  # bis zum ersten Emoji
+    return re.sub(r"\s+", " ", t).strip() or "Neues Video"
 
 
 def main(path):
