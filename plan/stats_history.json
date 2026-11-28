@@ -1,0 +1,19 @@
+[
+ {
+  "date": "2026-11-28",
+  "time": "20:41",
+  "source": "Buffer (metricsUpdatedAt 2026-11-28T19:04:49Z)",
+  "posts_online": 4,
+  "d7": {"posts": 4, "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": null, "reach": 0, "watch_time_min": 2.08, "avg_watch_s": 12.48},
+  "d30": {"posts": 4, "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": null, "reach": 0, "watch_time_min": 2.08, "avg_watch_s": 12.48},
+  "per_post": {
+   "001-kaugummi": {"dur_s": 29.1, "views": 0, "likes": 0, "watch_time_min": 0.88, "avg_watch_s": 13.34},
+   "002-tastatur-striche": {"dur_s": 27.1, "views": 0, "likes": 0, "watch_time_min": 0.53, "avg_watch_s": 16.36},
+   "003-fingerknacken": {"dur_s": 35.4, "views": 0, "likes": 0, "watch_time_min": 0.67, "avg_watch_s": 20.2},
+   "004-schwimmen-essen": {"dur_s": 34.8, "views": 0, "likes": 0, "watch_time_min": 0.0, "avg_watch_s": 0.0}
+  },
+  "queue": ["005 2026-11-29 07:34", "006 2026-11-29 12:33", "007 2026-11-29 19:03"],
+  "open_approvals": 0,
+  "note": "Erster Bericht. Views=0 trotz Watchtime>0 -> Buffer-Zähler hinken nach. Saves liefert Buffer nicht."
+ }
+]
