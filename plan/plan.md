@@ -1,14 +1,17 @@
 # Redaktionsplan @stimmtdas_de
 
-Posting ab 29.11.2026: täglich 07:34 · 12:33 · 19:03 (3 Videos/Tag). Die Themen unten werden ab Sonntag auf die neuen Slots verteilt; der tägliche Produktionslauf ergänzt aus dem Backlog.
+Posting ab 28.11.2026 (vorgezogen auf Wunsch): täglich 07:34 · 12:33 · 19:03 (3 Videos/Tag). Die Themen unten werden ab Sonntag auf die neuen Slots verteilt; der tägliche Produktionslauf ergänzt aus dem Backlog.
 
 ## Diese Woche (Start)
 | Datum | Uhrzeit | Nr. | Thema | Format | Status |
 |---|---|---|---|---|---|
 | Fr 27.11. | 21:33 | 001 | Bleibt Kaugummi 7 Jahre im Magen? | Mythos-Check | ✅ veröffentlicht (auf Wunsch vorgezogen) |
-| Sa 28.11. | – | – | frei | – | – |
+| Sa 28.11. | 07:34 | 002 | Warum haben F und J kleine Striche? | Wusstest du? | ✅ eingeplant |
+| Sa 28.11. | 12:33 | 003 | Macht Fingerknacken Arthrose? | Mythos-Check | ✅ eingeplant |
+| Sa 28.11. | 19:03 | 004 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | ✅ eingeplant |
 
 ## Woche 29.11.–05.12. (erster normaler Plan)
+**Achtung:** F/J-Striche, Fingerknacken und Schwimmen wurden am 28.11. produziert (Ordner 002–004) – NICHT erneut produzieren. Offen aus dieser Liste: Jeans-Minitasche, Wärme über den Kopf; Rest aus dem Backlog. Nächste freie Ordnernummer: 005.
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Idee | Hook-Farbe | Stimmlage |
 |---|---|---|---|---|---|---|---|
 | So 29.11. | 19:00 | 002 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | „30 MINUTEN WARTEN?“ – Kind am Beckenrand, Mama hält es fest | Türkis/Pool | energisch, Warnung zu Alkohol ernst |

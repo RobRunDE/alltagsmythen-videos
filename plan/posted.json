@@ -4,5 +4,23 @@
   "buffer_post_id": "6b09e917585cafb820dd5662",
   "mode": "shareNow",
   "at": "2026-11-27T21:33+01:00"
+ },
+ {
+  "id": "002",
+  "buffer_post_id": "6b0a35c3eab081a3f5154fb3",
+  "mode": "customScheduled",
+  "at": "2026-11-28T07:34+01:00"
+ },
+ {
+  "id": "003",
+  "buffer_post_id": "6b0a35c42a2e4f66caeed747",
+  "mode": "customScheduled",
+  "at": "2026-11-28T12:33+01:00"
+ },
+ {
+  "id": "004",
+  "buffer_post_id": "6b0a35c4eada83daa6b7fbbf",
+  "mode": "customScheduled",
+  "at": "2026-11-28T19:03+01:00"
  }
 ]
