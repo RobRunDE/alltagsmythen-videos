@@ -1,0 +1,28 @@
+[
+  {
+    "zeit": "2026-11-30T19:19:00+01:00",
+    "post_id": "6b0d649f983faafe6db75406",
+    "slot": "2026-11-30 15:33 (020-brille-beschlagen)",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "link": "https://tiktok.com/@stimmtdas_de/video/7713972552401571105"
+  },
+  {
+    "zeit": "2026-11-30T19:19:00+01:00",
+    "post_id": "6b0d64a09a70944e1abbd983",
+    "slot": "2026-11-30 17:33 (021-goldfisch)",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "link": "https://tiktok.com/@stimmtdas_de/video/7714003494855855399"
+  },
+  {
+    "zeit": "2026-11-30T19:19:00+01:00",
+    "post_id": null,
+    "slot": "2026-11-30 19:03 (008-gehirn-10-prozent)",
+    "ok": false,
+    "fehler": "Kein Buffer-Post für den Slot; 008 nur vorbereitet (kein vo.mp3/video.mp4/meta.json)",
+    "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
+  }
+]
