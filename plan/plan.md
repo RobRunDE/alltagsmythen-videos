@@ -17,8 +17,8 @@ Nächste freie Ordnernummer: 008. Rotation beachten (Hook-Farbe, Hook-Typ, Haupt
 | So 29.11. | 07:34 | 005 | Wofür ist die Mini-Tasche in der Jeans? | Alltagsfrage (23 s) | Denim-Blau | geheimnisvoll / m03 | ✅ eingeplant |
 | So 29.11. | 12:33 | 006 | Verliert man die meiste Wärme über den Kopf? | Mythos-Check (Winter) | Eisblau, Schnee | gemuetlich / m05 | ✅ eingeplant |
 | So 29.11. | 19:03 | 007 | Sieht man mit Karotten im Dunkeln besser? | Mythos-Check → JEIN | Nachthimmel | geheimnisvoll / m06 | ✅ eingeplant |
-| Mo 30.11. | 15:33 | 020 | Warum beschlagen Brillen, wenn man reinkommt? | Alltagsfrage (Sonderslot, im Chat produziert) | | | in Arbeit |
-| Mo 30.11. | 17:33 | 021 | Haben Goldfische nur 3 Sekunden Gedächtnis? | Mythos-Check (Sonderslot, im Chat produziert) | | | in Arbeit |
+| Mo 30.11. | 15:33 | 020 | Warum beschlagen Brillen, wenn man reinkommt? | Alltagsfrage (Sonderslot, im Chat produziert) | | | ✅ eingeplant |
+| Mo 30.11. | 17:33 | 021 | Haben Goldfische nur 3 Sekunden Gedächtnis? | Mythos-Check (Sonderslot, im Chat produziert) | | | ✅ eingeplant |
 | Mo 30.11. | 19:03 / Di 01.12. 07:34 / 12:33 / 19:03 | 008–011 | aus Backlog (Vorschlag: Himmel blau? · Haare dicker nach Rasur? · 10 % Gehirn?) | | | | offen |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
