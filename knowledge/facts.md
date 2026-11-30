@@ -54,3 +54,9 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Goldfische behalten Gelerntes mindestens drei Monate, lassen sich trainieren und können die Uhrzeit einschätzen. Quelle: BBC Discover Wildlife „Do goldfish really only have a 3 second memory?“; ScienceBlog „Goldfish memory myth“ (abgerufen 30.11.2026).
 - Studie Universität Plymouth 1994: Goldfische lernten, einen Hebel für Futter zu drücken; als der Hebel nur noch eine Stunde am Tag Futter gab, passten sie sich an diese Zeit an. Quelle: ScienceBlog (s. o.); Discover Wildlife („can tell the time“).
 - Die Zahl im Mythos schwankt (2, 3 oder 10 Sekunden). Quelle: Live Science, ScienceBlog (Zitat Culum Brown).
+
+## 008 Wir nutzen nur 10 % unseres Gehirns → MYTHOS
+- Bildgebung (fMRI/PET) zeigt: fast alle Hirnbereiche sind aktiv, auch bei einfachen Tätigkeiten und im Schlaf. Quellen: Universität Basel, Uni Nova 148 „Faktencheck: Wie viel Hirn nutzen wir wirklich?“; The Conversation „Monday's medical myth: we only use 10% of our brain“ (abgerufen 30.11.2026).
+- Gehirn ≈ 2 % des Körpergewichts, verbraucht ≈ 20 % der Energie (in Ruhe). Quellen: MIT McGovern Institute „Do we use only 10 percent of our brain?“ (2024); Stiftung Warentest test.de (2–2,5 % Körpergewicht, 20 % Energie); CORDIS/EU (abgerufen 30.11.2026). (Scientific American/Barry Gordon nennt 3 % – Video sagt „etwa zwei Prozent“.)
+- Schon kleine Schäden in bestimmten Hirnregionen führen zu Ausfällen (Sprechen, Bewegung, Erkennen). Quellen: techno-science.net unter Verweis auf MIT McGovern; Beyerstein-Belege zu Hirnschäden (Wikipedia „Ten percent of the brain myth“) (abgerufen 30.11.2026).
+- Ursprung unklar; William James (um 1908) sprach von „einem Bruchteil“ der Ressourcen, nannte keine Prozentzahl (Uni Basel).

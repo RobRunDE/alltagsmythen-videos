@@ -11,7 +11,7 @@ Posting ab 28.11.2026 (vorgezogen auf Wunsch): täglich 07:34 · 12:33 · 19:03 
 | Sa 28.11. | 19:03 | 004 | 30 Min. nach dem Essen nicht schwimmen? | Mythos-Check | ✅ eingeplant |
 
 ## Woche 29.11.–05.12.
-Nächste freie Ordnernummer: 008. Rotation beachten (Hook-Farbe, Hook-Typ, Hauptfigur, Urteil).
+Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-Farbe, Hook-Typ, Hauptfigur, Urteil).
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
 | So 29.11. | 07:34 | 005 | Wofür ist die Mini-Tasche in der Jeans? | Alltagsfrage (23 s) | Denim-Blau | geheimnisvoll / m03 | ✅ eingeplant |
@@ -19,7 +19,8 @@ Nächste freie Ordnernummer: 008. Rotation beachten (Hook-Farbe, Hook-Typ, Haupt
 | So 29.11. | 19:03 | 007 | Sieht man mit Karotten im Dunkeln besser? | Mythos-Check → JEIN | Nachthimmel | geheimnisvoll / m06 | ✅ eingeplant |
 | Mo 30.11. | 15:33 | 020 | Warum beschlagen Brillen, wenn man reinkommt? | Alltagsfrage (Sonderslot, im Chat produziert) | | | ✅ eingeplant |
 | Mo 30.11. | 17:33 | 021 | Haben Goldfische nur 3 Sekunden Gedächtnis? | Mythos-Check (Sonderslot, im Chat produziert) | | | ✅ eingeplant |
-| Mo 30.11. | 19:03 / Di 01.12. 07:34 / 12:33 / 19:03 | 008–011 | aus Backlog (Vorschlag: Himmel blau? · Haare dicker nach Rasur? · 10 % Gehirn?) | | | | offen |
+| Mo 30.11. | 19:03 | 008 | Nutzen wir nur 10 % unseres Gehirns? | Mythos-Check | Violett | energisch | vorbereitet (Skript, Fakten, scenes.py) – fehlt: tts.py, render, QC, Einplanen |
+| Di 01.12. | 07:34 / 12:33 / 19:03 | 009–011 | aus Backlog (Vorschlag: schrumpelige Finger · Haare dicker nach Rasur? · Blitz nie zweimal?) | | | | offen |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)

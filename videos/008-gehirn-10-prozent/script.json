@@ -1,0 +1,9 @@
+{"id":"008-gehirn-10-prozent","model":"eleven_v3","mood":"energisch",
+"segments":[
+{"scene":"hook","text":"[excited] Stimmt das? Wir nutzen nur zehn Prozent unseres Gehirns!"},
+{"scene":"loop","text":"[curious] Dann wären wir ja alle heimliche Genies. Aber was zeigen Hirnscans?"},
+{"scene":"scan","text":"Im Scan sind fast alle Bereiche aktiv. Sogar, wenn du schläfst."},
+{"scene":"energie","text":"Dein Gehirn ist nur etwa zwei Prozent deines Körpergewichts, verbraucht aber rund zwanzig Prozent deiner Energie. Ziemlich teuer für ein Organ, das angeblich Pause macht."},
+{"scene":"schaden","text":"Und schon kleine Verletzungen im Gehirn können Fähigkeiten kosten. Da ist nichts überflüssig."},
+{"scene":"urteil","text":"Also: Mythos! Teil das mit jemandem, der noch an die zehn Prozent glaubt."}
+]}

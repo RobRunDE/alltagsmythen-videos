@@ -324,3 +324,84 @@ def pellets(c, x, y, t, n=8, start=0.0, seed=2):
         if p <= 0: continue
         px = x + rnd.uniform(-60, 60) + 10 * math.sin(p * 4 + i); py = y + min(p, 1.6) * 260
         c.arc(px, py, 11, 0, 2 * math.pi); fill(c, "#b5651d")
+
+
+# ---------- Gehirn (008) ----------
+BRAIN = ("#ffb3c7", "#d9628a")
+BRAIN_REGIONS = [(-0.55, -0.25), (-0.15, -0.5), (0.3, -0.45), (0.62, -0.1), (0.45, 0.3), (0.0, 0.15), (-0.45, 0.25), (-0.1, -0.1)]
+
+
+def brain(c, x, y, s, t, lit=0.0, n_lit=None, glow_col=YEL, face=None, sleep=0.0, bandage=0.0, scale=1.0):
+    """Cartoon-Gehirn, Breite ≈ 2*s. lit 0..1 = Anteil der leuchtenden Bereiche (oder n_lit = Anzahl)."""
+    if scale <= 0.01: return
+    import math
+    from anim import fill, stroke, hexc, text, INK, WHITE
+    c.save(); c.translate(x, y); c.scale(s * scale, s * scale)
+    def blob():
+        c.new_path()
+        pts = []
+        for i in range(48):
+            a = i / 48 * 2 * math.pi
+            r = 1 + 0.06 * math.sin(a * 9)
+            pts.append((math.cos(a) * r, math.sin(a) * r * 0.78))
+        c.move_to(*pts[0])
+        for p in pts[1:]: c.line_to(*p)
+        c.close_path()
+    # Stamm/Kleinhirn
+    c.arc(0.45, 0.62, 0.28, 0, 2 * math.pi); fill(c, "#e98aa8")
+    c.rectangle(-0.05, 0.6, 0.18, 0.45); fill(c, "#e98aa8")
+    c.save(); c.translate(0, 0.04); blob(); c.restore(); fill(c, (0, 0, 0, 0.18))
+    blob(); fill(c, BRAIN[0])
+    # Regionen leuchten
+    k = len(BRAIN_REGIONS) if n_lit is None else n_lit
+    if n_lit is None: k = int(round(lit * len(BRAIN_REGIONS) + 0.49)) if lit > 0 else 0
+    for i, (rx, ry) in enumerate(BRAIN_REGIONS[:k]):
+        p = 0.75 + 0.25 * math.sin(t * 4 + i * 1.7)
+        for rr_, a in ((0.36, 0.25), (0.26, 0.45), (0.16, 0.8)):
+            c.arc(rx, ry, rr_, 0, 2 * math.pi)
+            col = hexc(glow_col); c.set_source_rgba(col[0], col[1], col[2], a * p); c.fill()
+    # Windungen
+    c.set_line_cap(1)
+    for i in range(7):
+        yy = -0.55 + i * 0.18
+        c.move_to(-0.85, yy)
+        for j in range(1, 9):
+            xx = -0.85 + j * 0.21
+            c.line_to(xx, yy + 0.07 * math.sin(j * 1.9 + i))
+    c.save(); blob(); c.clip()
+    stroke(c, BRAIN[1], 0.035)
+    c.restore()
+    c.move_to(0, -0.78); c.curve_to(0.05, -0.4, -0.05, 0.2, 0.02, 0.76); stroke(c, BRAIN[1], 0.05)
+    blob(); stroke(c, "#b2405f", 0.06)
+    if face:
+        ey = 0.05
+        if face == "sleep":
+            for sx in (-0.3, 0.3):
+                c.arc(sx, ey, 0.09, 0.2, math.pi - 0.2); stroke(c, INK, 0.045)
+        else:
+            for sx in (-0.3, 0.3):
+                c.arc(sx, ey, 0.1, 0, 2 * math.pi); fill(c, WHITE)
+                c.arc(sx + 0.02, ey + 0.02, 0.055, 0, 2 * math.pi); fill(c, INK)
+        if face == "happy":
+            c.arc(0, 0.22, 0.14, 0.2, math.pi - 0.2); stroke(c, INK, 0.045)
+        elif face == "sweat":
+            c.arc(0, 0.3, 0.08, math.pi + 0.3, -0.3); stroke(c, INK, 0.045)
+            c.move_to(0.72, -0.3); c.curve_to(0.82, -0.12, 0.62, -0.08, 0.72, -0.3); fill(c, "#7fd3ff")
+        elif face != "sleep":
+            c.move_to(-0.1, 0.27); c.line_to(0.1, 0.27); stroke(c, INK, 0.045)
+    if sleep > 0:
+        for i in range(3):
+            ph = (t * 0.6 + i / 3) % 1
+            c.save(); c.translate(0.7 + ph * 0.5, -0.7 - ph * 0.6)
+            text(c, "Z", 0, 0, 0.0001 + (0.18 + i * 0.05), WHITE) if False else None
+            c.restore()
+    if bandage > 0:
+        c.save(); c.translate(-0.45, -0.35); c.rotate(-0.5); c.scale(bandage, bandage)
+        c.rectangle(-0.32, -0.1, 0.64, 0.2); fill(c, "#ffe2b8"); c.rectangle(-0.32, -0.1, 0.64, 0.2); stroke(c, "#c99c5c", 0.03)
+        c.rectangle(-0.1, -0.1, 0.2, 0.2); fill(c, "#f1c58a")
+        c.restore()
+    c.restore()
+    if sleep > 0:
+        for i in range(3):
+            ph = (t * 0.6 + i / 3) % 1
+            text(c, "Z", x + s * (0.75 + ph * 0.6), y - s * (0.75 + ph * 0.7), int(40 + 30 * ph), (1, 1, 1, sleep * (1 - ph)), outline=INK, ow=6)
