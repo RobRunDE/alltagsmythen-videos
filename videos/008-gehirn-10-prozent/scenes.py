@@ -9,7 +9,7 @@ from sceneutil import Timing, bump
 HERE = os.path.dirname(os.path.abspath(__file__))
 TM = Timing(HERE); WORDS = TM.words; rel = TM.rel; END = TM.end; ST = TM.st; SEGS = TM.segs
 KEYS = {"STIMMT", "ZEHN", "PROZENT", "GEHIRNS", "GENIES", "HIRNSCANS", "SCAN", "ALLE", "SCHLÄFST", "ZWEI", "ZWANZIG",
-        "ENERGIE", "TEUER", "PAUSE", "VERLETZUNGEN", "FÄHIGKEITEN", "ÜBERFLÜSSIG", "MYTHOS", "TEIL"}
+        "ENERGIE", "TEUER", "PAUSE", "VERLETZUNGEN", "FÄHIGKEITEN", "ÜBERFLÜSSIG", "MYTHOS", "TEIL", "ZAHL", "BRUCHTEIL", "NIE", "ANGEDICHTET", "EINSTEIN", "NIRGENDS", "KONZENTRIERST", "KAUM"}
 VIOLET = ("#9d7bff", "#3b1f8f")
 SCAN = ("#1e2f4a", "#070d18")
 
@@ -85,6 +85,57 @@ def schaden(c, u, d, t):
     chip(c, "NICHTS ÜBERFLÜSSIG", W / 2, 1700, 56, bg=GREEN, icon=icon_check, scale=pop(u, tu - 0.3))
 
 
+def loop2(c, u, d, t):
+    tz = rel("zahl", "loop2")
+    for i in range(6):
+        a = t * 1.5 + i * 1.05
+        text(c, "?", W / 2 + 330 * math.cos(a), 1150 + 260 * math.sin(a), 90, (1, 1, 1, 0.8), outline=INK, ow=10)
+    c.save(); c.translate(W / 2, 1150); s = max(0.001, pop(u, tz - 0.3) * (1 + 0.05 * math.sin(t * 5))); c.scale(s, s)
+    text(c, "10 %", 0, 0, 220, YEL, outline=INK, ow=24); c.restore()
+    chip(c, "WOHER KOMMT DAS?", W / 2, 1620, 60, bg=WHITE, scale=pop(u, 0.2))
+
+
+def ursprung(c, u, d, t):
+    tb = rel("bruchteil", "ursprung"); tn = rel("nie", "ursprung"); ta = rel("angedichtet", "ursprung")
+    # altes Buch
+    c.save(); c.translate(W / 2, 1060); c.rotate(-0.06)
+    rrect(c, -300, -200 + 14, 600, 400, 24); fill(c, (0, 0, 0, .3))
+    rrect(c, -300, -200, 600, 400, 24); fill(c, "#8b5a2b")
+    rrect(c, -280, -185, 560, 370, 16); fill(c, "#f4e6c3")
+    c.move_to(0, -185); c.line_to(0, 185); stroke(c, "#c9b07a", 6)
+    for i in range(6):
+        c.move_to(-250, -120 + i * 45); c.line_to(-40, -120 + i * 45); stroke(c, "#bfa77a", 6)
+        c.move_to(40, -120 + i * 45); c.line_to(250, -120 + i * 45); stroke(c, "#bfa77a", 6)
+    c.restore()
+    calendar(c, 230, 760, 110, "1908", "UM", top_col="#8b5a2b", scale=pop(u, 0.1))
+    chip(c, "„NUR EIN BRUCHTEIL“", W / 2, 1360, 54, bg=WHITE, scale=pop(u, tb - 0.2))
+    if u > tn - 0.1:
+        c.save(); c.translate(820, 780); c.scale(max(0.001, pop(u, tn - 0.1)), max(0.001, pop(u, tn - 0.1)))
+        text(c, "10 %", 0, 0, 110, WHITE, outline=INK, ow=14); c.restore()
+        big_x(c, 820, 780, 110, a=min(1, (u - tn) * 3))
+    chip(c, "SPÄTER ERFUNDEN", W / 2, 1560, 58, bg=RED, fg=WHITE, icon=icon_x, scale=pop(u, ta - 0.2))
+
+
+def einstein(c, u, d, t):
+    tb = rel("belegt", "einstein")
+    # anonymer Wissenschaftler (keine echte Person)
+    person(c, W / 2, 1700, 0.75, t, kind="man", mood="happy", shirt=("#ffffff", "#bbbbbb"))
+    speech_bubble(c, W / 2 + 80, 820, 520, 220, "„10 %!“", 90, scale=pop(u, 0.2))
+    chip(c, "ZITAT NICHT BELEGT", W / 2, 1150, 58, bg=YEL, icon=icon_warn, scale=pop(u, tb - 0.2))
+
+
+def denken(c, u, d, t):
+    tk = rel("konzentrierst", "denken"); tm = rel("kaum", "denken"); ts = rel("sowieso", "denken")
+    brain(c, W / 2, 1000, 260, t, n_lit=8, face="happy")
+    # Energie-Balken: Ruhe vs. Konzentration
+    for i, (lab, v, x) in enumerate((("RUHE", 0.80, 340), ("KONZENTRIERT", 0.86, 740))):
+        s = ease_out(prog(u, tk - 0.2 + i * 0.4, 0.7))
+        rrect(c, x - 70, 1700 - 380 * v * s, 140, 380 * v * s, 20); fill(c, YEL if i == 0 else "#ff9f43")
+        text(c, lab, x, 1750, 40, WHITE, outline=INK, ow=8)
+    chip(c, "KAUM MEHR ENERGIE", W / 2, 680, 56, bg=WHITE, scale=pop(u, tm - 0.2))
+    chip(c, "ARBEITET IMMER", W / 2, 1360, 56, bg=GREEN, icon=icon_check, scale=pop(u, ts - 0.2))
+
+
 def urteil(c, u, d, t):
     s = pop(u, 0.0)
     if s > 0.01:
@@ -101,7 +152,8 @@ def urteil(c, u, d, t):
 
 
 FN = {"hook": (hook, VIOLET), "loop": (loop, ORANGE), "scan": (scan, SCAN), "energie": (energie, SKY),
-      "schaden": (schaden, DENIM), "urteil": (urteil, VIOLET)}
+      "schaden": (schaden, DENIM), "loop2": (loop2, ORANGE), "ursprung": (ursprung, ("#c9a26b", "#4a2f14")),
+      "einstein": (einstein, MINT), "denken": (denken, SCAN), "urteil": (urteil, VIOLET)}
 
 
 def sfx_events():
@@ -109,6 +161,8 @@ def sfx_events():
     ev += [(TM.at("zehn", "hook") - 0.1, "pop_1"), (TM.at("hirnscans", "loop") - 0.2, "ding_richtig"),
            (TM.at("alle", "scan") - 0.3, "level_up"), (TM.at("zwanzig", "energie") - 0.1, "pop_1"),
            (TM.at("verletzungen", "schaden") - 0.1, "buzzer_falsch"),
+           (TM.at("zahl", "loop2") - 0.3, "riser"), (TM.at("bruchteil", "ursprung") - 0.2, "page_flip"),
+           (TM.at("angedichtet", "ursprung") - 0.1, "scratch"), (TM.at("belegt", "einstein") - 0.1, "fail_trombone"),
            (TM.at("mythos", "urteil") + 0.15, "stempel"), (TM.at("mythos", "urteil") + 0.35, "buzzer_falsch")]
     return ev
 

@@ -4,6 +4,10 @@
 {"scene":"loop","text":"[curious] Dann wären wir ja alle heimliche Genies. Aber was zeigen Hirnscans?"},
 {"scene":"scan","text":"Im Scan sind fast alle Bereiche aktiv. Sogar, wenn du schläfst."},
 {"scene":"energie","text":"Dein Gehirn ist nur etwa zwei Prozent deines Körpergewichts, verbraucht aber rund zwanzig Prozent deiner Energie. Ziemlich teuer für ein Organ, das angeblich Pause macht."},
-{"scene":"schaden","text":"Und schon kleine Verletzungen im Gehirn können Fähigkeiten kosten. Da ist nichts überflüssig."},
+{"scene":"schaden","text":"Und schon kleine Verletzungen im Gehirn können Fähigkeiten kosten. Sprechen, Bewegen, Erkennen. Da ist nichts überflüssig."},
+{"scene":"loop2","text":"[curious] Aber jetzt wird's richtig verrückt: Woher kommt die Zahl überhaupt?"},
+{"scene":"ursprung","text":"Ein Psychologe schrieb Anfang des zwanzigsten Jahrhunderts, wir nutzen nur einen Bruchteil unserer Möglichkeiten. Eine Zahl hat er nie genannt. Die zehn Prozent hat ihm später jemand angedichtet."},
+{"scene":"einstein","text":"Und Einstein soll's auch gesagt haben. Belegt ist das nirgends."},
+{"scene":"denken","text":"Übrigens: Wenn du dich richtig konzentrierst, verbraucht dein Kopf kaum mehr Energie. Denn er arbeitet sowieso die ganze Zeit."},
 {"scene":"urteil","text":"Also: Mythos! Teil das mit jemandem, der noch an die zehn Prozent glaubt."}
 ]}
