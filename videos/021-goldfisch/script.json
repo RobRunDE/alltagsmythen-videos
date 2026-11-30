@@ -1,0 +1,9 @@
+{"id":"021-goldfisch","model":"eleven_v3","mood":"verspielt","musik":"m02_verspielt",
+"segments":[
+{"scene":"hook","text":"[mischievously] Stimmt das? Goldfische vergessen alles nach drei Sekunden!"},
+{"scene":"loop","text":"[curious] Mal zwei, mal zehn Sekunden. Aber was sagt die Forschung?"},
+{"scene":"hebel","text":"In einer Studie haben Goldfische gelernt, einen Hebel zu drücken. Dafür gab's Futter."},
+{"scene":"uhr","text":"Dann gab der Hebel nur noch eine Stunde am Tag Futter. Und die Fische haben sich die Uhrzeit gemerkt!"},
+{"scene":"monate","text":"[excited] Gelerntes behalten sie mindestens drei Monate."},
+{"scene":"urteil","text":"Also: Mythos! Wer hat bei dir ein Goldfisch-Gedächtnis? Markier ihn!"}
+]}

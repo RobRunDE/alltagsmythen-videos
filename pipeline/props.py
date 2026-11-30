@@ -228,3 +228,99 @@ def zigzag(c, x, y, s, a=1.0, col=YEL):
     c.save(); c.translate(x, y); c.scale(s, s)
     c.move_to(-20, -60); c.line_to(15, -10); c.line_to(-8, -5); c.line_to(22, 60); c.line_to(-18, 5); c.line_to(5, 0); c.close_path()
     fill(c, hexc(col, a)); c.restore()
+
+
+# ---------- Brille ----------
+def glasses(c, x, y, s, t, fog=0.0, frame="#2b2f3a", seed=3):
+    """Brille von vorne. fog 0..1 = beschlagen (milchig + Tröpfchen)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for sx in (-1, 1):
+        cx = sx * 170
+        rrect(c, cx - 140, -100, 280, 200, 70); fill(c, (0.93, 0.97, 1, 0.25 + 0.72 * fog))
+        if fog > 0:
+            rnd = random.Random(seed + sx)
+            for i in range(int(110 * fog)):
+                px = cx + rnd.uniform(-120, 120); py = rnd.uniform(-85, 85)
+                c.arc(px, py, rnd.uniform(2, 7), 0, 2 * math.pi); fill(c, (1, 1, 1, 0.75 * fog))
+        else:
+            c.move_to(cx - 90, -60); c.line_to(cx - 40, -80); stroke(c, (1, 1, 1, 0.7), 10)
+        rrect(c, cx - 140, -100, 280, 200, 70); stroke(c, frame, 22)
+    c.move_to(-30, -30); c.curve_to(-10, -60, 10, -60, 30, -30); stroke(c, frame, 18)
+    for sx in (-1, 1):
+        c.move_to(sx * 310, -60); c.line_to(sx * 360, -80); stroke(c, frame, 18)
+    c.restore()
+
+
+def clock(c, x, y, r, t, label="30", sweep=1.0, scale=1.0, unit="MIN"):
+    if scale <= 0.01: return
+    c.save(); c.translate(x, y); c.scale(scale, scale)
+    c.arc(0, 10, r, 0, 2 * math.pi); fill(c, (0, 0, 0, .25))
+    c.arc(0, 0, r, 0, 2 * math.pi); fill(c, WHITE)
+    c.move_to(0, 0); c.arc(0, 0, r * .86, -math.pi / 2, -math.pi / 2 + 2 * math.pi * sweep); c.close_path(); fill(c, hexc(YEL, .9))
+    c.arc(0, 0, r, 0, 2 * math.pi); stroke(c, INK, r * .1)
+    text(c, label, 0, 0, r * .62, INK)
+    if unit: text(c, unit, 0, r * .5, r * .26, INK)
+    c.restore()
+
+
+def steam_dots(c, x, y, w, h, t, n=40, seed=5, a=0.6):
+    """Unsichtbarer Wasserdampf als schwebende Pünktchen."""
+    rnd = random.Random(seed)
+    for i in range(n):
+        px = x + (rnd.random() * w + 20 * math.sin(t * 0.8 + i)) % w
+        py = y + (rnd.random() * h - t * 30 * (0.5 + rnd.random())) % h
+        c.arc(px, py, 8 + 6 * rnd.random(), 0, 2 * math.pi); fill(c, (1, 1, 1, a))
+
+
+# ---------- Goldfisch ----------
+def goldfish(c, x, y, s, t, face="happy", flip=False, swim=1.0, col=("#ff9a2e", "#e0561b")):
+    c.save(); c.translate(x, y); c.scale(-s if flip else s, s)
+    wag = math.sin(t * 9) * 0.35 * swim
+    c.save(); c.translate(-120, 0); c.rotate(wag)
+    c.move_to(0, 0); c.curve_to(-60, -90, -120, -110, -130, -60); c.curve_to(-100, -10, -100, 10, -130, 60)
+    c.curve_to(-120, 110, -60, 90, 0, 0); fill(c, col[1]); c.restore()
+    c.move_to(-10, -40); c.curve_to(10, -130, 60, -110, 70, -70); c.close_path(); fill(c, col[1])
+    c.save(); c.scale(1.45, 1); c.arc(0, 0, 100, 0, 2 * math.pi); c.restore(); fill(c, col[0])
+    c.save(); c.scale(1.45, 1); c.arc(0, 0, 100, 0, 2 * math.pi); c.restore(); stroke(c, col[1], 6)
+    for k in range(3):
+        c.arc(-20 + k * 36, 10, 26, math.pi * 0.2, math.pi * 0.8); stroke(c, hexc(col[1], .5), 5)
+    c.arc(85, -25, 26, 0, 2 * math.pi); fill(c, WHITE)
+    px = 92 if face != "think" else 88; py = -28 if face != "think" else -40
+    c.arc(px, py, 13, 0, 2 * math.pi); fill(c, INK); c.arc(px + 4, py - 5, 4, 0, 2 * math.pi); fill(c, WHITE)
+    if face == "happy": c.arc(115, 25, 18, 0.1 * math.pi, 0.9 * math.pi); stroke(c, INK, 6)
+    elif face == "shock": c.arc(120, 30, 12, 0, 2 * math.pi); fill(c, INK)
+    else: c.move_to(105, 30); c.line_to(130, 26); stroke(c, INK, 6)
+    c.restore()
+
+
+def fishbowl(c, x, y, r, t, water=0.62):
+    c.save(); c.translate(x, y)
+    c.arc(0, 0, r, 0, 2 * math.pi); fill(c, (0.85, 0.95, 1, 0.18))
+    c.save(); c.arc(0, 0, r - 8, 0, 2 * math.pi); c.clip()
+    wy = -r + 2 * r * (1 - water)
+    c.move_to(-r, wy)
+    for i in range(0, 41): xx = -r + i * r / 20; c.line_to(xx, wy + 8 * math.sin(xx * 0.03 + t * 2))
+    c.line_to(r, r); c.line_to(-r, r); c.close_path(); fill(c, (0.35, 0.75, 1, 0.45))
+    rrect(c, -r, r - 60, 2 * r, 60, 0); fill(c, "#e8c48a")
+    c.restore()
+    c.arc(0, 0, r, 0, 2 * math.pi); stroke(c, (1, 1, 1, 0.8), 10)
+    c.arc(-r * .5, -r * .3, r * .25, math.pi * 1.1, math.pi * 1.45); stroke(c, (1, 1, 1, 0.8), 12)
+    c.restore()
+
+
+def lever(c, x, y, s, down=0.0, lit=0.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rrect(c, -90, 0, 180, 70, 16); fill(c, "#5b6474")
+    c.save(); c.rotate(math.radians(-35 + 50 * down))
+    rrect(c, -14, -200, 28, 210, 14); fill(c, "#c9ced8")
+    c.arc(0, -200, 40, 0, 2 * math.pi); fill(c, RED if lit < 0.5 else GREEN)
+    c.restore(); c.restore()
+
+
+def pellets(c, x, y, t, n=8, start=0.0, seed=2):
+    rnd = random.Random(seed)
+    for i in range(n):
+        p = t - start - i * 0.08
+        if p <= 0: continue
+        px = x + rnd.uniform(-60, 60) + 10 * math.sin(p * 4 + i); py = y + min(p, 1.6) * 260
+        c.arc(px, py, 11, 0, 2 * math.pi); fill(c, "#b5651d")

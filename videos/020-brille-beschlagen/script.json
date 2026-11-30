@@ -1,0 +1,8 @@
+{"id":"020-brille-beschlagen","model":"eleven_v3","mood":"gemuetlich","musik":"m05_gemuetlich",
+"segments":[
+{"scene":"hook","text":"[curious] Du kommst aus der Kälte rein, und zack: Brille komplett weiß. Warum eigentlich?"},
+{"scene":"luft","text":"[warmly] Warme Luft drinnen ist voller unsichtbarem Wasserdampf."},
+{"scene":"kalt","text":"Deine Brille war draußen aber eiskalt. Die Luft direkt am Glas kühlt schlagartig ab."},
+{"scene":"tropfen","text":"Kalte Luft kann weniger Wasser halten. Also wird der Dampf zu Millionen winziger Tröpfchen. Genau das ist der Beschlag."},
+{"scene":"weg","text":"Wird das Glas warm, verdunsten sie wieder. Speicher dir das für den nächsten Wintertag!"}
+]}

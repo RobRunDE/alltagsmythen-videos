@@ -43,3 +43,14 @@ Format: Behauptung → Ergebnis → Kernaussagen → Quellen (abgerufen am).
 - Quellen (28.11.2026): Smithsonian Magazine „Carrots Can't Help You See in the Dark…“; Scientific American „Fact or Fiction?: Carrots Improve Your Vision“; Live Science „Can carrots give you night vision?“; Atlas Obscura.
 
 Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of History“ + Britannica „Why do jeans have that tiny pocket?“ bestätigen Taschenuhr/Watch Pocket; Cleveland Clinic „Body heat loss“ + Live Science bestätigen ~10 % Kopf-Anteil.
+
+## 020 Warum beschlagen Brillen, wenn man im Winter reinkommt? → ALLTAGSFRAGE
+- Warme Luft kann mehr Wasserdampf aufnehmen als kalte. Trifft feuchte Raumluft auf eine kalte Fläche, kühlt sie ab und Wasser kondensiert daran. Quelle: homeandsmart.de „Warum aus ‚nur ein bisschen Beschlag‘ schnell ein Wohnproblem wird“ (abgerufen 30.11.2026); Verbraucherzentrale, Leseprobe „Feuchtigkeit und Schimmelbildung“ (abgerufen 30.11.2026).
+- Taupunkt = Temperatur, bei der die Luft 100 % relative Feuchte erreicht und Wasser ausfällt. Quelle: Baunetz Wissen „Taupunkt“; Verbraucherzentrale (s. o.) (abgerufen 30.11.2026).
+- Übertragung auf Brillengläser: Die Gläser sind draußen kalt geworden; drinnen kühlt die warme Luft an ihnen unter den Taupunkt ab → winzige Wassertröpfchen = Beschlag. Sobald das Glas Raumtemperatur hat, verdunstet er. (Gleiche Physik wie beschlagene Fenster, beide Quellen oben.)
+
+## 021 Goldfische haben nur 3 Sekunden Gedächtnis → MYTHOS
+- Goldfische erinnern sich über Wochen, Monate, sogar Jahre; die Forschung dazu gibt es seit über 60 Jahren; Goldfische sind ein gängiges Modell für Gedächtnisforschung bei Fischen (Fischforscher Culum Brown, Macquarie University). Quelle: Live Science „Do goldfish really have a 3-second memory?“ (abgerufen 30.11.2026).
+- Goldfische behalten Gelerntes mindestens drei Monate, lassen sich trainieren und können die Uhrzeit einschätzen. Quelle: BBC Discover Wildlife „Do goldfish really only have a 3 second memory?“; ScienceBlog „Goldfish memory myth“ (abgerufen 30.11.2026).
+- Studie Universität Plymouth 1994: Goldfische lernten, einen Hebel für Futter zu drücken; als der Hebel nur noch eine Stunde am Tag Futter gab, passten sie sich an diese Zeit an. Quelle: ScienceBlog (s. o.); Discover Wildlife („can tell the time“).
+- Die Zahl im Mythos schwankt (2, 3 oder 10 Sekunden). Quelle: Live Science, ScienceBlog (Zitat Culum Brown).
