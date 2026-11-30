@@ -45,5 +45,5 @@ def main(folder):
     f = float(s.get("tempo", TEMPO))
     if abs(f - 1) > 0.005:
         subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tempo.py"), folder, str(f)], check=True)
-TEMPO = 1.08  # Standard-Beschleunigung für alle neuen Videos; pro Video überschreibbar mit "tempo" in script.json
+TEMPO = 1.12  # Standard-Beschleunigung für alle neuen Videos; pro Video überschreibbar mit "tempo" in script.json
 if __name__ == "__main__": main(sys.argv[1])
