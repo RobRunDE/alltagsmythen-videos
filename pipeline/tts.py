@@ -1,6 +1,6 @@
 """ElevenLabs-TTS mit Wort-Zeitstempeln. Nutzung: python3 tts.py <videoordner>
 Liest script.json, schreibt vo.mp3 + timing.json. Audio-Tags wie [excited] werden aus den Untertiteln entfernt."""
-import json, os, sys, base64, re, urllib.request
+import subprocess, json, os, sys, base64, re, urllib.request
 CFG = json.load(open(os.path.join(os.path.dirname(__file__), "config.json")))
 def main(folder):
     s = json.load(open(os.path.join(folder, "script.json")))
@@ -41,4 +41,9 @@ def main(folder):
         segs.append({"scene": sg["scene"], "t0": words[i]["t0"], "t1": words[i + n - 1]["t1"]}); i += n
     json.dump({"words": words, "segments": segs}, open(os.path.join(folder, "timing.json"), "w"), ensure_ascii=False, indent=0)
     print(f"{len(words)} Wörter, {words[-1]['t1']:.1f}s, {len(text)} Zeichen")
+    # Betreiber 30.11.2026: Stimme etwas schneller (TikTok). Nachträglich per atempo, Tonhöhe bleibt.
+    f = float(s.get("tempo", TEMPO))
+    if abs(f - 1) > 0.005:
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tempo.py"), folder, str(f)], check=True)
+TEMPO = 1.08  # Standard-Beschleunigung für alle neuen Videos; pro Video überschreibbar mit "tempo" in script.json
 if __name__ == "__main__": main(sys.argv[1])
