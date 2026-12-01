@@ -32,5 +32,13 @@
     "ok": false,
     "fehler": "Kein Buffer-Post für den Slot; kein Video für 01.12. produziert (videos/ endet bei 008 ohne vo/video/meta). Auch 12:33 und 19:03 heute sind in Buffer leer.",
     "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
+  },
+  {
+    "zeit": "2026-12-01T12:49:00+01:00",
+    "post_id": null,
+    "slot": "2026-12-01 12:33",
+    "ok": false,
+    "fehler": "Kein Buffer-Post für den Slot (Kanal verbunden, nicht gesperrt). Kein fertiges Video im Repo (008 nur script/scenes, keine meta.json mit status produced). Auch 19:03 heute und alle Slots am 02.12. sind in Buffer leer – der Produktionslauf hat seit 30.11. nichts produziert.",
+    "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
   }
 ]
