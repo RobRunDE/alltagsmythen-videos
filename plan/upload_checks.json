@@ -24,5 +24,13 @@
     "ok": false,
     "fehler": "Kein Buffer-Post für den Slot; 008 nur vorbereitet (kein vo.mp3/video.mp4/meta.json)",
     "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
+  },
+  {
+    "zeit": "2026-12-01T07:49:00+01:00",
+    "post_id": null,
+    "slot": "2026-12-01 07:34 (geplant 009, laut plan.md)",
+    "ok": false,
+    "fehler": "Kein Buffer-Post für den Slot; kein Video für 01.12. produziert (videos/ endet bei 008 ohne vo/video/meta). Auch 12:33 und 19:03 heute sind in Buffer leer.",
+    "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
   }
 ]
