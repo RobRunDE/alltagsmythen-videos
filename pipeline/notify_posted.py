@@ -9,7 +9,8 @@ import json, os, sys, re, datetime, urllib.request, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, "pipeline", "config.json")))
 STATE = os.path.join(ROOT, "plan", "notified.json")
-CH = {"6b09e2268541f09ecbc72994": "stimmtdas_de", "6b055aae8541f09ecb873451": "robrun_de"}
+CH = {"6b09e2268541f09ecbc72994": "stimmtdas_de", "6b055aae8541f09ecb873451": "robrun_de",
+      "6b0dc4f38541f09ecbfa8459": "waswenn_de"}  # robrun-Projekt, Kanal seit 30.11. als waswenn_de
 
 
 def berlin(dt):
@@ -22,7 +23,7 @@ def berlin(dt):
 
 def bot_for(kanal):
     mythen = (os.environ.get(CFG["telegram"]["token_env"], ""), str(CFG["telegram"]["chat_id"]))
-    if kanal == "robrun_de" and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"):
+    if kanal in ("robrun_de", "waswenn_de") and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"):
         return os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     return mythen
 
