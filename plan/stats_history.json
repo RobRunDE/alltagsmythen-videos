@@ -4,16 +4,179 @@
   "time": "20:41",
   "source": "Buffer (metricsUpdatedAt 2026-11-28T19:04:49Z)",
   "posts_online": 4,
-  "d7": {"posts": 4, "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": null, "reach": 0, "watch_time_min": 2.08, "avg_watch_s": 12.48},
-  "d30": {"posts": 4, "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": null, "reach": 0, "watch_time_min": 2.08, "avg_watch_s": 12.48},
-  "per_post": {
-   "001-kaugummi": {"dur_s": 29.1, "views": 0, "likes": 0, "watch_time_min": 0.88, "avg_watch_s": 13.34},
-   "002-tastatur-striche": {"dur_s": 27.1, "views": 0, "likes": 0, "watch_time_min": 0.53, "avg_watch_s": 16.36},
-   "003-fingerknacken": {"dur_s": 35.4, "views": 0, "likes": 0, "watch_time_min": 0.67, "avg_watch_s": 20.2},
-   "004-schwimmen-essen": {"dur_s": 34.8, "views": 0, "likes": 0, "watch_time_min": 0.0, "avg_watch_s": 0.0}
+  "d7": {
+   "posts": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0,
+   "watch_time_min": 2.08,
+   "avg_watch_s": 12.48
   },
-  "queue": ["005 2026-11-29 07:34", "006 2026-11-29 12:33", "007 2026-11-29 19:03"],
+  "d30": {
+   "posts": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0,
+   "watch_time_min": 2.08,
+   "avg_watch_s": 12.48
+  },
+  "per_post": {
+   "001-kaugummi": {
+    "dur_s": 29.1,
+    "views": 0,
+    "likes": 0,
+    "watch_time_min": 0.88,
+    "avg_watch_s": 13.34
+   },
+   "002-tastatur-striche": {
+    "dur_s": 27.1,
+    "views": 0,
+    "likes": 0,
+    "watch_time_min": 0.53,
+    "avg_watch_s": 16.36
+   },
+   "003-fingerknacken": {
+    "dur_s": 35.4,
+    "views": 0,
+    "likes": 0,
+    "watch_time_min": 0.67,
+    "avg_watch_s": 20.2
+   },
+   "004-schwimmen-essen": {
+    "dur_s": 34.8,
+    "views": 0,
+    "likes": 0,
+    "watch_time_min": 0.0,
+    "avg_watch_s": 0.0
+   }
+  },
+  "queue": [
+   "005 2026-11-29 07:34",
+   "006 2026-11-29 12:33",
+   "007 2026-11-29 19:03"
+  ],
   "open_approvals": 0,
   "note": "Erster Bericht. Views=0 trotz Watchtime>0 -> Buffer-Zähler hinken nach. Saves liefert Buffer nicht."
+ },
+ {
+  "date": "2026-12-02",
+  "time": "20:41",
+  "source": "Buffer (metricsUpdatedAt 2026-12-02T15:08:48Z)",
+  "posts_online": 9,
+  "d7": {
+   "posts": 9,
+   "views": 2039,
+   "likes": 145,
+   "comments": 0,
+   "shares": 1,
+   "saves": null,
+   "reach": 1954,
+   "eng_rate": 7.16,
+   "watch_time_min": 307.47,
+   "avg_watch_s": 8.88
+  },
+  "d30": {
+   "posts": 9,
+   "views": 2039,
+   "likes": 145,
+   "comments": 0,
+   "shares": 1,
+   "saves": null,
+   "reach": 1954,
+   "eng_rate": 7.16,
+   "watch_time_min": 307.47,
+   "avg_watch_s": 8.88
+  },
+  "per_post": {
+   "001-kaugummi": {
+    "dur_s": 29.1,
+    "views": 1,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.95,
+    "avg_watch_s": 11.4
+   },
+   "002-tastatur-striche": {
+    "dur_s": 27.1,
+    "views": 1,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.57,
+    "avg_watch_s": 11.56
+   },
+   "003-fingerknacken": {
+    "dur_s": 35.4,
+    "views": 1,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.7,
+    "avg_watch_s": 10.54
+   },
+   "004-schwimmen-essen": {
+    "dur_s": 34.8,
+    "views": 0,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.43,
+    "avg_watch_s": 5.26
+   },
+   "005-jeans-tasche": {
+    "dur_s": 23.2,
+    "views": 0,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.35,
+    "avg_watch_s": 7.02
+   },
+   "006-waerme-kopf": {
+    "dur_s": 34.8,
+    "views": 698,
+    "likes": 45,
+    "shares": 1,
+    "reach": 682,
+    "eng_rate": 6.59,
+    "watch_time_min": 138.28,
+    "avg_watch_s": 11.03
+   },
+   "007-karotten": {
+    "dur_s": 35.0,
+    "views": 582,
+    "likes": 14,
+    "shares": 0,
+    "reach": 552,
+    "eng_rate": 2.41,
+    "watch_time_min": 72.68,
+    "avg_watch_s": 6.99
+   },
+   "020-brille-beschlagen": {
+    "dur_s": 29.5,
+    "views": 574,
+    "likes": 63,
+    "shares": 0,
+    "reach": 550,
+    "eng_rate": 10.98,
+    "watch_time_min": 62.63,
+    "avg_watch_s": 6.23
+   },
+   "021-goldfisch": {
+    "dur_s": 33.6,
+    "views": 182,
+    "likes": 23,
+    "shares": 0,
+    "reach": 167,
+    "eng_rate": 12.64,
+    "watch_time_min": 30.87,
+    "avg_watch_s": 9.85
+   }
+  },
+  "queue": [],
+  "open_approvals": 0,
+  "note": "Seit 30.11. 17:33 kein neuer Post; Buffer-Queue leer (8 leere Slots 01.–02.12.). 7d = 30d, da alle Posts im 7-Tage-Fenster. Saves liefert Buffer nicht."
  }
 ]
