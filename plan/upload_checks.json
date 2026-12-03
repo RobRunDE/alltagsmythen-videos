@@ -72,5 +72,13 @@
     "ok": false,
     "fehler": "Kein Buffer-Post für den Slot (Kanal verbunden, nicht gesperrt). Kein fertiges Video im Repo (008 weiterhin ohne meta.json/video.mp4). In Buffer ist vom 01.12. bis 11.12. kein einziger stimmtdas-Post geplant – Produktionslauf liefert seit 30.11. nichts. Dritter leerer Slot am 02.12.",
     "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
+  },
+  {
+    "zeit": "2026-12-03T07:50:00+01:00",
+    "post_id": null,
+    "slot": "2026-12-03 07:34",
+    "ok": false,
+    "fehler": "Kein Buffer-Post für den Slot (Kanal verbunden, nicht gesperrt). Kein fertiges Video im Repo (008 weiterhin nur script.json/scenes.py, kein meta.json mit status produced). Letzter stimmtdas-Post: 30.11. 17:33 – in Buffer ist nichts Neues geplant, Produktionslauf liefert seit 30.11. nichts. Vierter leerer Slot in Folge.",
+    "behebung": "Nicht behebbar im Upload-Check (kein fertiges QC-geprüftes Video) – gemeldet"
   }
 ]
