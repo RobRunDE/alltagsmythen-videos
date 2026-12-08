@@ -19,27 +19,32 @@ Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-
 | So 29.11. | 19:03 | 007 | Sieht man mit Karotten im Dunkeln besser? | Mythos-Check → JEIN | Nachthimmel | geheimnisvoll / m06 | ✅ eingeplant |
 | Mo 30.11. | 15:33 | 020 | Warum beschlagen Brillen, wenn man reinkommt? | Alltagsfrage (Sonderslot, im Chat produziert) | | | ✅ eingeplant |
 | Mo 30.11. | 17:33 | 021 | Haben Goldfische nur 3 Sekunden Gedächtnis? | Mythos-Check (Sonderslot, im Chat produziert) | | | ✅ eingeplant |
-| Mo 30.11. | 19:03 | 008 | Nutzen wir nur 10 % unseres Gehirns? | Mythos-Check | Violett | energisch | vorbereitet (Skript, Fakten, scenes.py) – fehlt: tts.py, render, QC, Einplanen |
+| Mo 30.11. | 19:03 | 008 | Nutzen wir nur 10 % unseres Gehirns? | Mythos-Check | Violett | energisch | verschoben auf Mi 09.12. 12:33 |
 | Di 01.12. | 07:34 / 12:33 / 19:03 | 009–011 | aus Backlog (Vorschlag: schrumpelige Finger · Haare dicker nach Rasur? · Blitz nie zweimal?) | | | | offen |
+
+## Woche 07.12.–13.12.
+Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 011.
+| Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
+|---|---|---|---|---|---|---|---|
+| Mi 09.12. | 07:34 | 009 | Warum Stromschlag an der Türklinke im Winter? | Alltagsfrage (57 s) | Elektro-Navy | verspielt / m02 | eingeplant |
+| Mi 09.12. | 12:33 | 008 | Nutzen wir nur 10 % unseres Gehirns? | Mythos-Check (62 s) | Violett | energisch / m08 | eingeplant |
+| Mi 09.12. | 19:03 | 010 | Mit nassen Haaren raus = Erkältung? | Mythos-Check → JEIN (56 s) | Petrol, Schnee | ernst / m05 | eingeplant |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
 - Wofür ist das kleine Loch im Flugzeugfenster? (Alltagsfrage)
 - Werden Haare dicker, wenn man sie rasiert? (Mythos)
 - Warum gähnen wir, wenn andere gähnen? (Alltagsfrage)
-- Nutzen wir nur 10 % unseres Gehirns? (Mythos)
 - Warum hat Kaugummi/ Zahnpasta Minze – und warum fühlt sich Wasser danach kalt an? (Alltagsfrage)
 - Schlägt der Blitz nie zweimal an derselben Stelle ein? (Mythos)
 - Warum riechen Füße nach Käse? (Alltagsfrage)
 - Ist Zucker schuld, dass Kinder hyperaktiv werden? (Mythos)
 - Warum knurrt der Magen? (Alltagsfrage)
 - Warum sind Flugzeugessen so fad? (Alltagsfrage – Geschmackssinn bei Kabinendruck)
-- Bekommt man von kalten/nassen Haaren eine Erkältung? (Mythos/Jein)
 - Warum niesen manche Menschen ins Sonnenlicht? (Alltagsfrage – photischer Niesreflex)
 - Muss man 8 Gläser Wasser am Tag trinken? (Mythos/Jein)
 - Warum sind Stoppschilder rot / achteckig? (Alltagsfrage)
 - Fällt Toast immer auf die Butterseite? (Jein)
-- Kann man bei Kälte wirklich eine Erkältung bekommen? (Jein – Viren vs. Kälte)
 - Macht Schokolade Pickel? (Mythos/Jein)
 - Warum ist Schnee weiß, obwohl Eis durchsichtig ist? (Alltagsfrage)
 - Wachsen Haare und Nägel nach dem Tod weiter? (Mythos)
@@ -53,4 +58,8 @@ Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-
 - Fettbrand mit Wasser löschen? (Gefährlich! – Sicherheitsthema, Stimmlage ernst)
 - Warum gähnen Hunde, wenn wir gähnen? (Alltagsfrage, ansteckendes Gähnen bei Hunden)
 - Warum knistert Wolle im Winter? (Alltagsfrage – statische Aufladung)
-
+- Warum tränen die Augen bei Kälte? (Alltagsfrage, Winter)
+- Wärmt Alkohol bei Kälte? (Mythos – Gefäßerweiterung, Stimmlage ernst)
+- Hilft heiße Zitrone gegen Erkältung? (Jein – Vitamin C)
+- Warum läuft die Nase bei Kälte? (Alltagsfrage, Winter)
+- Warum ist es bei Schnee so leise? (Alltagsfrage, Winter)

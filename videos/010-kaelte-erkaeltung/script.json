@@ -1,0 +1,13 @@
+{"id":"010-kaelte-erkaeltung","model":"eleven_v3","mood":"ernst","musik":"m05_gemuetlich",
+"segments":[
+{"scene":"hook","text":"[excited] Stimmt das? Mit nassen Haaren raus und schon bist du erkältet!"},
+{"scene":"loop","text":"[curious] Das hat jeder schon gehört. Aber kann Kälte allein dich krank machen?"},
+{"scene":"viren","text":"Nein. Eine Erkältung lösen Viren aus. Ohne Virus keine Erkältung, egal wie kalt es ist."},
+{"scene":"aber","text":"[serious] Aber ganz so einfach ist es nicht. Wenn dein Kopf auskühlt, verengen sich die Blutgefäße. Auch in der Nase."},
+{"scene":"nase","text":"Die Nasenschleimhaut wird schlechter durchblutet. Und genau da kommen Erkältungsviren rein. Die Abwehr wird schwächer."},
+{"scene":"loop2","text":"[curious] Und jetzt wird's spannend: Forscher haben das sogar gemessen."},
+{"scene":"studie","text":"In einer Studie aus den USA kühlte die Nase in der Kälte deutlich ab. Und ihre eigene Virenabwehr wurde dabei schwächer."},
+{"scene":"winter","text":"Dazu kommt trockene Heizungsluft. Sie trocknet die Schleimhäute aus. So haben Viren im Winter leichteres Spiel."},
+{"scene":"urteil","text":"Also: Jein! Kälte macht nicht krank. Aber sie macht es Viren leichter."},
+{"scene":"cta","text":"Und du? Team Föhn oder Team nasse Haare? Schreib's in die Kommentare!"}
+]}

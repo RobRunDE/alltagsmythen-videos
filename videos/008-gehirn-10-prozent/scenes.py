@@ -77,7 +77,7 @@ def energie(c, u, d, t):
 def schaden(c, u, d, t):
     tv = rel("verletzungen", "schaden"); tf = rel("fähigkeiten", "schaden"); tu = rel("überflüssig", "schaden")
     brain(c, W / 2, 1000, 280, t, n_lit=8, face="sweat", bandage=pop(u, tv - 0.1))
-    for i, (lab, x) in enumerate((("SPRECHEN", 200), ("BEWEGEN", 530), ("SEHEN", 840))):
+    for i, (lab, x) in enumerate((("SPRECHEN", 200), ("BEWEGEN", 530), ("ERKENNEN", 840))):
         s = pop(u, tf - 0.2 + i * 0.15)
         chip(c, lab, x, 1440, 40, bg=WHITE, scale=s)
         if u > tf + 0.4 + i * 0.15:

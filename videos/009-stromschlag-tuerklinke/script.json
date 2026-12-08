@@ -1,0 +1,12 @@
+{"id":"009-stromschlag-tuerklinke","model":"eleven_v3","mood":"verspielt","musik":"m02_verspielt",
+"segments":[
+{"scene":"hook","text":"[mischievously] Kennst du das? Du fasst die Türklinke an und zack! Ein kleiner Stromschlag."},
+{"scene":"loop","text":"[curious] Aber warum passiert das fast nur im Winter? Die Antwort steckt in deinen Schuhen."},
+{"scene":"reibung","text":"Bei jedem Schritt reiben deine Sohlen am Boden. Dabei springen winzige Teilchen über, Elektronen. Dein Körper lädt sich auf."},
+{"scene":"gummi","text":"Gummisohlen isolieren. Die Ladung kann nicht in den Boden abfließen. Sie bleibt an dir hängen."},
+{"scene":"luft","text":"Feuchte Luft nimmt dir die Ladung normalerweise nach und nach ab. Aber Heizungsluft im Winter ist trocken. Und trockene Luft leitet schlecht."},
+{"scene":"loop2","text":"[excited] Und jetzt wird's verrückt: Wie viel Spannung steckt in dem Funken?"},
+{"scene":"volt","text":"Mehrere zehntausend Volt! Im Dunkeln siehst du manchmal sogar einen kleinen Blitz. Gefährlich ist das trotzdem nicht."},
+{"scene":"tipps","text":"Tipp: Fass zwischendurch mal den Heizkörper an. Und beim Aussteigen aus dem Auto erst das Blech berühren, dann auf den Boden treten."},
+{"scene":"cta","text":"[mischievously] Wen erwischt's bei dir ständig? Markier die Person!"}
+]}

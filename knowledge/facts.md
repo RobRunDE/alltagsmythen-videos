@@ -63,3 +63,17 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Einstein-Zitat: nicht dokumentiert. Quellen: MIT McGovern Institute (s. o.: „no such quote has been documented“); web.de Magazin „10-Prozent-Mythos“ (Einstein-Biografen bezweifeln es) (abgerufen 30.11.2026).
 - Konzentriertes Denken erhöht den Energieverbrauch nur wenig (Studie mit Schachspielern ≈ +10 %; Lesen ≤ +5 %), weil das Gehirn ohnehin dauernd arbeitet. Quellen: Stiftung Warentest test.de „Verbraucht konzentriertes Denken mehr Energie?“; CORDIS (EU) „Can you burn calories by thinking hard?“ (abgerufen 30.11.2026). Video sagt nur „kaum mehr“.
 - Ursprung: William James (Psychologe) um 1908 „Bruchteil der Ressourcen“, keine Prozentzahl, 10 % später angedichtet (Uni Basel; Discover Magazine). Video sagt „Anfang des 20. Jahrhunderts“, nennt keinen Namen.
+
+## 009 Warum bekommt man im Winter einen Stromschlag an der Türklinke? → Alltagsfrage
+- Ursache ist elektrostatische Entladung: Durch Reibung (Schuhsohlen auf dem Boden, Kleidung) werden Elektronen ausgetauscht, der Körper lädt sich auf. Quellen: web.de „Kleine Stromschläge: Sind elektrostatische Ladungen gefährlich?“; t-online „Stromschlag: Warum wir jetzt häufig einen gewischt bekommen“ (Stand 27.11.2026); DWD/wetterdienst.de Thema des Tages „Wenn man einen gewischt bekommt“ (alle abgerufen 08.12.2026).
+- Gummi-/Kunststoffsohlen isolieren, die Ladung kann nicht in den Boden abfließen. Quellen: web.de; t-online (s. o.).
+- Feuchte Luft gleicht Ladung laufend aus; trockene (Heizungs-)Luft im Winter leitet schlecht, deshalb öfter Schläge. Quellen: DWD (s. o.); WetterOnline-Pressemitteilung „Stromschlagwetter“ 21.01.2019 (presseportal.de); web.de; t-online.
+- Spannung: mehrere zehntausend Volt (WetterOnline: „mehrere 10.000 Volt“; web.de: „rund 30.000 Volt“); im Dunkeln teils kleine Blitze sichtbar (WetterOnline).
+- Ungefährlich: DWD („Gefährlich ist dieser kleine Stromschlag übrigens nicht“); WetterOnline („nicht gefährlich“); web.de (Stromstärke zu gering, nur Bruchteil einer Sekunde).
+- Tipps: geerdete Gegenstände wie Heizkörper anfassen (WetterOnline, t-online); beim Aussteigen aus dem Auto die Karosserie berühren, bevor der Fuß den Boden berührt (WetterOnline; web.de/t-online: Hand aufs Blech).
+
+## 010 Mit nassen Haaren raus = Erkältung? → JEIN
+- Kälte allein löst keine Erkältung aus, Auslöser sind Viren. Quellen: Barmer „Nasse Haare: Kann man sich so erkälten?“ (Stand 02.03.2026); aponet.de „Kalte Füße, nasse Haare: Erkältet man sich dadurch wirklich?“ (04.12.2026); t-online „Erkältung: Kann man durch Kälte krank werden?“; Utopia „Mit nassen Haaren raus …“ (alle abgerufen 08.12.2026).
+- Auskühlen (z. B. nasse Haare/Kopfhaut) verengt Blutgefäße, die Nasen-Rachen-Schleimhaut wird schlechter durchblutet; sie ist die wichtigste Eintrittspforte für Erkältungsviren; die Abwehr wird schwächer. Quellen: Barmer; Utopia; t-online („Schleimhäute werden in der Kälte schlechter durchblutet“).
+- Studie (J Allergy Clin Immunol 2022, Mass Eye and Ear/Harvard, Northeastern University): Bei Kälte sinkt die Temperatur in der Nase, die nasale Virenabwehr (extrazelluläre Vesikel) nimmt deutlich ab (t-online: fast 42 % weniger). Quellen: t-online; Euronews „Faktencheck: Werden wir wirklich durch kaltes Wetter krank?“ (2024). Video sagt nur „Studie aus den USA … deutlich ab … schwächer“.
+- Trockene Heizungs-/Kaltluft trocknet Schleimhäute aus, sie verlieren Schutzfunktion. Quellen: aponet.de; Utopia.
