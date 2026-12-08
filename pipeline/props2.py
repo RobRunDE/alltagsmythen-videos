@@ -246,3 +246,66 @@ def wet_hair(c, x, y, s, a=1.0):
         c.move_to(k * 30 + 4, -140); c.curve_to(k * 38 + 4, -110, k * 44 + 12, -70, k * 40 + 4, -40)
         c.set_line_width(4); c.set_source_rgba(0.6, 0.85, 1, 0.7 * a); c.stroke()
     c.restore()
+
+
+def lamp_post(c, x, y, s, t=0.0, frost=1.0, light=1.0):
+    """Laternenpfahl aus Metall; (x,y) = Fußpunkt, Höhe ≈ 1500*s."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rrect(c, -90, -40, 180, 60, 20); fill_keep(c, "#3b4252"); stroke(c, OUT, 8)
+    rrect(c, -38, -1300, 76, 1270, 30); c.set_source(_grad(c, -38, 0, 38, 0, ("#c9d3e0", "#5d6b80"))); c.fill_preserve(); stroke(c, OUT, 8)
+    c.move_to(0, -1290); c.curve_to(0, -1420, 120, -1460, 200, -1440); c.set_line_width(40); c.set_source_rgba(*hexc("#5d6b80")); c.stroke()
+    c.move_to(130, -1460); c.line_to(270, -1460); c.line_to(300, -1380); c.line_to(100, -1380); c.close_path(); fill_keep(c, "#3b4252"); stroke(c, OUT, 7)
+    if light > 0.01:
+        g = cairo.RadialGradient(200, -1370, 10, 200, -1370, 260)
+        g.add_color_stop_rgba(0, 1, 0.92, 0.6, 0.8 * light); g.add_color_stop_rgba(1, 1, 0.9, 0.5, 0)
+        c.arc(200, -1370, 260, 0, 2 * math.pi); c.set_source(g); c.fill()
+    if frost > 0.01:
+        rnd = random.Random(5)
+        for k in range(26):
+            yy = -1250 + rnd.random() * 1180; xx = rnd.choice((-1, 1)) * (34 + rnd.random() * 6)
+            c.arc(xx, yy, 5 + rnd.random() * 6, 0, 2 * math.pi); fill(c, (1, 1, 1, 0.7 * frost))
+    c.restore()
+
+
+def tongue_contact(c, x, y, s, t, heat=0.0, ice=0.0, warm=0.0):
+    """Nahaufnahme: Zunge (links, rosa) trifft Metall (rechts). heat = Wärmepfeile ins Metall, ice = Eisbrücke 0..1,
+    warm = Auftauen (Wassertropfen)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    # Metall
+    c.rectangle(80, -420, 380, 840); c.set_source(_grad(c, 80, 0, 460, 0, ("#dfe6ef", "#7b889c"))); c.fill_preserve(); stroke(c, OUT, 8)
+    for k in range(6):
+        c.move_to(110 + k * 60, -400); c.line_to(150 + k * 60, 400); c.set_line_width(6); c.set_source_rgba(1, 1, 1, .18); c.stroke()
+    text(c, "METALL", 270, -340, 46, INK)
+    # Zunge
+    c.move_to(-460, -300); c.curve_to(-200, -330, 0, -260, 40, -120); c.curve_to(70, -20, 70, 60, 40, 140)
+    c.curve_to(0, 270, -200, 320, -460, 300); c.close_path()
+    g = cairo.LinearGradient(-460, 0, 60, 0); g.add_color_stop_rgba(0, *hexc("#e0566f")); g.add_color_stop_rgba(1, *hexc("#ff8fa3"))
+    c.set_source(g); c.fill_preserve(); stroke(c, OUT, 8)
+    for k in range(14):
+        rnd = random.Random(k)
+        c.arc(-400 + rnd.random() * 380, -220 + rnd.random() * 440, 8, 0, 2 * math.pi); fill(c, (1, 1, 1, .22))
+    text(c, "ZUNGE", -230, 0, 50, WHITE, outline=INK, ow=8)
+    # Speichel-/Eisschicht im Spalt
+    c.rectangle(52, -200, 30, 400)
+    col = (0.55 + 0.4 * ice, 0.85 + 0.12 * ice, 1, 0.55 + 0.45 * ice)
+    fill_keep(c, col); stroke(c, hexc(OUT, 0.4), 3)
+    if ice > 0.01:
+        rnd = random.Random(2)
+        for k in range(int(12 * ice)):
+            yy = -190 + rnd.random() * 380
+            c.save(); c.translate(67, yy); c.rotate(rnd.random() * 3)
+            for j in range(3):
+                c.rotate(math.pi / 3); c.move_to(-16, 0); c.line_to(16, 0)
+            c.set_line_width(4); c.set_source_rgba(1, 1, 1, ice); c.stroke(); c.restore()
+    # Wärmepfeile Zunge -> Metall
+    if heat > 0.01:
+        for k in range(4):
+            ph = (t * 1.2 + k / 4) % 1
+            yy = -150 + k * 100; xx = -120 + ph * 420
+            c.move_to(xx, yy); c.line_to(xx + 60, yy); c.line_to(xx + 45, yy - 16); c.move_to(xx + 60, yy); c.line_to(xx + 45, yy + 16)
+            c.set_line_width(12); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgba(1, 0.45, 0.2, heat * (1 - ph * 0.6)); c.stroke()
+    if warm > 0.01:
+        for k in range(6):
+            ph = (t * 0.8 + k / 6) % 1
+            c.arc(67 + 10 * math.sin(k), -260 + ph * 520, 13, 0, 2 * math.pi); fill(c, (0.5, 0.8, 1, warm * (1 - ph)))
+    c.restore()

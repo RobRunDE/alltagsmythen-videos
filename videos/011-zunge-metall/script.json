@@ -1,0 +1,11 @@
+{"id":"011-zunge-metall","model":"eleven_v3","mood":"energisch","musik":"m10_morgen",
+"segments":[
+{"scene":"hook","text":"[excited] Warum bleibt die Zunge an einem eiskalten Laternenpfahl kleben?"},
+{"scene":"loop","text":"[curious] Klingt wie ein Witz aus einem Weihnachtsfilm. Aber das passiert wirklich. Und so funktioniert's."},
+{"scene":"metall","text":"Metall leitet Wärme extrem gut. Es zieht die Wärme schneller aus deiner Zunge, als die Zunge nachliefern kann."},
+{"scene":"eis","text":"Der Speichel auf deiner Zunge gefriert blitzschnell. Zwischen Zunge und Metall entsteht eine Eisbrücke. Und schon hängst du fest."},
+{"scene":"loop2","text":"[curious] Und jetzt wird's verrückt: Forscher haben das im Labor getestet. Mit Schweinezungen!"},
+{"scene":"labor","text":"Am stärksten klebte es bei etwa minus siebeneinhalb Grad. Und in mehr als der Hälfte der Versuche riss beim Abziehen Gewebe ab."},
+{"scene":"tipp","text":"[serious] Falls es dir oder einem Kind passiert: Auf keinen Fall ruckartig ziehen! Warmes Wasser drübergießen oder warm draufhauchen. Dann taut das Eis und die Zunge kommt frei."},
+{"scene":"cta","text":"[excited] Speicher dir das für den nächsten Frost!"}
+]}

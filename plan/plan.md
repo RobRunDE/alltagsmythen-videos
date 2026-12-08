@@ -23,9 +23,10 @@ Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-
 | Di 01.12. | 07:34 / 12:33 / 19:03 | 009–011 | aus Backlog (Vorschlag: schrumpelige Finger · Haare dicker nach Rasur? · Blitz nie zweimal?) | | | | offen |
 
 ## Woche 07.12.–13.12.
-Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 011.
+Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 012.
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
+| Di 08.12. | sofort (Testlauf) | 011 | Warum bleibt die Zunge an eiskaltem Metall kleben? | Alltagsfrage (54 s) | Frost-Lavendel | energisch / m10 | veröffentlicht (shareNow) |
 | Mi 09.12. | 07:34 | 009 | Warum Stromschlag an der Türklinke im Winter? | Alltagsfrage (57 s) | Elektro-Navy | verspielt / m02 | eingeplant |
 | Mi 09.12. | 12:33 | 008 | Nutzen wir nur 10 % unseres Gehirns? | Mythos-Check (62 s) | Violett | energisch / m08 | eingeplant |
 | Mi 09.12. | 19:03 | 010 | Mit nassen Haaren raus = Erkältung? | Mythos-Check → JEIN (56 s) | Petrol, Schnee | ernst / m05 | eingeplant |
@@ -51,7 +52,6 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Warum hat man nach dem Baden schrumpelige Finger? (Alltagsfrage – Nervensystem/Grip)
 - Zieht ein Magnet Blut an, weil Eisen drin ist? (Mythos)
 - Ist Glas eine Flüssigkeit, die langsam fließt? (Mythos – alte Kirchenfenster)
-- Warum klebt die Zunge an gefrorenem Metall? (Alltagsfrage, Winter)
 - Sind Fledermäuse blind? (Mythos)
 - Warum riecht es nach Regen? (Alltagsfrage – Petrichor/Geosmin)
 - Kann man einen Ohrwurm loswerden, indem man Kaugummi kaut? (Fakt/Jein – Studie Univ. Reading)
@@ -63,3 +63,4 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Hilft heiße Zitrone gegen Erkältung? (Jein – Vitamin C)
 - Warum läuft die Nase bei Kälte? (Alltagsfrage, Winter)
 - Warum ist es bei Schnee so leise? (Alltagsfrage, Winter)
+- Warum knirscht Schnee bei Kälte? (Alltagsfrage, Winter)
