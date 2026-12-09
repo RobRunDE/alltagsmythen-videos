@@ -1,0 +1,13 @@
+{"id":"012-nase-kaelte","model":"eleven_v3","mood":"verspielt","musik":"m02_verspielt",
+"segments":[
+{"scene":"hook","text":"[mischievously] Stimmt das? Du gehst raus in die Kälte, und zack: Deine Nase läuft. Warum eigentlich?"},
+{"scene":"loop","text":"[curious] Bist du etwa krank? Nein! Deine Nase macht gerade Überstunden. Pass auf."},
+{"scene":"luft","text":"Deine Nase ist wie eine Klimaanlage. Jeder Atemzug wird gefiltert, befeuchtet und aufgewärmt. In Sekundenbruchteilen, auf bis zu dreißig Grad."},
+{"scene":"sensor","text":"Bei Kälte melden Sensoren in der Nase sofort Alarm ans Gehirn. Die Nasenmuscheln werden stärker durchblutet und schwellen an."},
+{"scene":"schleim","text":"Gleichzeitig produziert deine Nase mehr Flüssigkeit, damit die Schleimhaut nicht austrocknet."},
+{"scene":"loop2","text":"[curious] Und jetzt kommt der Trick: Normalerweise fließt das unbemerkt nach hinten in den Rachen."},
+{"scene":"tropf","text":"Aber jetzt ist es zu viel. Und weil alles angeschwollen ist, nimmt es den kurzen Weg. Nach vorne raus!"},
+{"scene":"urteil","text":"Also keine Erkältung, sondern Arbeit. Laut Facharzt völlig harmlos. Deine Nase macht genau ihren Job."},
+{"scene":"tipp","text":"Tipp: Schal über Mund und Nase. Dann kommt die Luft schon vorgewärmt an."},
+{"scene":"cta","text":"[mischievously] Teil das mit jemandem, der im Winter ständig schnieft!"}
+]}

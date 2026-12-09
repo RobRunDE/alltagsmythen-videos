@@ -1,0 +1,12 @@
+{"id":"014-gluehwein-kaelte","model":"eleven_v3","mood":"ernst","musik":"m04_ernst",
+"segments":[
+{"scene":"hook","text":"[excited] Stimmt das? Ein heißer Glühwein wärmt dich auf dem Weihnachtsmarkt so richtig von innen?"},
+{"scene":"loop","text":"[curious] Nach dem ersten Becher wird dir ja tatsächlich warm. Aber was passiert da wirklich in deinem Körper?"},
+{"scene":"haut","text":"Alkohol weitet die Blutgefäße in deiner Haut. Mehr warmes Blut strömt nach außen. Deshalb fühlt es sich kurz warm an."},
+{"scene":"kern","text":"Aber diese Wärme fehlt dann innen. Dein Körper zieht sie von den inneren Organen ab. Und über die Haut geht sie an die kalte Luft verloren."},
+{"scene":"urteil","text":"[serious] Das Ergebnis: Deine Körpertemperatur sinkt. Du kühlst aus. Also: Mythos!"},
+{"scene":"loop2","text":"[serious] Und jetzt wird es gefährlich: Durch den Alkohol spürst du den Wärmeverlust nicht mehr."},
+{"scene":"gefahr","text":"Du kühlst unbemerkt immer weiter aus. Im schlimmsten Fall kann das lebensgefährlich werden. Vor allem, wenn man lange draußen in der Kälte bleibt."},
+{"scene":"tipp","text":"[warmly] Wenn du dich aufwärmen willst, nimm lieber was ohne Alkohol: Kinderpunsch, heißen Apfelsaft mit Zimt oder Tee. Und zieh dich warm an."},
+{"scene":"cta","text":"Teil das mit jemandem, der heute auf den Weihnachtsmarkt geht!"}
+]}

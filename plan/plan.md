@@ -23,18 +23,20 @@ Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-
 | Di 01.12. | 07:34 / 12:33 / 19:03 | 009–011 | aus Backlog (Vorschlag: schrumpelige Finger · Haare dicker nach Rasur? · Blitz nie zweimal?) | | | | offen |
 
 ## Woche 07.12.–13.12.
-Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 012.
+Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 015.
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
 | Di 08.12. | sofort (Testlauf) | 011 | Warum bleibt die Zunge an eiskaltem Metall kleben? | Alltagsfrage (54 s) | Frost-Lavendel | energisch / m10 | veröffentlicht (shareNow) |
 | Mi 09.12. | 07:34 | 009 | Warum Stromschlag an der Türklinke im Winter? | Alltagsfrage (57 s) | Elektro-Navy | verspielt / m02 | eingeplant |
 | Mi 09.12. | 12:33 | 008 | Nutzen wir nur 10 % unseres Gehirns? | Mythos-Check (62 s) | Violett | energisch / m08 | eingeplant |
 | Mi 09.12. | 19:03 | 010 | Mit nassen Haaren raus = Erkältung? | Mythos-Check → JEIN (56 s) | Petrol, Schnee | ernst / m05 | eingeplant |
+| Do 10.12. | 07:34 | 012 | Warum läuft die Nase bei Kälte? | Alltagsfrage (61 s) | Koralle, Schnee | verspielt / m02 | eingeplant |
+| Do 10.12. | 12:33 | 013 | Werden Haare nach dem Rasieren dicker? | Mythos-Check → MYTHOS (68 s) | Bad-Mint | energisch / m01 | eingeplant |
+| Do 10.12. | 19:03 | 014 | Wärmt Glühwein von innen? | Mythos-Check → MYTHOS (57 s) | Burgund, Weihnachtsmarkt | ernst / m04 | eingeplant |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
 - Wofür ist das kleine Loch im Flugzeugfenster? (Alltagsfrage)
-- Werden Haare dicker, wenn man sie rasiert? (Mythos)
 - Warum gähnen wir, wenn andere gähnen? (Alltagsfrage)
 - Warum hat Kaugummi/ Zahnpasta Minze – und warum fühlt sich Wasser danach kalt an? (Alltagsfrage)
 - Schlägt der Blitz nie zweimal an derselben Stelle ein? (Mythos)
@@ -59,8 +61,13 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Warum gähnen Hunde, wenn wir gähnen? (Alltagsfrage, ansteckendes Gähnen bei Hunden)
 - Warum knistert Wolle im Winter? (Alltagsfrage – statische Aufladung)
 - Warum tränen die Augen bei Kälte? (Alltagsfrage, Winter)
-- Wärmt Alkohol bei Kälte? (Mythos – Gefäßerweiterung, Stimmlage ernst)
 - Hilft heiße Zitrone gegen Erkältung? (Jein – Vitamin C)
-- Warum läuft die Nase bei Kälte? (Alltagsfrage, Winter)
 - Warum ist es bei Schnee so leise? (Alltagsfrage, Winter)
 - Warum knirscht Schnee bei Kälte? (Alltagsfrage, Winter)
+- Warum leuchten Weihnachtssterne (Poinsettien) rot – und sind sie giftig? (Jein, Winter)
+- Warum duften Mandarinen nach Weihnachten / warum sind Clementinen im Winter Saison? (Alltagsfrage)
+- Warum gibt es Lebkuchen schon ab September? (Alltagsfrage)
+- Bekommt man von Kälte Frostbeulen an den Händen? (Alltagsfrage, Winter)
+- Sollte man Erfrorenes mit Schnee einreiben? (Mythos, ernst)
+- Ist Kerzenruß gefährlich? / Warum flackern Kerzen? (Alltagsfrage)
+- Ist jede Schneeflocke einzigartig? (Jein, Winter)

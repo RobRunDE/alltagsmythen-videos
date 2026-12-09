@@ -10,9 +10,10 @@ words = [{"w": w["text"], "t0": float(w["start"]), "t1": float(w["end"])} for w 
          if w.get("type", "word") == "word" and not re.fullmatch(r"\[[^\]]*\]", w["text"])]
 exp = [x for sg in s["segments"] for x in re.sub(r"\[[^\]]*\]", "", sg["text"]).split()]
 norm = lambda x: re.sub(r"[^\wäöüß]", "", x.lower())
-if len(words) != len(exp) or any(norm(a["w"]) != norm(b) for a, b in zip(words, exp)):
+same = lambda a, b: norm(a) == norm(b) or bool(re.search(r"\d", a))  # Scribe schreibt Zahlen oft als Ziffern
+if len(words) != len(exp) or any(not same(a["w"], b) for a, b in zip(words, exp)):
     for a, b in zip(words, exp):
-        if norm(a["w"]) != norm(b): print("Abweichung:", a["w"], "≠", b); break
+        if not same(a["w"], b): print("Abweichung:", a["w"], "≠", b); break
     raise SystemExit(f"Transkript passt nicht zum Skript ({len(words)} vs {len(exp)} Wörter)")
 for a, b in zip(words, exp): a["w"] = b  # Schreibweise aus dem Skript
 i, segs = 0, []

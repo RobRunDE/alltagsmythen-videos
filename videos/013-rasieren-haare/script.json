@@ -1,0 +1,13 @@
+{"id":"013-rasieren-haare","model":"eleven_v3","mood":"energisch","musik":"m01_energisch",
+"segments":[
+{"scene":"hook","text":"[excited] Stimmt das? Wenn du dich rasierst, wachsen die Haare dicker und dunkler nach?"},
+{"scene":"loop","text":"Fast jeder hat das schon mal gehört. Und es fühlt sich ja auch so an. Aber was passiert wirklich?"},
+{"scene":"urteil","text":"[excited] Mythos! Rasieren macht Haare weder dicker, noch dunkler, noch schneller."},
+{"scene":"wurzel","text":"Der Rasierer schneidet das Haar nur an der Oberfläche ab. Die Haarwurzel unter der Haut bekommt davon gar nichts mit."},
+{"scene":"spitze","text":"Der Trick liegt in der Spitze. Ein Haar wird nach oben hin dünner, wie ein Bleistift. Die Klinge schneidet es dort ab, wo es dicker ist."},
+{"scene":"stoppel","text":"Übrig bleibt eine stumpfe Kante. Die fühlt sich kratzig an und wirkt dunkler. Außerdem stehen kurze Stoppeln steiler aus der Haut."},
+{"scene":"loop2","text":"[curious] Und jetzt wird's richtig alt: Das wurde schon neunzehnhundertachtundzwanzig getestet!"},
+{"scene":"studie","text":"Eine Forscherin ließ Männer immer gleich rasieren und hat die Stoppeln gemessen. Ergebnis: kein stärkerer Bartwuchs. Später das Gleiche mit Beinen: Ein Bein rasiert, eins nicht. Die Haare wuchsen gleich nach."},
+{"scene":"pubertaet","text":"Warum glauben das trotzdem so viele? In der Pubertät werden die Haare durch Hormone sowieso dichter. Das liegt am Körper, nicht am Rasierer."},
+{"scene":"cta","text":"[excited] Hast du das auch geglaubt? Ja oder nein? Ab in die Kommentare!"}
+]}
