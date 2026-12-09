@@ -147,5 +147,16 @@
     "video": "009-stromschlag-tuerklinke",
     "link": "https://tiktok.com/@stimmtdas_de/video/7717188859506740519",
     "details": "sent 07:43:44, Dauer 57,3 s = Repo, Caption + 7 Hashtags, isAiGenerated true"
+  },
+  {
+    "zeit": "2026-12-09T12:50:00+01:00",
+    "post_id": "6b18760e696dd8524cf0e252",
+    "slot": "2026-12-09 12:33",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "video": "008-gehirn-10-prozent",
+    "link": "https://tiktok.com/@stimmtdas_de/video/7717265911778004263",
+    "details": "sent 12:34:46, Dauer 61,7 s = Repo, Caption + 6 Hashtags, isAiGenerated true"
   }
 ]
