@@ -158,5 +158,16 @@
     "video": "008-gehirn-10-prozent",
     "link": "https://tiktok.com/@stimmtdas_de/video/7717265911778004263",
     "details": "sent 12:34:46, Dauer 61,7 s = Repo, Caption + 6 Hashtags, isAiGenerated true"
+  },
+  {
+    "zeit": "2026-12-09T19:19:00+01:00",
+    "post_id": "6b18760f0ab8b19f2613a194",
+    "slot": "2026-12-09 19:03",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "video": "010-kaelte-erkaeltung",
+    "link": "https://tiktok.com/@stimmtdas_de/video/7717368559931886881",
+    "details": "sent 19:13:20, Dauer 55,7 s = Repo, Caption + 6 Hashtags, isAiGenerated true"
   }
 ]
