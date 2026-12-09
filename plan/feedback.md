@@ -13,6 +13,10 @@
   - Herkunfts-/Geschichts-Mythen schwächer: Karotten-Nachtsicht 582 Views, aber nur 2,4 % ER und Ø 7 s (20 %) → Geschichte erst nach dem Alltags-Hook bringen, Hook immer über den eigenen Körper/Alltag.
   - Ø-Watchtime nur 6–11 s (20–32 % der Länge), 0 Kommentare → in den ersten 3 s schon Bildwechsel + Teilantwort andeuten, zweiten Open Loop bei ~8 s statt ~25 s; Kommentar-CTA als Entweder-oder-Frage („Mütze: Team ja oder Team nein?“) statt offener Frage.
   - Seit 30.11. keine neuen Posts (Queue leer) → Reichweite der ersten Erfolge verpufft; Produktionslauf muss wieder liefern, Lieferung vor Länge.
+- 09.12.2026 (Bericht 3, 13 Posts online, 30 T: 2.366 Views, 175 Likes, 0 Kommentare; Metriken-Stand 09.12. 09:15):
+  - Winter-Körpererlebnisse bleiben das Zugpferd: Zunge am Laternenpfahl 254 Views in < 10 h, 8,7 % ER, Ø 10,1 s (bester Wert der neuen langen Videos) → weiter „hast du das als Kind auch …?“-Erlebnis-Hooks aus Winter/Kindheit (Frost, Schnee, Heizung, Weihnachtsmarkt).
+  - Lange Videos (54–62 s) halten absolut nicht länger als die 30-s-Videos (Ø 7–10 s ≈ 13–19 %) → Hauptantwort-Teaser + erster Bildwechsel bis Sek. 5, Kernaussage spätestens bis Sek. 20, Zusatzfakten danach als Bonus; 07:34-Clips eher an die 45-s-Untergrenze.
+  - Weiterhin 0 Kommentare bei 13 Posts trotz Entweder-oder-Caption → die Kommentar-Frage als großes Text-Overlay ins Video selbst (z. B. „TEAM A oder TEAM B? 👇“), schon ab ~60 % der Laufzeit statt erst im Schluss-CTA, weil kaum jemand das Ende sieht.
 
 
 ## 30.11.2026 (Betreiber, Chat)

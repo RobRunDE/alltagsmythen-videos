@@ -178,5 +178,161 @@
   "queue": [],
   "open_approvals": 0,
   "note": "Seit 30.11. 17:33 kein neuer Post; Buffer-Queue leer (8 leere Slots 01.–02.12.). 7d = 30d, da alle Posts im 7-Tage-Fenster. Saves liefert Buffer nicht."
+ },
+ {
+  "date": "2026-12-09",
+  "time": "20:41",
+  "source": "Buffer (metricsUpdatedAt 2026-12-09T08:15:43Z)",
+  "posts_online": 13,
+  "d7": {
+   "posts": 2,
+   "views": 314,
+   "likes": 29,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": null,
+   "eng_rate": 9.24,
+   "watch_time_min": 52.32,
+   "avg_watch_s": 8.56
+  },
+  "d30": {
+   "posts": 11,
+   "views": 2366,
+   "likes": 175,
+   "comments": 0,
+   "shares": 1,
+   "saves": null,
+   "reach": 1961,
+   "eng_rate": 7.44,
+   "watch_time_min": 340.8,
+   "avg_watch_s": 4.6
+  },
+  "per_post": {
+   "001-kaugummi": {
+    "dur_s": 29.1,
+    "views": 1,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.05,
+    "avg_watch_s": 0.6,
+    "reach": 1
+   },
+   "002-tastatur-striche": {
+    "dur_s": 27.1,
+    "views": 1,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0.02,
+    "avg_watch_s": 0.33,
+    "reach": 1
+   },
+   "003-fingerknacken": {
+    "dur_s": 35.4,
+    "views": 1,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0,
+    "avg_watch_s": 0,
+    "reach": 1
+   },
+   "004-schwimmen-essen": {
+    "dur_s": 34.8,
+    "views": 0,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0,
+    "avg_watch_s": 0
+   },
+   "005-jeans-tasche": {
+    "dur_s": 23.2,
+    "views": 0,
+    "likes": 0,
+    "shares": 0,
+    "watch_time_min": 0,
+    "avg_watch_s": 0
+   },
+   "006-waerme-kopf": {
+    "dur_s": 34.8,
+    "views": 699,
+    "likes": 45,
+    "shares": 1,
+    "watch_time_min": 126.95,
+    "avg_watch_s": 10.13,
+    "reach": 682,
+    "eng_rate": 6.58
+   },
+   "007-karotten": {
+    "dur_s": 35.0,
+    "views": 583,
+    "likes": 14,
+    "shares": 0,
+    "watch_time_min": 67.83,
+    "avg_watch_s": 6.52,
+    "reach": 552,
+    "eng_rate": 2.4
+   },
+   "020-brille-beschlagen": {
+    "dur_s": 29.5,
+    "views": 581,
+    "likes": 64,
+    "shares": 0,
+    "watch_time_min": 62.72,
+    "avg_watch_s": 6.2,
+    "reach": 553,
+    "eng_rate": 11.02
+   },
+   "021-goldfisch": {
+    "dur_s": 33.6,
+    "views": 186,
+    "likes": 23,
+    "shares": 0,
+    "watch_time_min": 30.92,
+    "avg_watch_s": 9.72,
+    "reach": 171,
+    "eng_rate": 12.37
+   },
+   "011-zunge-metall": {
+    "dur_s": 54.2,
+    "views": 254,
+    "likes": 22,
+    "shares": 0,
+    "watch_time_min": 45.12,
+    "avg_watch_s": 10.14,
+    "eng_rate": 8.66
+   },
+   "009-stromschlag-tuerklinke": {
+    "dur_s": 57.3,
+    "views": 60,
+    "likes": 7,
+    "shares": 0,
+    "watch_time_min": 7.2,
+    "avg_watch_s": 6.97,
+    "eng_rate": 11.67
+   },
+   "008-gehirn-10-prozent": {
+    "dur_s": 61.7,
+    "views": null,
+    "likes": null,
+    "shares": null,
+    "watch_time_min": null,
+    "avg_watch_s": null
+   },
+   "010-kaelte-erkaeltung": {
+    "dur_s": 55.7,
+    "views": null,
+    "likes": null,
+    "shares": null,
+    "watch_time_min": null,
+    "avg_watch_s": null
+   }
+  },
+  "queue": [
+   "2026-12-10 07:34 012-nase-kaelte",
+   "2026-12-10 12:33 013-rasieren-haare",
+   "2026-12-10 19:03 014-gluehwein-kaelte"
+  ],
+  "open_approvals": 0,
+  "note": "Metriken-Stand 09.12. 08:15 UTC: 008 (12:33) und 010 (19:03) vom 09.12. noch ohne Daten, 009 erst ~1,5 h nach Post erfasst. Buffer-7d zählt nur Posts mit Metriken (2). Pause 30.11.–08.12. ohne Posts. Saves liefert Buffer nicht; Reach für neue Posts 0/fehlend."
  }
 ]
