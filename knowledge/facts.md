@@ -102,3 +102,24 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Die Wärme wird den inneren Organen entzogen und über die Haut an die Luft abgegeben → Körpertemperatur sinkt, man kühlt aus. Quellen: Utopia; Apotheken Umschau.
 - Durch den Alkohol spürt man den Wärmeverlust nicht mehr, kühlt unbemerkt aus; im schlimmsten Fall Erfrieren; besonders draußen bei niedrigen Temperaturen. Quelle: Utopia (BZgA). Video sagt „lebensgefährlich“, „vor allem, wenn man lange draußen bleibt“.
 - Besser alkoholfreie Heißgetränke (warmer Apfelsaft mit Zimt/Ingwer, Kinderpunsch, Tee). Quelle: Utopia. Warm anziehen/Schutz gegen Auskühlung: Apotheken Umschau.
+
+## 015 Warum ist es bei Neuschnee so leise? → Alltagsfrage
+- Frisch gefallener Schnee schluckt Schall; es wird spürbar ruhiger (Autobahn/Flughafen kaum zu hören). Quellen: wetterdienst.de „Luftig und leis'“ (Thema des Tages, 11.02.2021, Dipl.-Met. Robert Hausen); Yahoo News „There’s actually a scientific reason why the world gets quieter after it snows“ (mit Akustikforscher David Herrin, University of Kentucky); tirol.at „22 Fakten über Schnee“ (Schall verliert sich schneller) (alle abgerufen 10.12.2026).
+- Neuschnee besteht zu rund 90 % aus Luft; die Flocken verhaken sich, dazwischen Hohlräume. Quellen: wetterdienst.de („Anteil von Luft … rund 90 %“); SLF Davos „Snow as a material“ (1 m³ Neuschnee wiegt nur 50–100 kg → bei Eisdichte ≈ 917 kg/m³ rund 89–95 % Luft; „poröse Struktur, ähnlich einem Schwamm aus Eis“).
+- Schall wird in den Hohlräumen „förmlich geschluckt“ – wie bei schallschluckendem Schaumstoff bzw. Eierkartons an Proberaumwänden. Quellen: wetterdienst.de (Eierkartons im Bandraum); Yahoo/Herrin („porous, … like a commercial sound absorbing foam“).
+- Schneeflocken fallen langsam und sind leicht → kaum Aufprallgeräusch, anders als Regen. Quellen: Yahoo/Herrin („impact force is much less“, Regen = „impact noise“); tirol.at (fallender Schnee ≈ 10 dB, wie normales Atmen).
+- Mit der Zeit sackt die Schneedecke zusammen, Lufteinschlüsse werden kleiner → Lärmminderung nimmt ab. Quellen: wetterdienst.de; SLF (älterer, gesinterter Schnee bis 400 kg/m³, also deutlich weniger Luft).
+
+## 016 Macht Zucker Kinder hyperaktiv? → MYTHOS
+- Metaanalyse Wolraich, Wilson & White, JAMA 1995;274(20):1617–21: 16 Berichte mit 23 Studien (doppelblind, placebokontrolliert) → Zucker beeinflusst Verhalten und kognitive Leistung von Kindern nicht; kleiner Effekt bei Untergruppen nicht ganz ausgeschlossen. Quellen: PubMed 7474248; Live Science „Does Sugar Make Kids Hyper?“; Big Think (S. Oxenham, 2014) (abgerufen 10.12.2026).
+- Hoover & Milich 1994 (J Abnorm Child Psychol): 35 Jungen (5–7 J.), alle bekamen Süßstoff (Aspartam), der Hälfte der Mütter wurde gesagt, es sei viel Zucker gewesen → diese Mütter bewerteten ihre Söhne als deutlich hyperaktiver, blieben näher bei ihnen (Tendenz: mehr Kritik). Quellen: UKnowledge-Abstract (uknowledge.uky.edu/psychology_facpub/13); Live Science; Big Think.
+- Der Glaube der Eltern beruht wohl auf Erwartung und darauf, dass Süßes bei aufregenden Anlässen (Geburtstag, Halloween, Feiern) gegessen wird. Quellen: Wolraich-Abstract („expectancy and common association“); CBC (2015, Wolraich: Änderungen der Routine wie Feiern); Live Science („due to kids being excited“).
+- Einschränkung: Süßes trotzdem in Maßen – viele Kalorien, schlecht für die Zähne. Quellen: CBC; Live Science (Zuckerüberschuss wird zu Fett).
+
+## 017 Erfrorene Stellen mit Schnee einreiben? → MYTHOS
+- Erfrorene Stellen nicht mit Schnee einreiben – verursacht weitere Gewebe-/Hautschäden. Quellen: MSD Manual (Patientenausgabe) „Erfrierungen“ (Stand 11/2024); Apotheken Umschau „Erfrierungen“ (Einfache Sprache, 18.08.2021); Ärzte Zeitung „Schnelle Hilfe bei lokalen Erfrierungen“ (03.02.2010) (alle abgerufen 10.12.2026).
+- Auch nicht abreiben/massieren. Quellen: MSD („sollte nicht abgerieben werden“); Apotheken Umschau („Massieren Sie die betroffenen Stellen nicht“). (Ärzte Zeitung erlaubt vorsichtige Massage nur ohne Unterkühlung → Video sagt nur „nicht reiben/rubbeln“.)
+- Erfrierung: Eiskristalle im Gewebe möglich; Haut weiß/grau-weiß, hart, kalt, taub; beim Aufwärmen oft stark schmerzhaft. Quellen: Apotheken Umschau; MSD; Ärzte Zeitung.
+- Keine trockene/starke Hitze (Föhn, Heizkissen, Heizdecke, Feuer) – taube Haut merkt es nicht, Verbrennungen möglich. Quellen: MSD; Apotheken Umschau.
+- Richtig: ins Warme, nasse Kleidung aus, Finger in den Achseln aufwärmen bzw. körperwarmes Wasserbad (MSD 37–39 °C; Ärzte Zeitung max. 40 °C). Quellen: Apotheken Umschau; MSD; Ärzte Zeitung.
+- Erfrierungen gehören in ärztliche Hand; Apotheken Umschau: Notruf 112; MSD: so schnell wie möglich ins Krankenhaus. Nicht wieder einfrieren lassen (MSD).

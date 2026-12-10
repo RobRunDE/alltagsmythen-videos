@@ -23,7 +23,7 @@ Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-
 | Di 01.12. | 07:34 / 12:33 / 19:03 | 009–011 | aus Backlog (Vorschlag: schrumpelige Finger · Haare dicker nach Rasur? · Blitz nie zweimal?) | | | | offen |
 
 ## Woche 07.12.–13.12.
-Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 015.
+Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 018.
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
 | Di 08.12. | sofort (Testlauf) | 011 | Warum bleibt die Zunge an eiskaltem Metall kleben? | Alltagsfrage (54 s) | Frost-Lavendel | energisch / m10 | veröffentlicht (shareNow) |
@@ -33,6 +33,9 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 | Do 10.12. | 07:34 | 012 | Warum läuft die Nase bei Kälte? | Alltagsfrage (61 s) | Koralle, Schnee | verspielt / m02 | eingeplant |
 | Do 10.12. | 12:33 | 013 | Werden Haare nach dem Rasieren dicker? | Mythos-Check → MYTHOS (68 s) | Bad-Mint | energisch / m01 | eingeplant |
 | Do 10.12. | 19:03 | 014 | Wärmt Glühwein von innen? | Mythos-Check → MYTHOS (57 s) | Burgund, Weihnachtsmarkt | ernst / m04 | eingeplant |
+| Fr 11.12. | 07:34 | 015 | Warum ist es bei Neuschnee so still? | Alltagsfrage (52 s) | Abend-Lila, Schneedorf | geheimnisvoll / m03 | eingeplant |
+| Fr 11.12. | 12:33 | 016 | Macht Zucker Kinder hyperaktiv? | Mythos-Check → MYTHOS (66 s) | Candy-Pink, Plätzchen | verspielt / m02 | eingeplant |
+| Fr 11.12. | 19:03 | 017 | Erfrorene Hände mit Schnee einreiben? | Mythos-Check → MYTHOS (61 s) | Frost-Stahlblau, Hand | ernst / m04 | eingeplant |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
@@ -41,7 +44,6 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Warum hat Kaugummi/ Zahnpasta Minze – und warum fühlt sich Wasser danach kalt an? (Alltagsfrage)
 - Schlägt der Blitz nie zweimal an derselben Stelle ein? (Mythos)
 - Warum riechen Füße nach Käse? (Alltagsfrage)
-- Ist Zucker schuld, dass Kinder hyperaktiv werden? (Mythos)
 - Warum knurrt der Magen? (Alltagsfrage)
 - Warum sind Flugzeugessen so fad? (Alltagsfrage – Geschmackssinn bei Kabinendruck)
 - Warum niesen manche Menschen ins Sonnenlicht? (Alltagsfrage – photischer Niesreflex)
@@ -62,12 +64,13 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Warum knistert Wolle im Winter? (Alltagsfrage – statische Aufladung)
 - Warum tränen die Augen bei Kälte? (Alltagsfrage, Winter)
 - Hilft heiße Zitrone gegen Erkältung? (Jein – Vitamin C)
-- Warum ist es bei Schnee so leise? (Alltagsfrage, Winter)
 - Warum knirscht Schnee bei Kälte? (Alltagsfrage, Winter)
 - Warum leuchten Weihnachtssterne (Poinsettien) rot – und sind sie giftig? (Jein, Winter)
 - Warum duften Mandarinen nach Weihnachten / warum sind Clementinen im Winter Saison? (Alltagsfrage)
 - Warum gibt es Lebkuchen schon ab September? (Alltagsfrage)
 - Bekommt man von Kälte Frostbeulen an den Händen? (Alltagsfrage, Winter)
-- Sollte man Erfrorenes mit Schnee einreiben? (Mythos, ernst)
 - Ist Kerzenruß gefährlich? / Warum flackern Kerzen? (Alltagsfrage)
 - Ist jede Schneeflocke einzigartig? (Jein, Winter)
+- Warum sieht man bei Kälte seinen Atem? (Alltagsfrage, Winter)
+- Verbrennt man bei Kälte mehr Kalorien? (Jein, Winter)
+- Warum werden Lippen im Winter spröde – hilft Ablecken? (Mythos, Winter)

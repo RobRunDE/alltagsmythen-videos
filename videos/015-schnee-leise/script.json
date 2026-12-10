@@ -1,0 +1,11 @@
+{"id":"015-schnee-leise","model":"eleven_v3","mood":"geheimnisvoll","musik":"m03_geheimnisvoll",
+"segments":[
+{"scene":"hook","text":"[whispers] Ist dir das auch schon aufgefallen? Wenn frischer Schnee liegt, ist draußen plötzlich alles still."},
+{"scene":"loop","text":"[curious] Kein Rauschen, kein Echo. Als hätte jemand die Welt leiser gedreht. Aber warum?"},
+{"scene":"antwort","text":"Der Schnee schluckt den Schall. Und zwar richtig gut."},
+{"scene":"luft","text":"Frischer Schnee besteht zu rund neunzig Prozent aus Luft. Die Flocken verhaken sich, dazwischen bleiben winzige Hohlräume."},
+{"scene":"schall","text":"Schallwellen laufen da hinein und verlieren sich. Genau wie bei Schaumstoff oder Eierkartons im Proberaum einer Band."},
+{"scene":"loop2","text":"[curious] Und der Schnee selbst ist auch leise. Die Flocken sind so leicht, dass sie fast lautlos landen. Ganz anders als Regen."},
+{"scene":"alt","text":"Aber der Effekt hält nicht ewig. Mit der Zeit sackt der Schnee zusammen, die Luftlöcher werden kleiner. Und es wird wieder lauter."},
+{"scene":"cta","text":"Und du? Magst du diese Schnee-Stille? Team Ja oder Team Nein? Schreib's in die Kommentare!"}
+]}

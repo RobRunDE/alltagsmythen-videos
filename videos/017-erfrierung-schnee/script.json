@@ -1,0 +1,13 @@
+{"id":"017-erfrierung-schnee","model":"eleven_v3","mood":"ernst","musik":"m04_ernst","tempo":1.08,
+"segments":[
+{"scene":"hook","text":"[serious] Stimmt das? Erfrorene Hände soll man mit Schnee einreiben?"},
+{"scene":"loop","text":"Hast du bestimmt schon mal gehört. Vielleicht von Oma. Aber was passiert, wenn du das wirklich machst?"},
+{"scene":"antwort","text":"Bitte nicht! Das Reiben mit Schnee schädigt die Haut und das Gewebe noch zusätzlich."},
+{"scene":"warum","text":"Bei einer Erfrierung können sich im Gewebe Eiskristalle bilden. Die Haut wird weiß oder grau, hart und taub."},
+{"scene":"urteil","text":"Also: Mythos! Und auch sonst gilt: nicht rubbeln, nicht massieren."},
+{"scene":"loop2","text":"[serious] Und jetzt kommt die zweite Falle: Die Haut ist taub. Du merkst nicht, wenn es zu heiß wird."},
+{"scene":"hitze","text":"Also kein Föhn, kein Heizkissen, nicht direkt ans Feuer. Sonst kannst du dich verbrennen, ohne es zu spüren."},
+{"scene":"tipp","text":"[warmly] Besser: Ab ins Warme, nasse Sachen ausziehen. Die Finger in den Achseln aufwärmen oder in körperwarmes Wasser legen."},
+{"scene":"arzt","text":"Und eine Erfrierung gehört zum Arzt. Im Notfall: eins-eins-zwei."},
+{"scene":"cta","text":"Speicher dir das für den nächsten Winterausflug. Hättest du's gewusst? Ja oder Nein?"}
+]}

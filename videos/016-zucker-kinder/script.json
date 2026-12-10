@@ -1,0 +1,13 @@
+{"id":"016-zucker-kinder","model":"eleven_v3","mood":"verspielt","musik":"m02_verspielt",
+"segments":[
+{"scene":"hook","text":"[mischievously] Stimmt das? Zu viele Plätzchen, und Kinder drehen völlig durch?"},
+{"scene":"loop","text":"Kennst du: Weihnachtsfeier, Kekse, Kakao. Und plötzlich rennen alle Kinder schreiend durch die Wohnung. Ist wirklich der Zucker schuld?"},
+{"scene":"antwort","text":"Kurze Antwort: Nein! Forscher haben das in vielen Doppelblind-Studien getestet."},
+{"scene":"studie","text":"Neunzehnhundertfünfundneunzig wurden dreiundzwanzig solcher Studien zusammen ausgewertet. Ergebnis: Zucker verändert weder das Verhalten noch die Konzentration von Kindern."},
+{"scene":"urteil","text":"[excited] Also: Mythos!"},
+{"scene":"loop2","text":"[curious] Und jetzt wird's richtig verrückt: In einem Experiment bekamen Jungs ein Getränk ganz ohne Zucker. Nur mit Süßstoff."},
+{"scene":"muetter","text":"Der Hälfte der Mütter hat man aber erzählt: Da war jede Menge Zucker drin. Und genau diese Mütter fanden ihre Kinder danach viel hibbeliger. [laughs]"},
+{"scene":"grund","text":"Der wahre Grund: Feiern sind aufregend. Viele Leute, Geschenke, Ausnahmezustand. Das macht Kinder wild, nicht der Zucker."},
+{"scene":"tipp","text":"Trotzdem gilt: Zu viel Süßes ist schlecht für die Zähne. Also lieber in Maßen."},
+{"scene":"cta","text":"Und bei euch? Team Zuckerschock oder Team Aufregung? Schreib's in die Kommentare!"}
+]}
