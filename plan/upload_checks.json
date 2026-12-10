@@ -180,5 +180,16 @@
     "video": "012-nase-kaelte",
     "link": "https://tiktok.com/@stimmtdas_de/video/7717559853060853025",
     "details": "sent 07:35:44, Dauer 61,4 s = Repo, Caption + 7 Hashtags, isAiGenerated true"
+  },
+  {
+    "zeit": "2026-12-10T12:50:00+01:00",
+    "post_id": "6b1911a40604ac486e253dc1",
+    "slot": "2026-12-10 12:33",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "video": "013-rasieren-haare",
+    "link": "https://tiktok.com/@stimmtdas_de/video/7717636983165685025",
+    "details": "sent 12:34:44, Dauer 68,3 s = Repo, Caption + 7 Hashtags, isAiGenerated true"
   }
 ]
