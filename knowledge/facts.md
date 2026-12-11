@@ -123,3 +123,28 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Keine trockene/starke Hitze (Föhn, Heizkissen, Heizdecke, Feuer) – taube Haut merkt es nicht, Verbrennungen möglich. Quellen: MSD; Apotheken Umschau.
 - Richtig: ins Warme, nasse Kleidung aus, Finger in den Achseln aufwärmen bzw. körperwarmes Wasserbad (MSD 37–39 °C; Ärzte Zeitung max. 40 °C). Quellen: Apotheken Umschau; MSD; Ärzte Zeitung.
 - Erfrierungen gehören in ärztliche Hand; Apotheken Umschau: Notruf 112; MSD: so schnell wie möglich ins Krankenhaus. Nicht wieder einfrieren lassen (MSD).
+
+## 018 Warum sieht man bei Kälte seinen Atem? → Alltagsfrage
+- Ausatemluft aus der Lunge ist warm und feucht (enthält Wasserdampf). Quellen: SRF Meteo „Sichtbare Atemluft – Warum wir unseren Atem sehen“ (Anja Brun, 12.11.2026); familie.de „Winterzauber erklärt: Warum dein Atem bei Kälte sichtbar wird“ (20.11.2025) (abgerufen 11.12.2026).
+- Trifft sie auf deutlich kältere Luft, kühlt sie rasch ab; der Wasserdampf kondensiert zu feinen/winzigen Tröpfchen, die als weißliche Wolke sichtbar werden. Quellen: SRF Meteo; familie.de; Spektrum Lexikon der Chemie „Taupunkt“ (Unterschreiten des Taupunkts → Wasserdampf kondensiert, Wolken/Tau/Reif).
+- Prinzip wie bei Nebel/Wolken. Quellen: familie.de (Nebel); SRF (Wolken, Nebel, sichtbarer Atem); Spektrum (Wolken).
+- Für die Tröpfchenbildung braucht es Kondensationskeime (Aerosole, Staubteilchen) – wie bei Wolken und Nebel. Quelle: SRF Meteo (Medienmeteorologin, öffentlich-rechtlicher Wetterdienst); allgemein Wolkenphysik (Spektrum: Wolkenbildung bei Taupunkt-Unterschreitung).
+- Gleiches Prinzip wie beschlagene Brille (warme feuchte Luft kühlt an kaltem Glas ab). Quellen: SRF Meteo; facts #020.
+- Video nennt keine feste °C-Schwelle (keine Quelle nennt eine).
+
+## 019 Spröde Lippen ablecken hilft? → MYTHOS
+- Lippen haben (praktisch) keine Talgdrüsen, Haut ist sehr dünn. Quellen: TK „Trockene Lippen im Winter“ (aktual. 03.09.2025); Apotheken Umschau „Das hilft gegen spröde Lippen“ (aktual. 06.10.2025); t-online „Lippenleckekzem“ (aktual. 02.01.2026, Dermatologin) (abgerufen 11.12.2026).
+- Winter: Kälte draußen + trockene Heizungsluft verstärken die Trockenheit. Quellen: TK; Apotheken Umschau; t-online.
+- Ablecken lindert nur kurz; Speichel verdunstet und trocknet die Lippen weiter aus. Quellen: TK („Befeuchten mit Speichel hilft nicht“); Apotheken Umschau („verschlechtert langfristig den Hautzustand“); DocCheck Flexikon „Lippenleckekzem“ („verstärkt die Austrocknung weiter“); Altmeyers Enzyklopädie „Lippenleckekzem“.
+- Ständiges Lecken kann ein Lippenleckekzem auslösen (raue, schuppige, eingerissene Haut, Rötung drumherum). Quellen: DocCheck Flexikon; Altmeyers Enzyklopädie; t-online.
+- Besser: Fett (Vaseline, Bienenwachs, Pflegestift). Quellen: Apotheken Umschau; t-online; Altmeyers („statt lecken Fettstift“).
+- Genug trinken (TK; patient.info „How to take care of chapped lips this winter“); Hautfetzen nicht abziehen (t-online; patient.info).
+
+## 022 Ist der Weihnachtsstern tödlich giftig? → JEIN
+- Mythos geht auf 1919 zurück: Kind (2 J.) eines Army-Offiziers auf Hawaii soll nach einem Blatt gestorben sein; medizinisch nie belegt, falsch zugeordnet. Quellen: NYBG Science Talk „Dispelling a Seasonal Myth“ (12.12.2019); McGill Office for Science and Society (05.12.2017) (abgerufen 11.12.2026).
+- Auswertung von über 22.000 Fällen (US-Giftnotrufzentralen, Am J Emerg Med) → kein einziger Todesfall. Quellen: NYBG (22.793); McGill („over 22 thousand“).
+- Gilt für Menschen als gering giftig (Informationszentrale gegen Vergiftungen Bonn); bei Verzehr v. a. bei Kindern Bauchschmerzen, Übelkeit, Erbrechen möglich. Quellen: Berliner Kurier/dpa (12.12.2022); Stiftung Kindergesundheit via idw (04.12.2019, GIZ Erfurt: Übelkeit, Erbrechen, Durchfall); McGill (upset stomach, vomiting).
+- Milchsaft reizt Haut und Augen; Augen besonders gefährdet. Quellen: McGill (skin or eye irritation); idw/Stiftung Kindergesundheit (Saft ins Auge → schwere Entzündung); ZDFheute (18.12.2025, Allergiker Hautkontakt meiden); Berliner Kurier (hautreizende Diterpene).
+- Kind hat davon gegessen → Giftnotruf/Kinderarzt anrufen. Quellen: idw/Stiftung Kindergesundheit; AOK-Magazin (aktual. 19.12.2023).
+- Katzen: Erbrechen, Durchfall möglich (bei großen Mengen laut Tierärztin auch gefährlich) → außer Reichweite. Quellen: Berliner Kurier/dpa (Tierärztin, Aktion Tier); McGill (vomiting in dogs and cats); AOK (Milchsaft für Katzen giftig).
+- Die roten „Blätter“ sind Hochblätter, keine Blüten; die echten Blüten sind klein, grün-gelb, in der Mitte. Quellen: ZDFheute; Uni Hohenheim Gärten „Was blüht uns im Dezember 2018“.

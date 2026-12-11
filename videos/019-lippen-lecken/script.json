@@ -1,0 +1,14 @@
+{"id":"019-lippen-lecken","model":"eleven_v3","mood":"verspielt","musik":"m07_lofi","tempo":1.12,
+"segments":[
+{"scene":"hook","text":"[mischievously] Stimmt das? Spröde Lippen? Einfach ablecken, dann sind sie wieder schön feucht!"},
+{"scene":"teaser","text":"Klingt logisch. Ist aber genau falsch herum."},
+{"scene":"talg","text":"Deine Lippen haben praktisch keine Talgdrüsen. Sie können sich nicht selbst einfetten. Und ihre Haut ist sehr dünn."},
+{"scene":"winter","text":"Im Winter kommt alles zusammen: draußen Kälte, drinnen trockene Heizungsluft."},
+{"scene":"lecken","text":"Wenn du jetzt leckst, fühlt sich das kurz gut an. Aber der Speichel verdunstet und trocknet die Lippen noch mehr aus."},
+{"scene":"urteil","text":"[excited] Also: Mythos! Ablecken macht alles nur schlimmer."},
+{"scene":"loop2","text":"Und jetzt wird's richtig fies: Wer ständig leckt, kann sich ein Lippenleckekzem einfangen."},
+{"scene":"ekzem","text":"Die Haut wird rau, schuppig und reißt ein. Rund um den Mund wird's rot. Und dann leckst du noch öfter."},
+{"scene":"tipp","text":"Besser: Fett drauf! Zum Beispiel Vaseline, Bienenwachs oder ein Pflegestift."},
+{"scene":"tipp2","text":"Genug trinken. Und die kleinen Hautfetzen? Bitte nicht abziehen!"},
+{"scene":"cta","text":"Sei ehrlich: Team Ablecken oder Team Pflegestift? Schreib's in die Kommentare!"}
+]}

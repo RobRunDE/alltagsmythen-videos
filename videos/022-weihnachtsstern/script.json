@@ -1,0 +1,14 @@
+{"id":"022-weihnachtsstern","model":"eleven_v3","mood":"energisch","musik":"m08_wissenschaft","tempo":1.12,
+"segments":[
+{"scene":"hook","text":"[excited] Stimmt das? Der Weihnachtsstern auf deiner Fensterbank ist tödlich giftig?"},
+{"scene":"teaser","text":"Kurze Antwort: Tödlich? Nein. Harmlos? Auch nicht."},
+{"scene":"mythos","text":"Der Mythos geht wohl auf neunzehnhundertneunzehn zurück. Auf Hawaii soll ein Kind nach einem Blatt gestorben sein. Belegt war das nie."},
+{"scene":"studie","text":"In den USA wurden über zweiundzwanzigtausend Fälle bei Giftnotrufzentralen ausgewertet. Kein einziger Todesfall."},
+{"scene":"loop2","text":"[curious] Aber jetzt kommt das große Aber."},
+{"scene":"mensch","text":"Die Pflanze gilt als gering giftig. Isst ein Kind davon, kann es Bauchweh, Übelkeit oder Erbrechen bekommen."},
+{"scene":"saft","text":"Und der weiße Milchsaft reizt die Haut. In die Augen darf er auf keinen Fall."},
+{"scene":"katze","text":"[serious] Auch Katzen knabbern gern dran und können Erbrechen oder Durchfall bekommen. Also: außer Reichweite stellen. Hat dein Kind was gegessen: Giftnotruf anrufen."},
+{"scene":"urteil","text":"[excited] Also: Jein! Nicht tödlich, aber auch nichts zum Knabbern."},
+{"scene":"bonus","text":"Und das Verrückteste: Die roten Teile sind gar keine Blüten. Das sind Blätter! Die echten Blüten sind die kleinen gelben in der Mitte."},
+{"scene":"cta","text":"Steht bei dir auch einer? Ja oder Nein? Teil das mit jemandem, der das glaubt!"}
+]}

@@ -1,0 +1,13 @@
+{"id":"018-atem-sichtbar","model":"eleven_v3","mood":"gemuetlich","musik":"m10_morgen","tempo":1.12,
+"segments":[
+{"scene":"hook","text":"[warmly] Stimmt das? Warum siehst du im Winter deinen Atem, aber im Sommer nicht?"},
+{"scene":"teaser","text":"Kurz gesagt: Du pustest gerade eine kleine Wolke aus."},
+{"scene":"warm","text":"Deine Atemluft kommt warm und feucht aus der Lunge. Da steckt Wasserdampf drin. Und der ist unsichtbar."},
+{"scene":"kalt","text":"Draußen trifft sie auf eiskalte Luft und kühlt blitzschnell ab."},
+{"scene":"tropfen","text":"Dabei wird aus dem Dampf ein Schwarm aus winzigen Wassertröpfchen. Und die siehst du als weiße Wolke."},
+{"scene":"loop2","text":"[curious] Und jetzt wird's verrückt: Ganz saubere Luft würde das fast verhindern."},
+{"scene":"keime","text":"Die Tröpfchen brauchen winzige Teilchen in der Luft, zum Beispiel Staub. Genau so entstehen auch echte Wolken und Nebel."},
+{"scene":"sommer","text":"Im Sommer ist die Luft warm. Dein Atem kühlt kaum ab, also bleibt der Dampf unsichtbar."},
+{"scene":"brille","text":"Übrigens: Wenn deine Brille beschlägt, passiert genau das Gleiche."},
+{"scene":"cta","text":"Spielst du im Winter auch Drache? Ja oder Nein? Folg für mehr!"}
+]}
