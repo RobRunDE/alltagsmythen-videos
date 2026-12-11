@@ -224,5 +224,16 @@
     "video": "016-zucker-kinder",
     "link": "https://tiktok.com/@stimmtdas_de/video/7718008080952347943",
     "details": "sent 12:34:43, Dauer 66,4 s = Repo, Caption + 6 Hashtags, isAiGenerated true"
+  },
+  {
+    "zeit": "2026-12-11T19:18:00+01:00",
+    "post_id": "6b1a6375ededef7c06ec0aa1",
+    "slot": "2026-12-11 19:03",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "video": "017-erfrierung-schnee",
+    "link": "https://tiktok.com/@stimmtdas_de/video/7718110161558162727",
+    "details": "sent 19:10:59 (8 Min nach dueAt), Dauer 61,3 s = Repo, Caption + 6 Hashtags, isAiGenerated true"
   }
 ]
