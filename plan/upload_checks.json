@@ -202,5 +202,16 @@
     "video": "014-gluehwein-kaelte",
     "link": "https://tiktok.com/@stimmtdas_de/video/7717739404554505505",
     "details": "sent 19:11:46, Dauer 57,4 s = Repo, Caption + 7 Hashtags, isAiGenerated true"
+  },
+  {
+    "zeit": "2026-12-11T07:50:00+01:00",
+    "post_id": "6b1a6374ededef7c06ec0753",
+    "slot": "2026-12-11 07:34",
+    "ok": true,
+    "fehler": null,
+    "behebung": null,
+    "video": "015-schnee-leise",
+    "link": "https://tiktok.com/@stimmtdas_de/video/7717931015947177255",
+    "details": "sent 07:35:43, Dauer 52,4 s = Repo, Caption + 6 Hashtags, isAiGenerated true"
   }
 ]
