@@ -8,5 +8,6 @@
  "facts": "knowledge/facts.md #024",
  "vertonung": "ElevenLabs-Connector (Creator-Abo, Jonas GpMEuRGYD0oLjmn4ptQZ, eleven_v3, 1 Take), Wortzeiten eleven_scribe_v1, Tempo 1.12",
  "caption": "Hilft heiße Zitrone gegen Erkältung? 🍋 Vitamin C, Hitze und was wirklich hilft – der Faktencheck. Team heiße Zitrone oder Team Tee? 👇 #stimmtdas #mythos #faktencheck #erkältung #hausmittel #alltagswissen",
- "status": "rendered"
+ "status": "scheduled",
+ "buffer_post_id": "6b1d05eef30f22d706b52978"
 }
