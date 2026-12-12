@@ -18,6 +18,10 @@
   - Lange Videos (54–62 s) halten absolut nicht länger als die 30-s-Videos (Ø 7–10 s ≈ 13–19 %) → Hauptantwort-Teaser + erster Bildwechsel bis Sek. 5, Kernaussage spätestens bis Sek. 20, Zusatzfakten danach als Bonus; 07:34-Clips eher an die 45-s-Untergrenze.
   - Weiterhin 0 Kommentare bei 13 Posts trotz Entweder-oder-Caption → die Kommentar-Frage als großes Text-Overlay ins Video selbst (z. B. „TEAM A oder TEAM B? 👇“), schon ab ~60 % der Laufzeit statt erst im Schluss-CTA, weil kaum jemand das Ende sieht.
 
+- 12.12.2026 (Bericht 4, 22 Posts online, 7 T: 991 Views, 127 Likes, 4 Shares, 0 Kommentare; Metriken-Stand 12.12. 12:56):
+  - Große „glaubt jeder“-Mythen mit klarem MYTHOS-Urteil gewinnen: Kälte/nasse Haare → Erkältung 28 % ER + 3 Shares, 10-%-Gehirn 19 % ER → für 19:03 bevorzugt solche Volksweisheiten wählen und als CTA „Teil das mit jemandem, der das glaubt“ einsetzen.
+  - Länge drückt die Reichweite: 30–35-s-Videos (Ende Nov.) holten 580–700 Views, die 52–68-s-Videos meist nur 60–90 (Ausnahme Zunge 257) bei gleicher Ø-Watchtime (~9–10 s) → Abschlussquote halbiert. Innerhalb der Betreiber-Spanne an den unteren Rand (45–55 s) gehen, 75–80 s (wie 024/025) vermeiden.
+  - Alle Hooks starten gleich mit „Stimmt das?“; schwächster Halt bei 016 Zucker/Kinder (Ø 4,6 s) und 014 Glühwein (Ø 5,8 s, 7,4 % ER) → Hook-Typ rotieren (Erlebnisfrage „Ist dir das auch schon aufgefallen?“ wie 015: 14,5 % ER + Share, oder direkte Warnung/Zahl) und die Kernaussage im ersten Satz andeuten. Weiterhin 0 Kommentare → Kommentar-Overlay im Video testen.
 
 ## 30.11.2026 (Betreiber, Chat)
 - Videos ab jetzt 45 s bis 1:20 min (Schnitt ≈ 55–65 s). Ersetzt die Regel „Wusstest du?“-Clips bei 20–28 s halten“.

@@ -334,5 +334,288 @@
   ],
   "open_approvals": 0,
   "note": "Metriken-Stand 09.12. 08:15 UTC: 008 (12:33) und 010 (19:03) vom 09.12. noch ohne Daten, 009 erst ~1,5 h nach Post erfasst. Buffer-7d zählt nur Posts mit Metriken (2). Pause 30.11.–08.12. ohne Posts. Saves liefert Buffer nicht; Reach für neue Posts 0/fehlend."
+ },
+ {
+  "date": "2026-12-12",
+  "time": "20:41",
+  "source": "Buffer (metricsUpdatedAt 2026-12-12T11:56:04Z)",
+  "posts_online": 22,
+  "d7": {
+   "posts": 12,
+   "views": 991,
+   "likes": 127,
+   "comments": 0,
+   "shares": 4,
+   "saves": null,
+   "reach": 654,
+   "eng_rate": 13.22,
+   "watch_time_min": 157.92,
+   "avg_watch_s": 8.97
+  },
+  "d30": {
+   "posts": 21,
+   "views": 3045,
+   "likes": 273,
+   "comments": 0,
+   "shares": 5,
+   "saves": null,
+   "reach": 2621,
+   "eng_rate": 9.13,
+   "watch_time_min": 442.35,
+   "avg_watch_s": 6.69
+  },
+  "per_post": {
+   "022-weihnachtsstern": {
+    "dur_s": 66.2,
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "watch_time_min": null,
+    "avg_watch_s": null,
+    "reach": null,
+    "eng_rate": null
+   },
+   "019-lippen-lecken": {
+    "dur_s": 58.9,
+    "views": 52,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 6.35,
+    "avg_watch_s": 10.6,
+    "reach": null,
+    "eng_rate": 11.54
+   },
+   "018-atem-sichtbar": {
+    "dur_s": 56.2,
+    "views": 64,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 12.62,
+    "avg_watch_s": 10.67,
+    "reach": null,
+    "eng_rate": 12.5
+   },
+   "017-erfrierung-schnee": {
+    "dur_s": 61.3,
+    "views": 61,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 8.67,
+    "avg_watch_s": 8.4,
+    "reach": null,
+    "eng_rate": 16.39
+   },
+   "016-zucker-kinder": {
+    "dur_s": 66.4,
+    "views": 62,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 4.95,
+    "avg_watch_s": 4.57,
+    "reach": null,
+    "eng_rate": 11.29
+   },
+   "015-schnee-leise": {
+    "dur_s": 52.4,
+    "views": 62,
+    "likes": 8,
+    "comments": 0,
+    "shares": 1,
+    "watch_time_min": 9.7,
+    "avg_watch_s": 8.96,
+    "reach": null,
+    "eng_rate": 14.52
+   },
+   "014-gluehwein-kaelte": {
+    "dur_s": 57.4,
+    "views": 81,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 8.08,
+    "avg_watch_s": 5.78,
+    "reach": 72,
+    "eng_rate": 7.41
+   },
+   "013-rasieren-haare": {
+    "dur_s": 68.3,
+    "views": 74,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 14.53,
+    "avg_watch_s": 10.91,
+    "reach": 69,
+    "eng_rate": 14.86
+   },
+   "012-nase-kaelte": {
+    "dur_s": 61.4,
+    "views": 61,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 12.33,
+    "avg_watch_s": 11.75,
+    "reach": 57,
+    "eng_rate": 13.11
+   },
+   "010-kaelte-erkaeltung": {
+    "dur_s": 55.7,
+    "views": 89,
+    "likes": 22,
+    "comments": 0,
+    "shares": 3,
+    "watch_time_min": 16.92,
+    "avg_watch_s": 10.37,
+    "reach": 87,
+    "eng_rate": 28.09
+   },
+   "008-gehirn-10-prozent": {
+    "dur_s": 61.7,
+    "views": 63,
+    "likes": 12,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 10.65,
+    "avg_watch_s": 9.13,
+    "reach": 60,
+    "eng_rate": 19.05
+   },
+   "009-stromschlag-tuerklinke": {
+    "dur_s": 57.3,
+    "views": 65,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 7.67,
+    "avg_watch_s": 6.49,
+    "reach": 65,
+    "eng_rate": 10.77
+   },
+   "011-zunge-metall": {
+    "dur_s": 54.2,
+    "views": 257,
+    "likes": 22,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 45.45,
+    "avg_watch_s": 10.03,
+    "reach": 244,
+    "eng_rate": 8.56
+   },
+   "021-goldfisch": {
+    "dur_s": 33.6,
+    "views": 186,
+    "likes": 23,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 29.9,
+    "avg_watch_s": 9.34,
+    "reach": 171,
+    "eng_rate": 12.37
+   },
+   "020-brille-beschlagen": {
+    "dur_s": 29.5,
+    "views": 583,
+    "likes": 64,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 59.68,
+    "avg_watch_s": 5.84,
+    "reach": 557,
+    "eng_rate": 10.98
+   },
+   "007-karotten": {
+    "dur_s": 35.0,
+    "views": 583,
+    "likes": 14,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 67.83,
+    "avg_watch_s": 6.51,
+    "reach": 553,
+    "eng_rate": 2.4
+   },
+   "006-waerme-kopf": {
+    "dur_s": 34.8,
+    "views": 699,
+    "likes": 45,
+    "comments": 0,
+    "shares": 1,
+    "watch_time_min": 126.95,
+    "avg_watch_s": 10.12,
+    "reach": 683,
+    "eng_rate": 6.58
+   },
+   "005-jeans-tasche": {
+    "dur_s": 23.2,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 0,
+    "avg_watch_s": 0,
+    "reach": null,
+    "eng_rate": 0
+   },
+   "004-schwimmen-essen": {
+    "dur_s": 34.8,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 0,
+    "avg_watch_s": 0,
+    "reach": null,
+    "eng_rate": 0
+   },
+   "003-fingerknacken": {
+    "dur_s": 35.4,
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 0,
+    "avg_watch_s": 0,
+    "reach": 1,
+    "eng_rate": 0
+   },
+   "002-tastatur-striche": {
+    "dur_s": 27.1,
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 0.02,
+    "avg_watch_s": 0.33,
+    "reach": 1,
+    "eng_rate": 0
+   },
+   "001-kaugummi": {
+    "dur_s": 29.1,
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "watch_time_min": 0.05,
+    "avg_watch_s": 0.6,
+    "reach": 1,
+    "eng_rate": 0
+   }
+  },
+  "queue": [
+   "2026-12-13 07:34 023-augen-traenen",
+   "2026-12-13 12:33 024-heisse-zitrone",
+   "2026-12-13 19:03 025-fettbrand-wasser"
+  ],
+  "open_approvals": 0,
+  "top_week": "010-kaelte-erkaeltung",
+  "flop_week": "014-gluehwein-kaelte",
+  "note": "Metriken-Stand 12.12. 12:56 MEZ: 022 (12.12. 19:03) noch ohne Daten, 018/019 erst wenige Stunden erfasst. Reach fehlt für Posts ab 11.12. Saves liefert Buffer nicht. Approvals: nur 001 (approved), Freigabe abgeschafft."
  }
 ]
