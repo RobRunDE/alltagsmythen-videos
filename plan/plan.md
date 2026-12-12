@@ -23,7 +23,7 @@ Nächste freie Ordnernummer: 009 (008 ist vorbereitet). Rotation beachten (Hook-
 | Di 01.12. | 07:34 / 12:33 / 19:03 | 009–011 | aus Backlog (Vorschlag: schrumpelige Finger · Haare dicker nach Rasur? · Blitz nie zweimal?) | | | | offen |
 
 ## Woche 07.12.–13.12.
-Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 023 (020/021 belegt).
+Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über den ElevenLabs-Connector (pipeline/tts_connector.py). Nächste freie Ordnernummer: 026 (020/021 belegt).
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
 | Di 08.12. | sofort (Testlauf) | 011 | Warum bleibt die Zunge an eiskaltem Metall kleben? | Alltagsfrage (54 s) | Frost-Lavendel | energisch / m10 | veröffentlicht (shareNow) |
@@ -39,6 +39,9 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 | Sa 12.12. | 07:34 | 018 | Warum sieht man im Winter seinen Atem? | Alltagsfrage (56 s) | Sonnenaufgang-Pfirsich, Mütze | gemuetlich / m10 | eingeplant |
 | Sa 12.12. | 12:33 | 019 | Spröde Lippen ablecken – hilft das? | Mythos-Check → MYTHOS (59 s) | Beeren-Violett, Lippen-Nahaufnahme | verspielt / m07 | eingeplant |
 | Sa 12.12. | 19:03 | 022 | Ist der Weihnachtsstern tödlich giftig? | Mythos-Check → JEIN (66 s) | Tannengrün, Fenster + Pflanze | energisch / m08 | eingeplant |
+| So 13.12. | 07:34 | 023 | Warum tränen die Augen bei Kälte? | Alltagsfrage (62 s) | Wind-Türkis, Gesicht mit Mütze | energisch / m01 | eingeplant |
+| So 13.12. | 12:33 | 024 | Hilft heiße Zitrone gegen Erkältung? | Mythos-Check → JEIN (79 s) | Zitronen-Gelb, Tasse + Zitronen-Maskottchen | gemuetlich / m05 | eingeplant |
+| So 13.12. | 19:03 | 025 | Fettbrand mit Wasser löschen? | Mythos-Check → MYTHOS (76 s) | Rauch-Grau, Küche + brennende Pfanne | ernst / m04 | eingeplant |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
@@ -62,11 +65,8 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Sind Fledermäuse blind? (Mythos)
 - Warum riecht es nach Regen? (Alltagsfrage – Petrichor/Geosmin)
 - Kann man einen Ohrwurm loswerden, indem man Kaugummi kaut? (Fakt/Jein – Studie Univ. Reading)
-- Fettbrand mit Wasser löschen? (Gefährlich! – Sicherheitsthema, Stimmlage ernst)
 - Warum gähnen Hunde, wenn wir gähnen? (Alltagsfrage, ansteckendes Gähnen bei Hunden)
 - Warum knistert Wolle im Winter? (Alltagsfrage – statische Aufladung)
-- Warum tränen die Augen bei Kälte? (Alltagsfrage, Winter)
-- Hilft heiße Zitrone gegen Erkältung? (Jein – Vitamin C)
 - Warum knirscht Schnee bei Kälte? (Alltagsfrage, Winter)
 - Warum duften Mandarinen nach Weihnachten / warum sind Clementinen im Winter Saison? (Alltagsfrage)
 - Warum gibt es Lebkuchen schon ab September? (Alltagsfrage)
@@ -79,3 +79,7 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Warum werden Finger bei Kälte weiß (Raynaud) – normal oder nicht? (Alltagsfrage, ernst)
 - Hilft Salz auf vereisten Wegen auch bei −20 °C? (Jein, Winter)
 - Warum riechen Tannenbäume so gut – und warum nadeln sie? (Alltagsfrage, Weihnachten)
+- Hilft Hühnersuppe bei Erkältung? (Jein, Winter)
+- Frieren Frauen schneller als Männer? (Jein, Winter)
+- Warum knistert/knackt das Eis auf dem See? (Alltagsfrage, Winter, Sicherheit)
+- Ist Schnee essen gefährlich? (Jein, Winter/Kinder)

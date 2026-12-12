@@ -1,0 +1,15 @@
+{"id":"025-fettbrand-wasser","model":"eleven_v3","mood":"ernst","musik":"m04_ernst","tempo":1.08,
+"segments":[
+{"scene":"hook","text":"[serious] Die Pfanne brennt. Du schnappst dir ein Glas Wasser. Stopp! Das ist lebensgefährlich."},
+{"scene":"teaser","text":"Kurze Antwort: Auf brennendes Fett niemals Wasser. Und so siehst du, warum."},
+{"scene":"zuend","text":"Öl in der Pfanne kann sich ab etwa zweihundertachtzig Grad von selbst entzünden."},
+{"scene":"physik","text":"Kippst du Wasser rein, verdampft es im heißen Fett schlagartig. Aus einem Liter Wasser werden rund tausendsiebenhundert Liter Dampf."},
+{"scene":"explosion","text":"Der Dampf reißt das brennende Fett mit in die Luft. Es gibt eine riesige Stichflamme, und die ganze Küche kann Feuer fangen. Das nennt man Fettexplosion."},
+{"scene":"loop2","text":"[serious] Aber was machst du dann?"},
+{"scene":"richtig","text":"Erstens: Herd aus. Zweitens: Einen passenden Deckel drauf. Der muss trocken sein. Ohne Sauerstoff erstickt das Feuer."},
+{"scene":"nicht","text":"Und ganz wichtig: Den Topf nicht bewegen und nicht zur Spüle rennen. Auch kein Mehl drauf."},
+{"scene":"loescher","text":"Feuerlöscher? Nur einer mit dem Buchstaben F. Der ist für Fettbrände gemacht. Wird das Feuer größer: raus, Tür zu, Notruf wählen."},
+{"scene":"urteil","text":"Also ganz klar: Mythos! Wasser löscht keinen Fettbrand, es macht ihn schlimmer."},
+{"scene":"bonus","text":"Und gerade jetzt in der Fondue-Zeit: Heißes Fett nie unbeaufsichtigt lassen."},
+{"scene":"cta","text":"Hättest du das gewusst? Ja oder Nein? Teil das mit jemandem, der gern frittiert!"}
+]}

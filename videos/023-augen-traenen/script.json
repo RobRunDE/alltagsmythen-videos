@@ -1,0 +1,12 @@
+{"id":"023-augen-traenen","model":"eleven_v3","mood":"energisch","musik":"m01_energisch","tempo":1.12,
+"segments":[
+{"scene":"hook","text":"[excited] Du gehst raus in die Kälte, und plötzlich laufen dir die Tränen übers Gesicht. Warum eigentlich?"},
+{"scene":"teaser","text":"Kurz gesagt: Dein Auge trocknet aus. Und wehrt sich mit einer Flut."},
+{"scene":"trocken","text":"Kalte Winterluft ist trocken. Und der Wind lässt den Tränenfilm auf deinem Auge blitzschnell verdunsten."},
+{"scene":"reflex","text":"Dein Auge merkt das sofort und schlägt Alarm. Die Tränendrüse pumpt jede Menge Reflextränen raus."},
+{"scene":"loop2","text":"[curious] Aber warum laufen die dann über die Wange?"},
+{"scene":"abfluss","text":"Normalerweise fließen Tränen durch winzige Kanäle im Augenwinkel in die Nase ab. Die Flut ist aber viel zu groß. Das Auge läuft über."},
+{"scene":"wasser","text":"Und jetzt wird's verrückt: Reflextränen sind fast nur Wasser. Normale Tränen haben noch Öl und Schleim. Deshalb tränt dein Auge weiter, solange es sich trocken anfühlt."},
+{"scene":"tipp","text":"Tipp: Eine Brille oder Sonnenbrille hält den Wind ab. Tränen deine Augen aber auch drinnen ständig, mit Rötung oder Schmerzen: ab zum Augenarzt."},
+{"scene":"cta","text":"Und du? Team Brille oder Team Tränen? Schreib's in die Kommentare!"}
+]}

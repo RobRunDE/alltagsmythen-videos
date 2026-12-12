@@ -1,0 +1,14 @@
+{"id":"024-heisse-zitrone","model":"eleven_v3","mood":"gemuetlich","musik":"m05_gemuetlich","tempo":1.12,
+"segments":[
+{"scene":"hook","text":"[warmly] Stimmt das? Eine heiße Zitrone vertreibt deine Erkältung?"},
+{"scene":"teaser","text":"Kurze Antwort: Die Zitrone eher nicht. Das Warme schon ein bisschen."},
+{"scene":"vitc","text":"Klar, Zitronen haben Vitamin C. Aber im Saft einer Zitrone stecken nur etwa fünfundzwanzig Milligramm. Paprika hat fast dreimal so viel."},
+{"scene":"hitze","text":"Und kochendes Wasser zerstört einen Teil davon. Schon ab etwa fünfzig Grad geht Vitamin C verloren."},
+{"scene":"studie","text":"Dazu kommt: Eine große Auswertung mit über elftausend Menschen zeigt, Vitamin C schützt normale Leute nicht vor Erkältungen. Und wer erst damit anfängt, wenn er schon krank ist, hat keinen klaren Vorteil."},
+{"scene":"loop2","text":"[curious] Also alles Quatsch? Nicht ganz."},
+{"scene":"waerme","text":"Ein warmes Getränk tut dem kratzigen Hals gut. Der Dampf befeuchtet die Schleimhäute, und du trinkst mehr. Das ist bei Erkältung wichtig."},
+{"scene":"urteil","text":"[warmly] Also: Jein! Heilen tut sie nicht, aber sie tut gut."},
+{"scene":"tipp","text":"Mein Tipp: Wasser erst abkühlen lassen, dann die Zitrone rein. Und Honig nicht über vierzig Grad erhitzen."},
+{"scene":"bonus","text":"Und das Verrückteste: Bei Menschen unter extremer Belastung, zum Beispiel Marathonläufern, hat regelmäßiges Vitamin C das Erkältungsrisiko halbiert."},
+{"scene":"cta","text":"Team heiße Zitrone oder Team Tee? Schreib's in die Kommentare und speicher dir das!"}
+]}

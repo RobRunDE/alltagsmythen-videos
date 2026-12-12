@@ -148,3 +148,30 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Kind hat davon gegessen → Giftnotruf/Kinderarzt anrufen. Quellen: idw/Stiftung Kindergesundheit; AOK-Magazin (aktual. 19.12.2023).
 - Katzen: Erbrechen, Durchfall möglich (bei großen Mengen laut Tierärztin auch gefährlich) → außer Reichweite. Quellen: Berliner Kurier/dpa (Tierärztin, Aktion Tier); McGill (vomiting in dogs and cats); AOK (Milchsaft für Katzen giftig).
 - Die roten „Blätter“ sind Hochblätter, keine Blüten; die echten Blüten sind klein, grün-gelb, in der Mitte. Quellen: ZDFheute; Uni Hohenheim Gärten „Was blüht uns im Dezember 2018“.
+
+## 023 Warum tränen die Augen bei Kälte und Wind? → Alltagsfrage
+- Meist harmloser Schutzreflex. Quelle: Salzburg24 „Tränende Augen im Winter: Warum wir bei Kälte weinen und was wirklich hilft“ (T. Pfeifer, 23.01.2026, beruft sich auf BVA/DOG) (abgerufen 12.12.2026); MSD Manual (Patienten) „Tränende Augen“ (Okt 2025: ohne Warnzeichen ist Abwarten in der Regel unbedenklich).
+- Kalte Winterluft ist trocken, Wind lässt den Tränenfilm schnell verdunsten; die trockene, gereizte Augenoberfläche löst Reflextränen aus (MSD: bei Kälte/Wind schlimmer). Quellen: MSD „Tränende Augen“; Salzburg24; CBS Minnesota „Why does cold weather make our eyes water?“ (13.01.2025, Kinder-Augenärztin Dr. Sasha Strul: Augen tränen, solange sie Trockenheit spüren) (abgerufen 12.12.2026).
+- Normaler Tränenfilm hat drei Schichten (Schleim, Wasser, Öl); Reflextränen sind fast nur Wasser → halten schlecht, das Auge bleibt gereizt. Quellen: Salzburg24 (3 Schichten); CBS (Reflextränen „mainly water“, Basistränen Wasser + Öl + Schleim).
+- Tränen fließen normalerweise über winzige Kanäle im inneren Augenwinkel in die Nase ab. Quelle: MSD Manual „Überblick über Augenlider und Tränenflüssigkeit“ (Jan 2026); Salzburg24 (Abflussweg über die Nase).
+- Die Reflexflut ist größer, als der Abfluss schafft → das Auge läuft über die Wange. Quelle: Salzburg24 („das Auge läuft über“); MSD („Herablaufen von Tränen auf der Wange“). (Verengung der Tränenkanäle durch Kälte nur in 1 Quelle → nicht im Video.)
+- Tipps: Brille/Sonnenbrille als Windschutz; warme Kompressen; künstliche Tränen. Quellen: Salzburg24; CBS (Brille/Schutzbrille gegen Wind und kalte Luft).
+- Zum Augenarzt, wenn Augen dauernd tränen, auch drinnen, oder mit Rötung, Brennen, Schmerzen, verschwommener Sicht. Quellen: Salzburg24; MSD (Warnzeichen → Arzt).
+
+## 024 Hilft heiße Zitrone gegen Erkältung? → JEIN (Vitamin C: Mythos; warmes Getränk tut gut)
+- Wissenschaftliche Belege fehlen, dass heiße Zitrone eine Erkältung schneller abklingen lässt. Quelle: t-online „Heiße Zitrone: Wie sie wirklich bei Erkältung hilft“ (akt. 21.12.2023, DGE-Ernährungswissenschaftlerin Silke Restemeyer) (abgerufen 12.12.2026).
+- Vitamin C regelmäßig eingenommen: keine Wirkung auf das Auftreten von Erkältungen in der Allgemeinbevölkerung (29 Studien, 11.306 Teilnehmende); mäßige Verkürzung der Dauer bei regelmäßiger Einnahme; erst bei Krankheitsbeginn eingenommen: kein einheitlicher Effekt. Ausnahme: bei kurzer extremer körperlicher Belastung (u. a. Marathonläufer, Skifahrer) halbierte sich das Erkältungsrisiko. Quelle: Cochrane Review CD000980 (Hemilä & Chalker, 2013) (abgerufen 12.12.2026).
+- Wenig Vitamin C im Getränk: 50 ml frischer Zitronensaft (≈ 1 Zitrone) nur ca. 25 mg; Zitrone ca. 50 mg/100 g; Paprika ca. 140 mg/100 g (deutlich mehr). Quellen: apotheken.de/Barmer „Viel heiße Luft um die heiße Zitrone“ (geänd. 31.10.2018); t-online (s. o.); Utopia „Heiße Zitrone: So bereitest du sie zu …“ (09.12.2026: Paprika/Brokkoli mehr als Zitrone).
+- Vitamin C ist hitzeempfindlich, kochendes Wasser zerstört einen Teil; schon ab ca. 50 °C geht ein Teil verloren. Quellen: t-online („Hitze zerstört Vitamin C“); apotheken.de („sehr hitzeempfindlich“); ÖKO-TEST „Heiße Zitrone – aber bitte ohne heißes Wasser“ (03.01.2023, geänd. 26.08.2026; 50 °C, unter Berufung auf BR).
+- Tipp: Wasser abkühlen lassen (lauwarm/angenehme Trinktemperatur), Saft erst dann dazu. Quellen: apotheken.de; t-online; ÖKO-TEST (ca. 40 °C). Honig nicht über 40 °C erwärmen (t-online; Utopia).
+- Was es trotzdem bringt: warmes Getränk fördert Durchblutung der Schleimhäute, lindert kurz Halskratzen; Dampf befeuchtet die Schleimhäute; viel trinken ist wichtig. Quellen: t-online; apotheken.de.
+
+## 025 Fettbrand mit Wasser löschen? → MYTHOS / LEBENSGEFÄHRLICH
+- Fett/Öl kann sich ab etwa 280 °C selbst entzünden. Quellen: LFV Bayern, Fachbereich Brandschutzerziehung, Merkblatt „Informationen zum Thema Fettexplosionen“ (via Feuerwehr Lehrte, 2020): „Zündpunkt von 280 Grad“; ADAC „Brandklassen A, B, C, D und F“ (25.11.2026): ab etwa 280–350 °C; Utopia/dpa mit TÜV-Verband (18.12.2024): ab 280 °C (alle abgerufen 12.12.2026).
+- Niemals mit Wasser löschen: Wasser verdampft im heißen Fett schlagartig/explosionsartig, reißt brennendes Fett mit → Fettexplosion/Stichflamme; brennend umherspritzendes Fett setzt die Küche in Brand. Quellen: LFV Bayern (s. o.); ADAC; Uni Würzburg, Institut für Chemie, Versuch „Wie man einen Fettbrand nicht löschen sollte“; web.de/dpa mit Aktion Das sichere Haus (27.11.2019, „absolut tabu“).
+- Aus 1 Liter Wasser können ca. 1.700 Liter Dampf werden. Quelle: LFV Bayern (s. o.) – Feuerwehr-Fachquelle (offizielle Brandschutzaufklärung).
+- Richtig: Herd/Energiezufuhr aus (wenn gefahrlos), passenden (trockenen!) Deckel drauf → Feuer erstickt. Quellen: LFV Bayern; ADAC; Utopia/TÜV; web.de (Deckel darf nicht nass sein).
+- Topf/Pfanne nicht bewegen, nicht zur Spüle laufen. Quelle: ADAC. Kein Mehl, Zucker, Backpulver. Quelle: ADAC.
+- Feuerlöscher nur für Fettbrände geeignet: Brandklasse F. Quellen: LFV Bayern; ADAC; web.de; Utopia. (Löschdecke: Quellen widersprüchlich → nicht im Video.)
+- Breitet sich das Feuer aus: raus, Tür zu, Notruf 112. Quellen: LFV Bayern; ADAC; Utopia (DFV).
+- Heißes Fett nie unbeaufsichtigt lassen; auch beim Fondue an überhitztes Fett denken. Quellen: LFV Bayern (inkl. Fondue); Utopia; ADAC (Fonduefett = Brandklasse F).
