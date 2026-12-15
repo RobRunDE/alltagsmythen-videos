@@ -277,5 +277,14 @@
     "fehler": "Kein Buffer-Post für den Slot (auch 07:34 und 12:33 heute leer). Für 14.12. wurde nie ein Video produziert: letzter Commit 12.12., Produktionsläufe 13.12./14.12. ohne Ergebnis (14.12. 09:13 laut Aufgabenprotokoll abgebrochen: Nutzungslimit erreicht).",
     "behebung": "Keine – kein fertiges Video (status produced) im Repo, daher nichts nachgeholt. Auch für 15.12. ist noch nichts eingeplant; Produktionslauf 15.12. 09:13 muss laufen.",
     "kanal": "stimmtdas_de verbunden (isDisconnected/isLocked false)"
+  },
+  {
+    "zeit": "2026-12-15T07:49:00+01:00",
+    "post_id": null,
+    "slot": "2026-12-15 07:34",
+    "ok": false,
+    "fehler": "Kein Buffer-Post für den Slot. Für 15.12. wurde nie ein Video produziert: Produktionslauf 14.12. 09:13 abgebrochen (Nutzungslimit erreicht). Auch 12:33 und 19:03 heute sowie die Folgetage (geprüft bis 20.12.) sind leer.",
+    "behebung": "Keine – kein fertiges Video (status produced) im Repo, daher nichts nachgeholt. Produktionslauf 15.12. 09:13 baut regulär nur für 16.12.",
+    "kanal": "stimmtdas_de verbunden (isDisconnected/isLocked false)"
   }
 ]
