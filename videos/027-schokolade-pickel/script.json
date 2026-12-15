@@ -1,0 +1,49 @@
+{
+ "id": "027-schokolade-pickel",
+ "model": "eleven_v3",
+ "mood": "energisch",
+ "musik": "m01_energisch",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[excited] Türchen auf, Schokolade rein, und morgen der dicke Pickel? Stimmt das?"
+  },
+  {
+   "scene": "teaser",
+   "text": "Kurze Antwort: Die Schokolade allein ist es nicht. Aber ganz unschuldig ist sie vielleicht auch nicht."
+  },
+  {
+   "scene": "pore",
+   "text": "Ein Pickel entsteht so: Talg und abgestorbene Hautzellen verstopfen die Pore. Dann kommen Bakterien dazu, und es entzündet sich. Wie stark, das hängt vor allem von Hormonen und Genen ab."
+  },
+  {
+   "scene": "studie",
+   "text": "Schon neunzehnhundertneunundsechzig testeten Forscher Schokolade gegen einen Ersatzriegel. Ergebnis: kein Unterschied!"
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Aber die Sache hat einen Haken."
+  },
+  {
+   "scene": "zucker",
+   "text": "Im Ersatzriegel steckte ähnlich viel Fett und Zucker. Und genau der Zucker ist verdächtig. Schießt dein Blutzucker hoch, kann die Haut mehr Talg produzieren."
+  },
+  {
+   "scene": "gross",
+   "text": "In einer großen Befragung hatten Leute, die täglich Fettiges und Süßes essen, tatsächlich öfter Akne. Das ist aber nur ein Zusammenhang, kein Beweis."
+  },
+  {
+   "scene": "urteil",
+   "text": "[excited] Also: Jein!"
+  },
+  {
+   "scene": "tipp",
+   "text": "Ein Türchen am Tag ist kein Pickel-Garant. Und hartnäckige Akne gehört zum Hautarzt, nicht auf Schoko-Entzug."
+  },
+  {
+   "scene": "cta",
+   "text": "Und jetzt ehrlich: Hast du schon mal ein Türchen zu früh aufgemacht? Ja oder nein?"
+  }
+ ]
+}

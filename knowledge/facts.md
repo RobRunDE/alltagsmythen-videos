@@ -175,3 +175,24 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Feuerlöscher nur für Fettbrände geeignet: Brandklasse F. Quellen: LFV Bayern; ADAC; web.de; Utopia. (Löschdecke: Quellen widersprüchlich → nicht im Video.)
 - Breitet sich das Feuer aus: raus, Tür zu, Notruf 112. Quellen: LFV Bayern; ADAC; Utopia (DFV).
 - Heißes Fett nie unbeaufsichtigt lassen; auch beim Fondue an überhitztes Fett denken. Quellen: LFV Bayern (inkl. Fondue); Utopia; ADAC (Fonduefett = Brandklasse F).
+
+## 026 Warum werden Finger im Wasser schrumpelig? → Alltagsfrage
+- Aufquellen/Osmose erklärt die Falten nicht allein („stimmt nur zum Teil“); Nerven geben den kleinen Blutgefäßen das Signal, sich zu verengen. Quellen: SRF Wissen „Wie Schrumpelfinger Morde aufklären könnten“ (17.10.2025); Newcastle University, Pressemitteilung (09.01.2013); Nature News 10.1038/nature.2013.12175 (abgerufen 15.12.2026).
+- Durchtrennter Nerv (Medianus) → keine Schrumpelfinger; daraus entstand der Fingerfalten-Test (FWT). Quellen: SRF; Nature News (seit den 1930ern bekannt: kein Effekt bei Nervenschaden); web.de (21.05.2025).
+- Griffstudie (Kareklas, Nettle, Smulders, Biology Letters 2013): nasse Murmeln mit Schrumpelfingern 12 % schneller, bei trockenen kein Unterschied. Quelle: Newcastle University; Nature News.
+- Einschränkung: Greiftests insgesamt widersprüchlich, Zweck nicht zweifelsfrei belegt. Quellen: SRF; web.de (PLOS-ONE-Studie ohne Vorteil) → im Video „vielleicht“ + „andere Tests fanden keinen Vorteil“.
+- Muster nach 24 h im Versuch (Guy German, Binghamton University) praktisch gleich. Quellen: SRF; derStandard „Finger verschrumpeln immer auf die gleiche Weise“.
+
+## 027 Macht Schokolade Pickel? → JEIN
+- Entstehung: Talg + abgestorbene Hautzellen verstopfen die Pore, Bakterien (C. acnes) fördern die Entzündung; Hormone und Gene wichtig. Quellen: techno-science.net (27.02.2026); Pharmazeutische Zeitung (12.08.2026, androgenvermittelt) (abgerufen 15.12.2026).
+- 1969: Crossover-Studie Schokolade gegen Placebo-Riegel, 4 Wochen: kein Unterschied – Riegel hatte aber vergleichbaren Fett-/Zuckergehalt, zeigt also nur, dass Kakao nicht schuld ist. Quelle: Ärzte Zeitung „Kann man sich Akne anfuttern?“ (16.09.2013, Burris et al. 2013); 1960er-Studien ohne signifikante Verschlechterung: techno-science.net.
+- Blutzuckerspitzen → Entzündung und mehr Talg; niedrig-glykämische Kost kann Akne verringern, Belege aber begrenzt. Quellen: American Academy of Dermatology „Can the right diet get rid of acne?“; DocCheck (02.09.2022, Prof. Smollich: GI/GL am besten belegt); PZ → Video „kann“.
+- NutriNet-Santé (JAMA Dermatology 2020, fast 25.000 Erwachsene, Online-Fragebogen): täglich eine Portion fettig-süß ≈ 50 % höheres Risiko; nur Beobachtungsstudie. Quelle: aponet.de (20.07.2020).
+- Es gibt keine nachgewiesene „Akne-Diät“. Quellen: DocCheck; AAD („requires more than a diet change“).
+
+## 028 Wird es auf Heizungsstufe 5 schneller warm? → MYTHOS
+- Stufe 5 heizt nicht schneller als 3, der Raum wird nur wärmer. Quellen: Verbraucherzentrale „Thermostat richtig einstellen“ (Stand 16.02.2026); ÖKO-TEST (09.11.2026, „immer gleich schnell“); Utopia (22.11.2026, Martin Brandis, Verbraucherzentrale); t-online/dpa (15.11.2026) (abgerufen 15.12.2026).
+- Stufe 3 ≈ 20 °C, Stufe 5 ≈ 28 °C (übliche Thermostate; es gibt Modelle mit anderer Skala → „ungefähr“). Quellen: Verbraucherzentrale; ÖKO-TEST; Utopia.
+- Funktion: Dehnstoff (Gas/Flüssigkeit) im Kopf dehnt sich bei Wärme aus und schließt das Ventil. Quellen: Verbraucherzentrale; t-online; Netzwelt (06.09.2026).
+- Pro Grad weniger ≈ 6 % Heizenergie. Quellen: Verbraucherzentrale; t-online; Netzwelt.
+- Vorhänge/Möbel davor: heiße Luft sammelt sich dahinter, Raum bleibt kühler. Quellen: Verbraucherzentrale; ÖKO-TEST.

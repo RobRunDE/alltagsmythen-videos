@@ -43,6 +43,14 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 | So 13.12. | 12:33 | 024 | Hilft heiße Zitrone gegen Erkältung? | Mythos-Check → JEIN (79 s) | Zitronen-Gelb, Tasse + Zitronen-Maskottchen | gemuetlich / m05 | eingeplant |
 | So 13.12. | 19:03 | 025 | Fettbrand mit Wasser löschen? | Mythos-Check → MYTHOS (76 s) | Rauch-Grau, Küche + brennende Pfanne | ernst / m04 | eingeplant |
 
+## Woche 14.12.–20.12.
+Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebnis). Team-/Kommentar-Frage jetzt als Overlay unter den Untertiteln (y≈470), nicht mehr am unteren Rand (dort von der TikTok-Oberfläche verdeckt). Nächste freie Ordnernummer: 029.
+| Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
+|---|---|---|---|---|---|---|---|
+| Mi 16.12. | 07:34 | 026 | Warum werden Finger im Wasser schrumpelig? | Alltagsfrage (60 s) | Bade-Aqua, Wanne + Rosine | verspielt / m07 | eingeplant |
+| Mi 16.12. | 12:33 | 027 | Macht Schokolade Pickel? | Mythos-Check → JEIN (64 s) | Advents-Rot, Adventskalender | energisch / m01 | eingeplant |
+| Mi 16.12. | 19:03 | 028 | Heizung auf 5 = schneller warm? | Mythos-Check → MYTHOS (63 s) | Heizungs-Orange, Thermostat | energisch / m08 | eingeplant |
+
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
 - Wofür ist das kleine Loch im Flugzeugfenster? (Alltagsfrage)
@@ -56,10 +64,8 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Muss man 8 Gläser Wasser am Tag trinken? (Mythos/Jein)
 - Warum sind Stoppschilder rot / achteckig? (Alltagsfrage)
 - Fällt Toast immer auf die Butterseite? (Jein)
-- Macht Schokolade Pickel? (Mythos/Jein)
 - Warum ist Schnee weiß, obwohl Eis durchsichtig ist? (Alltagsfrage)
 - Wachsen Haare und Nägel nach dem Tod weiter? (Mythos)
-- Warum hat man nach dem Baden schrumpelige Finger? (Alltagsfrage – Nervensystem/Grip)
 - Zieht ein Magnet Blut an, weil Eisen drin ist? (Mythos)
 - Ist Glas eine Flüssigkeit, die langsam fließt? (Mythos – alte Kirchenfenster)
 - Sind Fledermäuse blind? (Mythos)
@@ -83,3 +89,6 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 - Frieren Frauen schneller als Männer? (Jein, Winter)
 - Warum knistert/knackt das Eis auf dem See? (Alltagsfrage, Winter, Sicherheit)
 - Ist Schnee essen gefährlich? (Jein, Winter/Kinder)
+- Wird man von Zugluft krank? (Mythos/Jein, Winter)
+- Muss man im Winter weniger lüften, um Heizkosten zu sparen? (Mythos, Winter)
+- Warum ploppen die Ohren im Aufzug oder Flugzeug? (Alltagsfrage, Körpererlebnis)

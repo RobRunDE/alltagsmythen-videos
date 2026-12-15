@@ -1,0 +1,49 @@
+{
+ "id": "028-heizung-stufe-5",
+ "model": "eleven_v3",
+ "mood": "energisch",
+ "musik": "m08_wissenschaft",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[excited] Drehst du die Heizung auf fünf, damit es schneller warm wird? Das bringt dir gar nichts!"
+  },
+  {
+   "scene": "teaser",
+   "text": "Auf Stufe drei wird es genauso schnell warm. Und mit der Fünf zahlst du am Ende sogar drauf."
+  },
+  {
+   "scene": "zahlen",
+   "text": "Denn die Zahlen sind kein Gaspedal. Sie stehen für die Temperatur im Raum. Drei heißt ungefähr zwanzig Grad. Fünf heißt ungefähr achtundzwanzig."
+  },
+  {
+   "scene": "ventil",
+   "text": "Im Drehknopf sitzt ein Fühler. Ist der Raum kalt, lässt er heißes Wasser in den Heizkörper. Auf drei genauso wie auf fünf."
+  },
+  {
+   "scene": "stopp",
+   "text": "Der Unterschied kommt erst später. Bei drei macht das Ventil bei zwanzig Grad zu. Bei fünf heizt es einfach weiter, bis du im T-Shirt schwitzt."
+  },
+  {
+   "scene": "urteil",
+   "text": "[excited] Also: Mythos!"
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Und jetzt geht's um dein Geld."
+  },
+  {
+   "scene": "kosten",
+   "text": "Jedes Grad weniger spart ungefähr sechs Prozent Heizenergie."
+  },
+  {
+   "scene": "vorhang",
+   "text": "Und dieser Fehler kostet dich Wärme: ein Vorhang vor der Heizung. Dahinter staut sich die heiße Luft. Der Fühler glaubt, der Raum ist schon warm, und macht zu früh dicht."
+  },
+  {
+   "scene": "cta",
+   "text": "Schick das der Person, die immer auf fünf dreht! Und du: Team drei oder Team fünf?"
+  }
+ ]
+}

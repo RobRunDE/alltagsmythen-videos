@@ -1,0 +1,45 @@
+{
+ "id": "026-schrumpelfinger",
+ "model": "eleven_v3",
+ "mood": "verspielt",
+ "musik": "m07_lofi",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[mischievously] Einmal lange gebadet, und deine Finger sehen aus wie Rosinen. Warum eigentlich?"
+  },
+  {
+   "scene": "teaser",
+   "text": "Viele denken: Die Haut saugt sich voll wie ein Schwamm. Das ist aber höchstens die halbe Wahrheit."
+  },
+  {
+   "scene": "nerven",
+   "text": "In Wirklichkeit steckt dein Nervensystem dahinter. Es gibt den Befehl: Adern enger stellen!"
+  },
+  {
+   "scene": "falten",
+   "text": "Die kleinen Blutgefäße in deinen Fingerspitzen ziehen sich zusammen. Und die Haut darüber legt sich in Falten. Fertig ist die Rosine."
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Und der Beweis dafür ist richtig verrückt."
+  },
+  {
+   "scene": "beweis",
+   "text": "Ist der Nerv zu den Fingern durchtrennt, bleiben sie im Wasser glatt. Daraus wurde sogar ein medizinischer Test."
+  },
+  {
+   "scene": "wozu",
+   "text": "Und wozu das Ganze? Vielleicht als Reifenprofil! In einer Studie waren Leute mit Schrumpelfingern bei nassen Murmeln zwölf Prozent schneller. Andere Tests fanden allerdings keinen Vorteil."
+  },
+  {
+   "scene": "bonus",
+   "text": "Und beim nächsten Bad? Da sehen deine Falten fast genauso aus wie beim letzten Mal."
+  },
+  {
+   "scene": "cta",
+   "text": "Team Badewanne oder Team Dusche? Schreib's in die Kommentare!"
+  }
+ ]
+}
