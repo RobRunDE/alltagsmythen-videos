@@ -44,12 +44,15 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 | So 13.12. | 19:03 | 025 | Fettbrand mit Wasser löschen? | Mythos-Check → MYTHOS (76 s) | Rauch-Grau, Küche + brennende Pfanne | ernst / m04 | eingeplant |
 
 ## Woche 14.12.–20.12.
-Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebnis). Team-/Kommentar-Frage jetzt als Overlay unter den Untertiteln (y≈470), nicht mehr am unteren Rand (dort von der TikTok-Oberfläche verdeckt). Nächste freie Ordnernummer: 029.
+Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebnis). Team-/Kommentar-Frage jetzt als Overlay unter den Untertiteln (y≈470), nicht mehr am unteren Rand (dort von der TikTok-Oberfläche verdeckt). Nächste freie Ordnernummer: 032.
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
 | Mi 16.12. | 07:34 | 026 | Warum werden Finger im Wasser schrumpelig? | Alltagsfrage (60 s) | Bade-Aqua, Wanne + Rosine | verspielt / m07 | eingeplant |
 | Mi 16.12. | 12:33 | 027 | Macht Schokolade Pickel? | Mythos-Check → JEIN (64 s) | Advents-Rot, Adventskalender | energisch / m01 | eingeplant |
 | Mi 16.12. | 19:03 | 028 | Heizung auf 5 = schneller warm? | Mythos-Check → MYTHOS (63 s) | Heizungs-Orange, Thermostat | energisch / m08 | eingeplant |
+| Do 17.12. | 07:34 | 029 | Warum knurrt der Magen? | Alltagsfrage (66 s) | Frühstücks-Grün, Mann + GRRRR | verspielt / m02 | eingeplant |
+| Do 17.12. | 12:33 | 030 | Ist Schnee essen gefährlich? | Mythos-Check → JEIN (60 s) | Rosa Wintermorgen, Kind + Fäustling | gemuetlich / m05 | eingeplant |
+| Do 17.12. | 19:03 | 031 | Macht Zugluft krank? | Mythos-Check → MYTHOS (68 s) | Sturm-Violett, Oma am Fenster | energisch / m06 | eingeplant |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
@@ -58,7 +61,6 @@ Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebn
 - Warum hat Kaugummi/ Zahnpasta Minze – und warum fühlt sich Wasser danach kalt an? (Alltagsfrage)
 - Schlägt der Blitz nie zweimal an derselben Stelle ein? (Mythos)
 - Warum riechen Füße nach Käse? (Alltagsfrage)
-- Warum knurrt der Magen? (Alltagsfrage)
 - Warum sind Flugzeugessen so fad? (Alltagsfrage – Geschmackssinn bei Kabinendruck)
 - Warum niesen manche Menschen ins Sonnenlicht? (Alltagsfrage – photischer Niesreflex)
 - Muss man 8 Gläser Wasser am Tag trinken? (Mythos/Jein)
@@ -88,7 +90,8 @@ Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebn
 - Hilft Hühnersuppe bei Erkältung? (Jein, Winter)
 - Frieren Frauen schneller als Männer? (Jein, Winter)
 - Warum knistert/knackt das Eis auf dem See? (Alltagsfrage, Winter, Sicherheit)
-- Ist Schnee essen gefährlich? (Jein, Winter/Kinder)
-- Wird man von Zugluft krank? (Mythos/Jein, Winter)
 - Muss man im Winter weniger lüften, um Heizkosten zu sparen? (Mythos, Winter)
 - Warum ploppen die Ohren im Aufzug oder Flugzeug? (Alltagsfrage, Körpererlebnis)
+- Ist Silvester-Blei gießen noch erlaubt – und warum nicht? (Alltagsfrage, Silvester, ~28.–31.12.)
+- Hilft ein Löffel im Flaschenhals, damit Sekt nicht schal wird? (Mythos, Silvester)
+- Hilft Schnaps nach dem Raclette bei der Verdauung? (Mythos, Weihnachten)

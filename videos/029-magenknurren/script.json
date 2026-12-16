@@ -1,0 +1,45 @@
+{
+ "id": "029-magenknurren",
+ "model": "eleven_v3",
+ "mood": "verspielt",
+ "musik": "m02_verspielt",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[mischievously] Alles ist still, und dein Magen knurrt wie ein Bär. Peinlich? Nein, da wird gerade geputzt!"
+  },
+  {
+   "scene": "teaser",
+   "text": "In deinem Bauch arbeitet nämlich eine Art Putzkolonne. Und die legt los, wenn du länger nichts gegessen hast."
+  },
+  {
+   "scene": "welle",
+   "text": "Etwa zwei Stunden nach dem Essen ziehen sich Magen und Darm in Wellen zusammen. Die schieben alles weiter, was noch übrig ist: Essensreste, Schleim und Bakterien."
+  },
+  {
+   "scene": "luft",
+   "text": "Dabei werden Luft und Flüssigkeit durchgequetscht. Und genau das gluckert."
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Aber warum ist das so laut?"
+  },
+  {
+   "scene": "laut",
+   "text": "Ist der Bauch voll, dämpft das Essen den Krach. Ist er leer, dröhnt es wie in einem Dudelsack."
+  },
+  {
+   "scene": "darm",
+   "text": "Und jetzt kommt's: Oft knurrt gar nicht der Magen, sondern der Dünndarm! Und es heißt auch nicht immer Hunger. Manchmal reicht es, nur an Essen zu denken."
+  },
+  {
+   "scene": "snack",
+   "text": "Was hilft? Ein kleiner Snack. Dann macht die Putzkolonne Pause. Nur wenn Bauchschmerzen dazukommen, lass es abklären."
+  },
+  {
+   "scene": "cta",
+   "text": "Und wo war es bei dir am peinlichsten: Schule oder Arbeit? Schreib's in die Kommentare!"
+  }
+ ]
+}

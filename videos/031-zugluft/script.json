@@ -1,0 +1,49 @@
+{
+ "id": "031-zugluft",
+ "model": "eleven_v3",
+ "mood": "energisch",
+ "musik": "m06_spannung",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[excited] Mach das Fenster zu, es zieht! Sonst wirst du krank! Stimmt das? Nein!"
+  },
+  {
+   "scene": "teaser",
+   "text": "Zugluft allein macht keine Erkältung. Ein geschlossenes Fenster kann sogar das größere Problem sein."
+  },
+  {
+   "scene": "viren",
+   "text": "Denn für eine Erkältung brauchst du Viren. Und die kommen von anderen Menschen, zum Beispiel beim Niesen. Nicht vom Wind."
+  },
+  {
+   "scene": "urteil",
+   "text": "[excited] Also: Mythos!"
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Aber ganz unrecht hat Oma trotzdem nicht."
+  },
+  {
+   "scene": "schleim",
+   "text": "Wenn dich der Luftzug auskühlt oder deine Nase austrocknet, haben Viren leichteres Spiel. Aber nur, wenn schon welche da sind."
+  },
+  {
+   "scene": "nacken",
+   "text": "Und der steife Nacken? Der kann passieren, vor allem bei verschwitzter Haut. Sie kühlt aus, und die Muskeln können verspannen. Automatisch passiert das aber nicht."
+  },
+  {
+   "scene": "raum",
+   "text": "Und jetzt das Verrückte: Im geschlossenen Raum sammeln sich Viren in der Luft. Fenster auf, und es werden weniger."
+  },
+  {
+   "scene": "tipp",
+   "text": "Also: mehrmals am Tag ein paar Minuten weit aufmachen. Und wenn es zieht: Schal um."
+  },
+  {
+   "scene": "cta",
+   "text": "Schick das der Person, die immer ruft: Es zieht! Und du: Fenster auf oder Fenster zu?"
+  }
+ ]
+}

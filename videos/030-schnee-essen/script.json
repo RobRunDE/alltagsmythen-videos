@@ -1,0 +1,49 @@
+{
+ "id": "030-schnee-essen",
+ "model": "eleven_v3",
+ "mood": "gemuetlich",
+ "musik": "m05_gemuetlich",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[warmly] Hast du als Kind auch Schnee gegessen? Ein bisschen ist meistens harmlos. Aber nicht jeder Schnee!"
+  },
+  {
+   "scene": "netz",
+   "text": "Denn Schnee ist nicht so sauber, wie er aussieht. Beim Fallen wirkt er wie ein Netz und fängt Schmutz aus der Luft ein."
+  },
+  {
+   "scene": "labor",
+   "text": "Forscher haben Schnee im Labor mit Autoabgasen zusammengebracht. Schon nach einer Stunde steckten deutlich mehr Schadstoffe drin."
+  },
+  {
+   "scene": "hand",
+   "text": "Bei kleinen Mengen von frischem, sauberem Schnee geben Fachleute trotzdem Entwarnung."
+  },
+  {
+   "scene": "urteil",
+   "text": "[excited] Gefährlich? Also: Jein!"
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Und welchen Schnee lässt du besser liegen?"
+  },
+  {
+   "scene": "tabu",
+   "text": "Den gelben sowieso. Und alles an der Straße: Da stecken Abgase und Streusalz drin. Das Salz kann zu Erbrechen und Durchfall führen."
+  },
+  {
+   "scene": "stadt",
+   "text": "In der Großstadt rät eine Forscherin bei kleinen Kindern sogar ganz davon ab."
+  },
+  {
+   "scene": "durst",
+   "text": "Und gegen Durst? Vergiss es. Im Schnee fehlen die Mineralstoffe, und große Mengen kühlen dich aus."
+  },
+  {
+   "scene": "cta",
+   "text": "Also: nur frisch, weiß und weit weg von der Straße. Und du: Schnee probiert, ja oder nein? Schreib's in die Kommentare!"
+  }
+ ]
+}

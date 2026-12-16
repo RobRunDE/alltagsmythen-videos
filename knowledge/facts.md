@@ -196,3 +196,26 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Funktion: Dehnstoff (Gas/Flüssigkeit) im Kopf dehnt sich bei Wärme aus und schließt das Ventil. Quellen: Verbraucherzentrale; t-online; Netzwelt (06.09.2026).
 - Pro Grad weniger ≈ 6 % Heizenergie. Quellen: Verbraucherzentrale; t-online; Netzwelt.
 - Vorhänge/Möbel davor: heiße Luft sammelt sich dahinter, Raum bleibt kühler. Quellen: Verbraucherzentrale; ÖKO-TEST.
+
+## 029 Warum knurrt der Magen? → Alltagsfrage
+- Geräusch = Muskelwellen (Peristaltik) bewegen Luft und Flüssigkeit durch Magen und Darm. Quellen: Scientific American (Prof. Mark Andrews, Physiologe) „Why does your stomach growl“; Harvard Health (Dr. R. Shmerling, akt. 04.05.2026); Apotheken Umschau (Dr. K. Grzegorek, 02.09.2024) (alle abgerufen 16.12.2026).
+- „Putzkolonne“: Nüchtern-Bewegungsmuster (Migrating Motor Complex) mit „housekeeping“-Rolle, beginnt ca. 2 h nach der letzten Mahlzeit, wiederholt sich alle 1–2 h, räumt Essensreste, Schleim, Bakterien weg. Quellen: Scientific American; Colorado State University VIVO (Zyklus 1,5–2 h, Ursache des „growling“).
+- Leer lauter als voll: Inhalt dämpft. Quellen: Scientific American; Live Science; Apotheken Umschau. Dudelsack-Vergleich: web.de (13.09.2016).
+- Genauso oft kommt es aus dem Dünndarm. Quelle: Scientific American; Harvard (Darmwand-Kontraktionen). Knurren ≠ immer Hunger: Scientific American, Harvard, Live Science, Utopia.
+- An Essen denken kann es auslösen: Apotheken Umschau; web.de; Utopia (25.08.2025).
+- Kleiner Snack unterbricht das Muster: Colorado State University („ingestion of food will abolish“); web.de. (Harvard: Essen hilft gegen Darmgeräusche evtl. wenig → nicht als Garantie formulieren.)
+- Mit Bauchschmerzen abklären lassen: Harvard Health; Utopia.
+
+## 030 Ist Schnee essen gefährlich? → JEIN
+- Kleine Mengen frischer, sauberer Schnee meist unproblematisch. Quellen: Ohio State Wexner Medical Center (Prof. M. Bisesi: Handvoll „relatively harmless“); inFranken (16.02.2023: Bayer. LGL „kleine Mengen in der Regel unproblematisch“, S. Arndt, AWI); UBA laut ÖKO-TEST („in den meisten Fällen unbedenklich“) (abgerufen 16.12.2026).
+- Schnee wirkt beim Fallen wie ein Netz für Schadstoffe. Quellen: WBEZ/NPR (15.02.2016); ÖKO-TEST (akt. 26.08.2026).
+- Laborstudie Kanada 2016 (Ariya, McGill): Schnee in Kältekammer mit Benzinabgasen, schon nach 1 h deutlich höhere Belastung. Quellen: inFranken; ÖKO-TEST; WBEZ/NPR. Ariya rät, kleine Kinder in Städten generell keinen Schnee essen zu lassen (WBEZ/NPR).
+- Tabu: gelber Schnee/Tierkot, Straßenschnee (Abgase, Streusalz → Erbrechen/Durchfall), geräumter Schnee. Quellen: ÖKO-TEST; Heidelberg24 (20.12.2022); SRF; WBEZ/NPR.
+- Kein Durstlöscher: keine Mineralien/Elektrolyte, große Mengen kühlen aus. Quellen: ÖKO-TEST; SRF (02.02.2013); inFranken.
+
+## 031 Macht Zugluft krank? → MYTHOS (Erkältung)
+- Zugluft allein löst keine Erkältung aus, es braucht Viren (Tröpfcheninfektion). Quellen: SRF (21.11.2014); t-online (akt. 18.02.2025, beruft sich auf BZgA, IQWiG); Fitbook/dpa (10.07.2024, HNO-Arzt Prof. Deitmer) (abgerufen 16.12.2026).
+- Nuance: Auskühlen/Austrocknen der Schleimhäute kann vorhandenen Viren helfen. Quellen: t-online; Fitbook/dpa; Utopia (27.10.2026).
+- Nacken: feuchte/verschwitzte Haut kühlt im Zug aus, Muskeln können verspannen (Deeg, HNO-Berufsverband, Fitbook/dpa); aber nicht automatisch (Prof. Kladny, DGOU, web.de/dpa 28.09.2020); Mechanismus nicht sicher belegt (IFK 11.02.2021) → im Video nur „kann“.
+- Lüften senkt Viruskonzentration und Ansteckungsrisiko. Quellen: t-online; web.de/dpa; Utopia.
+- Mehrmals täglich stoß-/querlüften, einige Minuten weit öffnen (t-online); Schal hilft gegen Auskühlen (web.de; Fitbook).
