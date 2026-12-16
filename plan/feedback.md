@@ -23,6 +23,11 @@
   - Länge drückt die Reichweite: 30–35-s-Videos (Ende Nov.) holten 580–700 Views, die 52–68-s-Videos meist nur 60–90 (Ausnahme Zunge 257) bei gleicher Ø-Watchtime (~9–10 s) → Abschlussquote halbiert. Innerhalb der Betreiber-Spanne an den unteren Rand (45–55 s) gehen, 75–80 s (wie 024/025) vermeiden.
   - Alle Hooks starten gleich mit „Stimmt das?“; schwächster Halt bei 016 Zucker/Kinder (Ø 4,6 s) und 014 Glühwein (Ø 5,8 s, 7,4 % ER) → Hook-Typ rotieren (Erlebnisfrage „Ist dir das auch schon aufgefallen?“ wie 015: 14,5 % ER + Share, oder direkte Warnung/Zahl) und die Kernaussage im ersten Satz andeuten. Weiterhin 0 Kommentare → Kommentar-Overlay im Video testen.
 
+- 16.12.2026 (Bericht 5, 28 Posts online, 7 T: 896 Views, 110 Likes, 1 Share, 0 Kommentare; Metriken-Stand 16.12. 09:36; kleine Stichprobe, je Video nur 59–88 Views):
+  - Länge: die 8 Wochen-Videos bis 62 s halten im Schnitt 9,3 s, die 5 darüber nur 6,6 s (024 mit 79 s: 4,6 s; Ausnahme 013 mit 68 s: 11,5 s) → Ziel 50–60 s, über 62 s nur bei wirklich starkem Stoff.
+  - Hook-Typ: „Kurze Antwort: …“ direkt nach der Frage verrät das Urteil und hielt schwach (022: 5,3 s, 024: 4,6 s, 025: 6,9 s; alle drei auch > 62 s, Ursache also nicht sicher getrennt). „Warum eigentlich?“-Hooks zum eigenen Körper liefen besser (012: 11,8 s, 018: 10,7 s, 023: 9,3 s + 20 % ER) → Antwort anteasern statt verraten, Urteil erst bei ca. Sek. 15–20.
+  - Thema: eigener Körper/Gewohnheit schlägt Gegenstand. Top 026 Schrumpelfinger (88 Views nach nur ~2 h), 023 Augen tränen (20 % ER), 019 Lippen lecken (Ø 13 s); Flop 022 Weihnachtsstern (1 Like, 1,4 % ER) → 19:03-Slot mit Körper-/Gewohnheitsthemen besetzen, Pflanzen-/Deko-Themen zurückstellen.
+
 ## 30.11.2026 (Betreiber, Chat)
 - Videos ab jetzt 45 s bis 1:20 min (Schnitt ≈ 55–65 s). Ersetzt die Regel „Wusstest du?“-Clips bei 20–28 s halten“.
 - Stimme 12 % schneller (tts.py TEMPO = 1.12).
