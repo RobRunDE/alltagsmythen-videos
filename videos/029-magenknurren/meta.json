@@ -8,5 +8,6 @@
  "facts": "knowledge/facts.md #029",
  "vertonung": "ElevenLabs-Connector (Creator-Abo, Jonas GpMEuRGYD0oLjmn4ptQZ, eleven_v3, 1 Take), Wortzeiten eleven_scribe_v1, Tempo 1.12",
  "caption": "Warum knurrt der Magen? 🐻 Da läuft gerade die Putzkolonne – und oft ist es gar nicht der Magen. Wo war's bei dir am peinlichsten: Schule oder Arbeit? 👇 #stimmtdas #wusstestdu #alltagswissen #lernenmittiktok #funfacts #magenknurren",
- "status": "ready"
+ "status": "scheduled",
+ "buffer_post_id": "6b224d537d5b780da2812df8"
 }
