@@ -44,7 +44,7 @@ Hinweis 08.12.: ELEVENLABS_API_KEY fehlte in der Umgebung → Vertonung über de
 | So 13.12. | 19:03 | 025 | Fettbrand mit Wasser löschen? | Mythos-Check → MYTHOS (76 s) | Rauch-Grau, Küche + brennende Pfanne | ernst / m04 | eingeplant |
 
 ## Woche 14.12.–20.12.
-Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebnis). Team-/Kommentar-Frage jetzt als Overlay unter den Untertiteln (y≈470), nicht mehr am unteren Rand (dort von der TikTok-Oberfläche verdeckt). Nächste freie Ordnernummer: 032.
+Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebnis). Team-/Kommentar-Frage jetzt als Overlay unter den Untertiteln (y≈470), nicht mehr am unteren Rand (dort von der TikTok-Oberfläche verdeckt). Nächste freie Ordnernummer: 035.
 | Datum | Uhrzeit | Nr. | Thema | Format | Hook-Farbe | Stimmlage / Musik | Status |
 |---|---|---|---|---|---|---|---|
 | Mi 16.12. | 07:34 | 026 | Warum werden Finger im Wasser schrumpelig? | Alltagsfrage (60 s) | Bade-Aqua, Wanne + Rosine | verspielt / m07 | eingeplant |
@@ -53,11 +53,13 @@ Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebn
 | Do 17.12. | 07:34 | 029 | Warum knurrt der Magen? | Alltagsfrage (66 s) | Frühstücks-Grün, Mann + GRRRR | verspielt / m02 | eingeplant |
 | Do 17.12. | 12:33 | 030 | Ist Schnee essen gefährlich? | Mythos-Check → JEIN (60 s) | Rosa Wintermorgen, Kind + Fäustling | gemuetlich / m05 | eingeplant |
 | Do 17.12. | 19:03 | 031 | Macht Zugluft krank? | Mythos-Check → MYTHOS (68 s) | Sturm-Violett, Oma am Fenster | energisch / m06 | eingeplant |
+| Fr 18.12. | 07:34 | 032 | Warum ist Gähnen ansteckend? | Alltagsfrage (56 s) | Schlaf-Blau, gähnender Riesenkopf | verspielt / m07 | eingeplant |
+| Fr 18.12. | 12:33 | 033 | Hilft Schnaps nach dem Essen bei der Verdauung? | Mythos-Check → MYTHOS (57 s) | Käse-Gelb, Raclette-Grill | gemuetlich / m10 | eingeplant |
+| Fr 18.12. | 19:03 | 034 | Frieren Frauen schneller als Männer? | Mythos-Check → JEIN (67 s) | Frost-Blau, Paar am Fenster | energisch / m01 | eingeplant |
 
 ## Themen-Backlog (vor Produktion jeweils neu recherchieren und belegen!)
 - Warum ist der Himmel blau? (Alltagsfrage)
 - Wofür ist das kleine Loch im Flugzeugfenster? (Alltagsfrage)
-- Warum gähnen wir, wenn andere gähnen? (Alltagsfrage)
 - Warum hat Kaugummi/ Zahnpasta Minze – und warum fühlt sich Wasser danach kalt an? (Alltagsfrage)
 - Schlägt der Blitz nie zweimal an derselben Stelle ein? (Mythos)
 - Warum riechen Füße nach Käse? (Alltagsfrage)
@@ -88,10 +90,11 @@ Hinweis: 14.12. und 15.12. ohne Videos (Produktionsläufe 13./14.12. ohne Ergebn
 - Hilft Salz auf vereisten Wegen auch bei −20 °C? (Jein, Winter)
 - Warum riechen Tannenbäume so gut – und warum nadeln sie? (Alltagsfrage, Weihnachten)
 - Hilft Hühnersuppe bei Erkältung? (Jein, Winter)
-- Frieren Frauen schneller als Männer? (Jein, Winter)
 - Warum knistert/knackt das Eis auf dem See? (Alltagsfrage, Winter, Sicherheit)
 - Muss man im Winter weniger lüften, um Heizkosten zu sparen? (Mythos, Winter)
 - Warum ploppen die Ohren im Aufzug oder Flugzeug? (Alltagsfrage, Körpererlebnis)
 - Ist Silvester-Blei gießen noch erlaubt – und warum nicht? (Alltagsfrage, Silvester, ~28.–31.12.)
 - Hilft ein Löffel im Flaschenhals, damit Sekt nicht schal wird? (Mythos, Silvester)
-- Hilft Schnaps nach dem Raclette bei der Verdauung? (Mythos, Weihnachten)
+- Macht der Bauch nach dem Festessen wirklich „Fresskoma“-müde? (Alltagsfrage, Weihnachten)
+- Darf man Essen warm in den Kühlschrank stellen? (Mythos/Jein, Weihnachtsreste)
+- Warum bekommt man Schluckauf – und hilft Erschrecken? (Alltagsfrage, Körper)

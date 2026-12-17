@@ -1,0 +1,45 @@
+{
+ "id": "034-frauen-frieren",
+ "model": "eleven_v3",
+ "mood": "energisch",
+ "musik": "m01_energisch",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[excited] Sie sitzt unter der Decke, er reißt das Fenster auf! Frieren Frauen wirklich schneller, oder ist das nur ein Klischee?"
+  },
+  {
+   "scene": "teaser",
+   "text": "Einbildung ist es nicht. Aber schuld ist etwas anderes, als du denkst."
+  },
+  {
+   "scene": "haende",
+   "text": "Wird es kalt, schützt der Körper zuerst die Mitte. Hände und Füße bekommen weniger Blut. Und Frauenhände waren in einer Studie rund anderthalb Grad kälter."
+  },
+  {
+   "scene": "muskeln",
+   "text": "Dazu kommt: Muskeln sind wie eine Heizung. Und davon haben Männer im Schnitt mehr."
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Klarer Fall? Nein, jetzt wird's verrückt!"
+  },
+  {
+   "scene": "studie",
+   "text": "Forscher in den USA setzten Frauen und Männer in einen Raum, mal warm, mal nur siebzehn Grad. Und da fühlten beide die Kälte fast gleich! Der Körper der Frauen musste sogar erst etwas später nachheizen."
+  },
+  {
+   "scene": "grund",
+   "text": "Der Grund: Körperfett hält warm, wie eine Jacke. Entscheidend ist also vor allem, wie groß du bist und wie viel Muskeln und Fett du hast."
+  },
+  {
+   "scene": "urteil",
+   "text": "Also: Jein! Im Schnitt frieren Frauen eher, vor allem an Händen und Füßen. Aber am Ende zählt dein Körper, nicht dein Geschlecht."
+  },
+  {
+   "scene": "cta",
+   "text": "Wer friert bei euch zuerst: sie oder er? Schreib's in die Kommentare und markier die größte Frostbeule!"
+  }
+ ]
+}

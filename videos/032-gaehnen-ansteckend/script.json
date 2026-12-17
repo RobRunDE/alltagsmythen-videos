@@ -1,0 +1,41 @@
+{
+ "id": "032-gaehnen-ansteckend",
+ "model": "eleven_v3",
+ "mood": "verspielt",
+ "musik": "m07_lofi",
+ "tempo": 1.12,
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "[mischievously] Achtung: Bei diesem Video musst du wahrscheinlich gähnen. Und nein, nicht weil es langweilig ist!"
+  },
+  {
+   "scene": "teaser",
+   "text": "Gähnen ist nämlich ansteckend. Und du musst es nicht mal sehen: Hören, lesen oder dran denken kann schon reichen."
+  },
+  {
+   "scene": "test",
+   "text": "In einem Versuch schauten dreihundertachtundzwanzig Leute drei Minuten lang Gähnvideos. Gut zwei Drittel mussten mitgähnen. Manche sogar bis zu fünfzehn Mal!"
+  },
+  {
+   "scene": "loop2",
+   "text": "[curious] Aber warum machen wir das?"
+  },
+  {
+   "scene": "luft",
+   "text": "Viele denken: Sauerstoffmangel. Stimmt aber nicht! Im Labor bekamen Leute extra Sauerstoff, und sie gähnten genauso oft."
+  },
+  {
+   "scene": "gefuehl",
+   "text": "Andere sagen: Mitgefühl. Denn bei Familie und Freunden gähnst du eher mit als bei Fremden. Nur: Der große Versuch fand dafür keinen Beweis. Das Rätsel ist bis heute nicht gelöst!"
+  },
+  {
+   "scene": "druck",
+   "text": "Und jetzt wird's gemein: Versuchst du, es zu unterdrücken, wird der Drang nur noch größer."
+  },
+  {
+   "scene": "cta",
+   "text": "Also ehrlich: Hast du gerade gegähnt, ja oder nein? Schick das jemandem und steck ihn an!"
+  }
+ ]
+}

@@ -219,3 +219,22 @@ Nachprüfung 005/006 am 28.11.2026: Levi Strauss & Co. „Pockets Full of Histor
 - Nacken: feuchte/verschwitzte Haut kühlt im Zug aus, Muskeln können verspannen (Deeg, HNO-Berufsverband, Fitbook/dpa); aber nicht automatisch (Prof. Kladny, DGOU, web.de/dpa 28.09.2020); Mechanismus nicht sicher belegt (IFK 11.02.2021) → im Video nur „kann“.
 - Lüften senkt Viruskonzentration und Ansteckungsrisiko. Quellen: t-online; web.de/dpa; Utopia.
 - Mehrmals täglich stoß-/querlüften, einige Minuten weit öffnen (t-online); Schal hilft gegen Auskühlen (web.de; Fitbook).
+
+## 032 Warum ist Gähnen ansteckend? → Alltagsfrage (Rätsel, nicht endgültig geklärt)
+- Ansteckend durch Sehen, Hören, Lesen oder Drandenken. Quellen: Bartholomew & Cirulli, PLoS ONE 2014 (PMC3954725); Duke-Pressemitteilung (EurekAlert, 14.03.2014); Apotheken Umschau (akt. 13.01.2020) (abgerufen 17.12.2026).
+- 328 Teilnehmende, 3-Minuten-Gähnvideo: 222 (67,7 %) gähnten mindestens einmal, Spanne 0–15 Mal. Quelle: PLoS ONE; EurekAlert. (Literatur sonst ca. 40–60 % → im Video „wahrscheinlich“.)
+- Sauerstoffmangel widerlegt: anderer Sauerstoffgehalt der Atemluft änderte die Häufigkeit nicht (Provine 1987). Quellen: Apotheken Umschau; web.de (24.03.2017).
+- Familie/Freunde stecken eher an als Fremde. Quellen: Apotheken Umschau (Uni Pisa); web.de (24.03.2017); PLoS ONE (Einleitung).
+- Empathie: in der Duke-Studie kein Zusammenhang (nach Berücksichtigung des Alters); Ursache ungeklärt. Quellen: PLoS ONE; EurekAlert.
+- Unterdrücken steigert den Drang: Current Biology 2017, Uni Nottingham, 36 Personen. Quelle: web.de (04.09.2017).
+
+## 033 Hilft ein Schnaps nach dem Essen bei der Verdauung? → MYTHOS
+- Zürcher Studie (Heinrich et al., BMJ 2010;341:c6731, PMC3272707): 20 Gesunde, Käsefondue mit Weißwein oder Schwarztee, danach Kirschschnaps oder Wasser (Crossover). Halbentleerung 361 Min. (Tee) vs. 560 Min. (Wein) ≈ 1,5-fach; Schnaps allein nach Tee nur Trend (+80 Min.) → im Video „mit Alkohol“ und „bremst eher“. Weitere: SRF (19.12.2012); Ärzte Zeitung/dpa (16.12.2010); wissenschaft.de (30.12.2022, „anderthalbmal“) (abgerufen 17.12.2026).
+- Wohlgefühl: Alkohol entspannt die Magenmuskulatur, Wärmegefühl, kurzfristige Erleichterung auf Kosten längerer Völle. Quellen: BMJ-Studie; wissenschaft.de (M. Fox); web.de (Prof. M. Gross, 01.04.2019).
+- Mannheim (Franke et al. 2008, PubMed 18392240): 10 Männer; Kräuterlikör, Brandy, Aquavit, Espresso ohne Effekt; nur Gehen (4 km/h) schneller: 107 statt 123 Min. Quellen: PubMed; Spektrum (24.12.2018). (Beschwerden/Völlegefühl änderten sich dadurch nicht → nur „Magen schneller leer“ sagen.)
+
+## 034 Frieren Frauen schneller als Männer? → JEIN
+- Im Schnitt ja (Empfinden, v. a. Hände/Füße): web.de/dpa (17.01.2025, R. Brandes, DPG; R. Köhling); t-online (akt. 03.11.2026); Ärzteblatt (19.09.2024: Basler Umfrage 2.800 Personen, 4,5-mal häufiger Unbehagen durch kalte Hände/Füße) (abgerufen 17.12.2026).
+- Körper schützt zuerst die Mitte, Hände/Füße weniger durchblutet: web.de/dpa; t-online. Frauenhände ca. 1,5 °C kälter (Lancet, 219 Personen): McGill OSS (10.03.2021).
+- Muskeln erzeugen Wärme, Männer haben im Schnitt mehr: web.de/dpa; t-online; McGill; Ärzteblatt.
+- Gegenbefund NIH, PNAS 2024 (Brychta et al., DOI 10.1073/pnas.2311116121): 16 Frauen, 12 Männer, 17–31 °C; Kältegefühl und Zittern fast gleich; Wärmeproduktion startet bei Frauen erst bei 21,9 °C (Männer 22,9 °C), v. a. wegen isolierendem Körperfett; Körpergröße/-zusammensetzung wichtiger als Geschlecht. Quellen: PNAS-Abstract (read.qxmd.com); Medical Xpress (01.05.2024); wissenschaft.de (29.04.2024); National Geographic (11.07.2024).
